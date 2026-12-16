@@ -42,7 +42,11 @@ export function localePath(locale: Locale, path = "/") {
 }
 
 export function swapLocale(pathname: string, next: Locale) {
-  const parts = pathname.split("/").filter(Boolean);
+  let path = pathname;
+  if (basePath && (path === basePath || path.startsWith(`${basePath}/`))) {
+    path = path.slice(basePath.length) || "/";
+  }
+  const parts = path.split("/").filter(Boolean);
   if (parts[0] === "en" || parts[0] === "bn") parts[0] = next;
   else parts.unshift(next);
   return `/${parts.join("/")}/`;

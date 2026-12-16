@@ -51,7 +51,11 @@ export function NewsList({
           onChange={setCategory}
           options={[
             { value: "all", label: messages.common.all },
-            ...categories.map((item) => ({ value: item, label: item })),
+            ...categories.map((item) => ({
+              value: item,
+              label:
+                messages.news.categories[item as keyof typeof messages.news.categories] ?? item,
+            })),
           ]}
         />
       </div>

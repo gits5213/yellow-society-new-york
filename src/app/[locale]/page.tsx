@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { Image } from "@/components/ui/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ApprovalNote } from "@/components/common/approval-note";
@@ -71,9 +71,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               {messages.common.established}
             </p>
             <h1 className="mt-3 font-display text-4xl text-navy sm:text-6xl">
-              {organization.legalName}
+              {locale === "bn" ? organization.bengaliName : organization.legalName}
             </h1>
-            <p className="mt-2 text-lg text-green">{organization.bengaliName}</p>
             <p className="mt-5 flex flex-wrap gap-x-4 gap-y-2 text-sm font-semibold tracking-wide text-navy uppercase">
               {organization.motto[locale].split(",").map((word) => (
                 <span key={word}>{word.trim()}</span>

@@ -7,8 +7,7 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   ...(basePath ? { basePath, assetPrefix: basePath } : {}),
   images: {
-    loader: "custom",
-    loaderFile: "./src/lib/image-loader.ts",
+    unoptimized: true,
   },
   poweredByHeader: false,
 };

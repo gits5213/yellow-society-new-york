@@ -1,13 +1,13 @@
 "use client";
 
 import { Menu, X } from "lucide-react";
-import Image from "next/image";
+import { Image } from "@/components/ui/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { Container } from "@/components/layout/container";
 import type { Locale } from "@/config/site";
-import { localePath, siteConfig, swapLocale } from "@/config/site";
+import { localePath, locales, siteConfig, swapLocale } from "@/config/site";
 import type { Messages } from "@/content/get-messages";
 import organization from "@/data/organization.json";
 
@@ -49,7 +49,7 @@ const links = [
 export function SiteHeader({ locale, messages }: { locale: Locale; messages: Messages }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
-  const other: Locale = locale === "en" ? "bn" : "en";
+  const brand = locale === "bn" ? organization.bengaliName : siteConfig.shortName;
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur">
@@ -64,9 +64,7 @@ export function SiteHeader({ locale, messages }: { locale: Locale; messages: Mes
             className="size-14"
           />
           <span className="min-w-0">
-            <span className="block truncate font-display text-lg leading-5 text-navy">
-              {siteConfig.shortName}
-            </span>
+            <span className="block truncate font-display text-lg leading-5 text-navy">{brand}</span>
             <span className="block truncate text-xs text-muted">{messages.common.established}</span>
           </span>
         </Link>
@@ -95,14 +93,28 @@ export function SiteHeader({ locale, messages }: { locale: Locale; messages: Mes
             </div>
           ))}
         </nav>
-        <Link
-          href={swapLocale(pathname, other)}
-          hrefLang={other}
-          className="ml-auto shrink-0 rounded-full border border-line bg-white px-3 py-2 text-sm font-semibold whitespace-nowrap lg:ml-2"
+        <div
+          className="ml-auto flex shrink-0 rounded-full border border-line bg-white p-1 lg:ml-2"
+          role="group"
           aria-label={messages.common.language}
         >
-          {siteConfig.localeLabels[other]}
-        </Link>
+          {locales.map((code) => {
+            const active = code === locale;
+            return (
+              <Link
+                key={code}
+                href={swapLocale(pathname, code)}
+                hrefLang={code}
+                aria-current={active ? "page" : undefined}
+                className={`rounded-full px-2.5 py-1.5 text-sm font-semibold whitespace-nowrap ${
+                  active ? "bg-green text-white" : "text-navy hover:text-green"
+                }`}
+              >
+                {siteConfig.localeLabels[code]}
+              </Link>
+            );
+          })}
+        </div>
         <button
           type="button"
           className="grid size-11 place-items-center rounded-full border border-line bg-white lg:hidden"

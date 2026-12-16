@@ -39,6 +39,7 @@ export const messages = {
     loading: "Loading",
     errorTitle: "This page could not be shown",
     errorBody: "Refresh the page. If it still fails, the maintainer should check the build log.",
+    retry: "Try again",
     map: "Open the office on a map",
     all: "All",
     undated: "Year not published",
@@ -115,7 +116,15 @@ export const messages = {
     openPdf: "Open the constitution",
     offices: "Offices printed on the 2026 poster",
   },
-  news: { title: "News and announcements", category: "Category" },
+  news: {
+    title: "News and announcements",
+    category: "Category",
+    categories: {
+      event: "Event",
+      announcement: "Announcement",
+      leadership: "Leadership",
+    },
+  },
   events: {
     title: "Events",
     upcoming: "Upcoming",

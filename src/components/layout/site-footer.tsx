@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { Image } from "@/components/ui/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/container";
 import type { Locale } from "@/config/site";
@@ -28,7 +28,9 @@ export function SiteFooter({ locale, messages }: { locale: Locale; messages: Mes
           <div className="flex items-center gap-3">
             <Image src={organization.logo} alt="" width={64} height={64} className="size-16" />
             <div>
-              <p className="font-display text-2xl">{siteConfig.shortName}</p>
+              <p className="font-display text-2xl">
+                {locale === "bn" ? organization.bengaliName : siteConfig.shortName}
+              </p>
               <p className="text-sm text-gold">{messages.common.established}</p>
             </div>
           </div>
@@ -66,7 +68,8 @@ export function SiteFooter({ locale, messages }: { locale: Locale; messages: Mes
       <div className="border-t border-white/10">
         <Container className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 py-4 text-xs leading-5 text-white/60">
           <p>
-            © {new Date().getFullYear()} {siteConfig.name}. {messages.footer.legacy}
+            © {new Date().getFullYear()}{" "}
+            {locale === "bn" ? organization.bengaliName : siteConfig.name} {messages.footer.legacy}
           </p>
           <p>
             {messages.footer.sponsoredBy}{" "}

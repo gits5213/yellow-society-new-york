@@ -41,6 +41,7 @@ export const messages = {
     loading: "লোড হচ্ছে",
     errorTitle: "এই পাতা দেখানো যায়নি",
     errorBody: "পাতাটি রিফ্রেশ করুন। তারপরও না হলে বিল্ড লগ দেখতে হবে।",
+    retry: "আবার চেষ্টা করুন",
     map: "মানচিত্রে অফিস খুলুন",
     all: "সব",
     undated: "বছর প্রকাশিত হয়নি",
@@ -115,7 +116,15 @@ export const messages = {
     openPdf: "গঠনতন্ত্র খুলুন",
     offices: "২০২৬ পোস্টারে ছাপা পদ",
   },
-  news: { title: "সংবাদ ও বিজ্ঞপ্তি", category: "বিভাগ" },
+  news: {
+    title: "সংবাদ ও বিজ্ঞপ্তি",
+    category: "বিভাগ",
+    categories: {
+      event: "অনুষ্ঠান",
+      announcement: "বিজ্ঞপ্তি",
+      leadership: "নেতৃত্ব",
+    },
+  },
   events: {
     title: "অনুষ্ঠান",
     upcoming: "আসন্ন",

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { Locale } from "@/config/site";
 import { absoluteUrl, localePath, siteConfig } from "@/config/site";
+import organization from "@/data/organization.json";
 
 export function pageMetadata({
   locale,
@@ -14,8 +15,9 @@ export function pageMetadata({
   path: string;
 }): Metadata {
   const canonical = absoluteUrl(localePath(locale, path));
+  const siteName = locale === "bn" ? organization.bengaliName : siteConfig.shortName;
   return {
-    title,
+    title: { absolute: `${title} · ${siteName}` },
     description,
     alternates: {
       canonical,
@@ -28,7 +30,7 @@ export function pageMetadata({
       title,
       description,
       url: canonical,
-      siteName: siteConfig.name,
+      siteName,
       locale: locale === "bn" ? "bn_BD" : "en_US",
       type: "website",
     },
