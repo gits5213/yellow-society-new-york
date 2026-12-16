@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { ApprovalNote } from "@/components/common/approval-note";
 import { Container } from "@/components/layout/container";
 import { PageHeader } from "@/components/layout/page-header";
-import { isLocale } from "@/config/site";
+import { isLocale, withBasePath } from "@/config/site";
 import { getMessages } from "@/content/get-messages";
 import { getPageMarkdown, resources } from "@/lib/content";
 import { Markdown } from "@/lib/markdown";
@@ -45,7 +45,7 @@ export default async function ResourcesPage({ params }: { params: Promise<{ loca
               ) : null}
               <a
                 className="mt-4 inline-block font-semibold text-green"
-                href={resource.href}
+                href={withBasePath(resource.href)}
                 {...(resource.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               >
                 {messages.common.view}
