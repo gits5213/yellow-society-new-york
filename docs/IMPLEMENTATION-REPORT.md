@@ -82,10 +82,9 @@ Originals are in `migration/originals/`. WebP copies and real PDFs and videos ar
 
 ## 10. Missing or inaccessible legacy content
 
-- Approved English constitution
 - Published phone, email, and social URLs
 - Late-member names (page was under construction)
-- Membership dues, category names, and a separate election procedure
+- An English constitution was not on the legacy site. `Yellow_Society_English.pdf` was added later, and membership dues now follow the two constitution PDFs
 - Term years for former presidents
 - Memory images 1, 2, and 65
 - Inauguration ceremony PDF (the URL returned HTML)
@@ -163,12 +162,11 @@ The static export is ready for a staging review on Cloudflare Pages. Build comma
 
 ## 21. Remaining organizational approvals
 
-- Proposed mission, vision, and values
 - Bengali wording
 - Privacy draft
 - Whether every directory photograph should remain public
 - Registration 678 / 687
-- Any English constitution, phone number, or email before those are added
+- A telephone number or email, until one is published
 - Permission to replace the WordPress site
 
 ## 22. Future recommendations

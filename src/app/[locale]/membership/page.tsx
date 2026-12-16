@@ -60,6 +60,12 @@ export default async function MembershipPage({ params }: { params: Promise<{ loc
           >
             {messages.membership.form}
           </a>
+          <Link
+            className="block rounded-2xl border border-line bg-white px-5 py-4 font-semibold"
+            href={localePath(locale, "/governance/")}
+          >
+            {messages.nav.governance}
+          </Link>
         </aside>
       </Container>
     </>

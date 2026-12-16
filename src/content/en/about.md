@@ -3,7 +3,7 @@ title: About us
 translationStatus: source
 ---
 
-The account below is the founding text published on the legacy About Us page. It is kept in the first person used there.
+The account below is the founding text published on the legacy About Us page. It is kept in the first person used there. The constitution printed in 2023 is the rulebook. Eligibility, dues, the committee, meetings, and elections on this website follow the Bengali and English PDFs.
 
 ## Objective
 

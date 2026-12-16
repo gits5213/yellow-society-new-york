@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     locale,
     path: "/about/",
     title: messages.about.title,
-    description: messages.about.proposedBody,
+    description: messages.about.constitutionIntro,
   });
 }
 
@@ -50,20 +50,16 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
               ))}
             </ul>
           </section>
-          <ApprovalNote>
-            <h2 className="font-display text-2xl">{messages.about.proposedTitle}</h2>
-            <p className="mt-2">{messages.common.proposed}</p>
-            <p className="mt-2">{messages.about.proposedBody}</p>
-            <h3 className="mt-4 font-semibold">{messages.about.mission}</h3>
-            <p>{messages.about.missionBody}</p>
-            <h3 className="mt-3 font-semibold">{messages.about.vision}</h3>
-            <p>{messages.about.visionBody}</p>
-            <h3 className="mt-3 font-semibold">{messages.about.values}</h3>
-            <p>{messages.about.valuesBody}</p>
-          </ApprovalNote>
-          <section>
-            <h2 className="font-display text-2xl">{messages.about.contributions}</h2>
-            <p className="mt-2 leading-7 text-navy-soft">{messages.about.contributionsBody}</p>
+          <section className="rounded-3xl border border-line bg-white p-6">
+            <h2 className="font-display text-2xl">{messages.about.constitutionTitle}</h2>
+            <p className="mt-2 text-sm text-muted">{messages.about.constitutionIntro}</p>
+            <p className="mt-3 leading-7">{messages.about.constitutionName}</p>
+            <p className="mt-2 leading-7">{messages.about.constitutionScope}</p>
+            <ul className="mt-3 list-disc space-y-2 pl-5 leading-7">
+              {messages.about.objectives.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
           </section>
         </aside>
       </Container>

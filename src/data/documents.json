@@ -7,8 +7,8 @@
         "bn": "গঠনতন্ত্র (বাংলা)"
       },
       "description": {
-        "en": "Original constitution PDF published by the organization. This file is the controlling text. It has not been retyped or translated on this website.",
-        "bn": "সংগঠনের প্রকাশিত মূল গঠনতন্ত্রের পিডিএফ। এটিই নিয়ন্ত্রক দলিল। এই ওয়েবসাইটে এটি পুনর্লিখন বা অনুবাদ করা হয়নি।"
+        "en": "Bengali constitution PDF. It is the Bengali text of the constitution. The English PDF is the companion file.",
+        "bn": "গঠনতন্ত্রের বাংলা পিডিএফ। এটিই বাংলা পাঠ। ইংরেজি পিডিএফ একই দলিলের ইংরেজি সংস্করণ।"
       },
       "category": "constitution",
       "file": "/documents/constitution/yellow-society-constitution.pdf",
@@ -16,6 +16,23 @@
       "publishedOn": null,
       "official": true,
       "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Yellow-Soceity-constitution.pdf"
+    },
+    {
+      "id": "constitution-en",
+      "title": {
+        "en": "Constitution (English)",
+        "bn": "গঠনতন্ত্র (ইংরেজি)"
+      },
+      "description": {
+        "en": "English constitution PDF, marked Printed 2023. It includes the amendments recorded in that file, through the 2022 Annual General Meeting. This website does not retype the PDF.",
+        "bn": "ইংরেজি গঠনতন্ত্রের পিডিএফ, ছাপা ২০২৩। ফাইলে লিপিবদ্ধ সংশোধন, ২০২২ সালের বার্ষিক সাধারণ সভা পর্যন্ত, এতে আছে। এই ওয়েবসাইট পিডিএফ নতুন করে লেখে না।"
+      },
+      "category": "constitution",
+      "file": "/documents/constitution/Yellow_Society_English.pdf",
+      "language": "en",
+      "publishedOn": null,
+      "official": true,
+      "sourceUrl": null
     },
     {
       "id": "membership-form",

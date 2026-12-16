@@ -28,8 +28,8 @@ export const messages = {
     download: "Download",
     view: "View",
     backHome: "Back to home",
-    proposed: "Proposed. This is not adopted policy until the organization approves it.",
-    translationReview: "This Bengali text is a reading translation and still needs human review.",
+    translationReview:
+      "This Bengali wording is a reading of the constitution for this page. The Bengali PDF is the Bengali text.",
     office: "Office",
     established: "Established 1994",
     menu: "Open menu",
@@ -56,7 +56,7 @@ export const messages = {
     leadership: "Leadership",
     membershipTitle: "Membership",
     membershipBody:
-      "The founding account says membership was for people who share the same profession and mindset. The welcome text describes an association of Bangladeshi taxi and limousine drivers.",
+      "Article 5, as amended in 2018, admits a person of Bangladeshi origin in New York City who holds a valid TLC license and has driven a taxi for at least two years. The registration fee is $400.",
     documentsTitle: "Documents on file",
     resourcesTitle: "Consulate and NVR",
     photosTitle: "From the memory archive",
@@ -70,30 +70,27 @@ export const messages = {
     timelineTitle: "Dates on record",
     timeline: [
       "1994 — founded, as told on the About Us page.",
+      "Printed 2023 — constitution, including amendments recorded through the 2022 Annual General Meeting.",
       "20 January 2026 — Annual General Meeting date published on the notice page.",
       "2026 — executive committee poster and committee-inauguration video published. The ceremony day was not printed.",
       "27 December 2026 — Reunion 2026, printed on the event poster.",
     ],
-    proposedTitle: "Proposed mission, vision, and values",
-    proposedBody:
-      "The previous site published an objective, a founding story, and a slogan. It did not publish a separate mission, vision, or values list. The lines below are a proposal in that published language. They are not adopted policy.",
-    mission: "Mission",
-    missionBody:
-      "To keep mutual responsibility, duty, and cooperation alive among members, and to sustain a living tie with Bangladesh in the United States.",
-    vision: "Vision",
-    visionBody:
-      "A community that can differ as individuals and still stand united for the organization.",
-    values: "Values",
-    valuesBody:
-      "Unity, friendship, brotherhood, and standing with one another in good times and bad.",
-    contributions: "Community contributions",
-    contributionsBody:
-      "A list of specific projects or service programs was not published. The stated purpose is mutual support.",
+    constitutionTitle: "Objectives in the constitution",
+    constitutionIntro: "Articles 1, 3, and 4 of the constitution printed in 2023.",
+    constitutionName:
+      "The organization is Yellow Society New York, Inc. It is nonpolitical and nonprofit.",
+    constitutionScope:
+      "Its scope is limited to social activities and service to humanity in distress.",
+    objectives: [
+      "Social and recreational events and travel programs that increase mutual harmony and understanding among members.",
+      "Assistance to any member in times of hardship.",
+      "A fund for conducting the activities of the organization.",
+    ],
   },
   leadership: {
     title: "Leadership",
     intro:
-      "The 2026 poster is the current published slate. Earlier labeled photographs stay on this page because several offices differ and no term year was printed on them.",
+      "The constitution printed in 2023 provides a 15-member Executive Committee elected for one year. The 2026 poster is the current published slate of names. Earlier labeled photographs stay on this page because several offices differ and no term year was printed on them.",
     formerTitle: "Former presidents",
     formerIntro:
       "Names follow the poster titled Our Former Presidents. Years in office were not printed. The sequence is the poster sequence, not a confirmed timeline.",
@@ -111,10 +108,9 @@ export const messages = {
   governance: {
     title: "Constitution and governance",
     intro:
-      "The Bengali PDF is the controlling constitution. This website does not retype it and does not offer an unofficial article-by-article English version.",
-    missingEnglish: "An approved English constitution was not found on the public website.",
-    openPdf: "Open the constitution",
-    offices: "Offices printed on the 2026 poster",
+      "The constitution is published in Bengali and in English. Both PDFs are the text. This page follows those files and does not replace them.",
+    openPdf: "Download this PDF",
+    otherPdf: "Other language",
   },
   news: {
     title: "News and announcements",
@@ -148,7 +144,7 @@ export const messages = {
   contact: {
     title: "Contact",
     intro:
-      "The published office address is below. A telephone number and an email address were not on the previous website, so none are shown here.",
+      "The previous website published the street address below. The constitution printed in 2023 places the temporary office at the current President's address and sends official correspondence through the organization's P.O. Box. The box number is not printed in the constitution. A telephone number and an email address were not on the previous website.",
     formTitle: "Write a message",
     name: "Name",
     email: "Email",

@@ -36,10 +36,9 @@ The site does not load images or PDFs from WordPress at runtime.
 
 ## What was not migrated
 
-- English constitution. No approved file was published.
 - Telephone, email, and social profile URLs. None were published.
 - Late-member names. That page said it was under construction and showed a banner only.
-- Membership categories, dues, and a written election procedure as separate pages. They were not published as such.
+- An English constitution was not on the legacy site. `Yellow_Society_English.pdf` was added later in `public/documents/constitution`, marked Printed 2023. Membership categories, dues, and election rules on the site now follow the Bengali and English constitution PDFs.
 - Years of service for former presidents.
 - Memory photographs 1, 2, and 65. File 65 downloaded as an HTML error page and was discarded.
 - `Inauguration-Ceremony.pdf` downloaded as HTML, not a PDF. It is not in the document library.

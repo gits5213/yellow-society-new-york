@@ -22,7 +22,7 @@ The 2026 poster and the earlier role-labeled photographs name different people i
 
 ## 2026-12-16 — Constitution
 
-Only the Bengali PDF is official. Articles were not retyped. There is no English constitution file.
+The organization supplied both `yellow-society-constitution.pdf` (Bengali) and `Yellow_Society_English.pdf` (English, marked Printed 2023). Membership, objectives, offices, meetings, and elections on the site follow those files. The PDFs are not retyped in full.
 
 ## 2026-12-16 — Contact form
 

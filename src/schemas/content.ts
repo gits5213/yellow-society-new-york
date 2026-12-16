@@ -51,7 +51,7 @@ export const documentSchema = z.object({
   language: z.enum(["bn", "en", "unknown"]),
   publishedOn: z.string().nullable(),
   official: z.boolean(),
-  sourceUrl: z.string().url(),
+  sourceUrl: z.string().url().nullable(),
 });
 
 export const eventSchema = z.object({

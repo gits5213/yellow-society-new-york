@@ -15,4 +15,4 @@ These are future options. None of them are implemented, and the current site doe
 
 Payments are out of scope until the organization chooses a provider and a treasurer process.
 
-Before any of the above, the organization still needs to approve the proposed mission text, the Bengali wording, the privacy draft, and whether every published member photograph should remain public.
+Before any of the above, the organization still needs to review the Bengali page wording, the privacy draft, and whether every published member photograph should remain public. Objectives on the site now follow the constitution PDFs.

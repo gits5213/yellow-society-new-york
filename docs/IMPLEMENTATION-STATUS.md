@@ -17,4 +17,4 @@ Updated: 16 December 2026
 
 The static preview is http://localhost:3456/en/ while the local `serve` process is running. `npm run dev` is the development server. `npm start` serves a fresh `out/` on port 3000.
 
-Not done, on purpose: production deploy, DNS, git push, English constitution, unpublished contact details, and organizational approval of draft copy.
+Not done, on purpose: DNS changes and unpublished contact details. The English constitution PDF is now in `public/documents/constitution`. Bengali page wording still needs human review.

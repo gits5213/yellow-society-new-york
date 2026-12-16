@@ -13,4 +13,4 @@ This is the static bilingual website for Yellow Society New York, Inc. (establis
 - Do not add a database, authentication, payments, or a backend.
 - Do not install Playwright, Cypress, Selenium, Puppeteer, or axe-core.
 - Do not change the live WordPress site, DNS, or git remotes unless the user explicitly asks.
-- The Bengali constitution PDF is the controlling document. English summaries are not official translations.
+- The Bengali and English constitution PDFs in `public/documents/constitution` are the constitution. Do not invent rules beyond those files, and do not replace either PDF with a retyped article-by-article version.

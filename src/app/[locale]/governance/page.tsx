@@ -4,7 +4,7 @@ import { Container } from "@/components/layout/container";
 import { PageHeader } from "@/components/layout/page-header";
 import { isLocale, withBasePath } from "@/config/site";
 import { getMessages } from "@/content/get-messages";
-import { currentCommittee, documents, getPageMarkdown } from "@/lib/content";
+import { documents, getPageMarkdown } from "@/lib/content";
 import { Markdown } from "@/lib/markdown";
 import { pageMetadata } from "@/lib/seo";
 
@@ -25,10 +25,10 @@ export default async function GovernancePage({ params }: { params: Promise<{ loc
   if (!isLocale(locale)) notFound();
   const messages = getMessages(locale);
   const page = getPageMarkdown(locale, "governance");
-  const constitution = documents.find((document) => document.id === "constitution-bn");
-  const offices = Array.from(
-    new Set(currentCommittee().members.map((member) => member.role[locale])),
-  );
+  const constitutions = documents.filter((document) => document.category === "constitution");
+  const primary =
+    constitutions.find((document) => document.language === locale) ?? constitutions[0];
+  const alternates = constitutions.filter((document) => document.id !== primary?.id);
 
   return (
     <>
@@ -44,33 +44,40 @@ export default async function GovernancePage({ params }: { params: Promise<{ loc
             <ApprovalNote>{messages.common.translationReview}</ApprovalNote>
           ) : null}
           <Markdown source={page.body} />
-          <ApprovalNote>
-            <p className="mt-4">{messages.governance.missingEnglish}</p>
-          </ApprovalNote>
-          <h2 className="mt-8 font-display text-2xl">{messages.governance.offices}</h2>
-          <ul className="mt-3 list-disc space-y-1 pl-5 text-navy-soft">
-            {offices.map((office) => (
-              <li key={office}>{office}</li>
-            ))}
-          </ul>
         </article>
-        {constitution ? (
+        {primary ? (
           <div className="overflow-hidden rounded-3xl border border-line bg-white">
-            <div className="flex items-center justify-between gap-3 border-b border-line px-4 py-3">
-              <h2 className="font-semibold">{constitution.title[locale]}</h2>
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line px-4 py-3">
+              <h2 className="font-semibold">{primary.title[locale]}</h2>
               <a
                 className="rounded-full bg-green px-4 py-2 text-sm font-semibold text-white"
-                href={withBasePath(constitution.file)}
+                href={withBasePath(primary.file)}
                 download
               >
-                {messages.common.download}
+                {messages.governance.openPdf}
               </a>
             </div>
             <iframe
-              title={constitution.title[locale]}
-              src={withBasePath(constitution.file)}
+              title={primary.title[locale]}
+              src={withBasePath(primary.file)}
               className="h-[70vh] w-full"
             />
+            {alternates.length > 0 ? (
+              <div className="flex flex-wrap gap-3 border-t border-line px-4 py-3">
+                <span className="text-sm font-semibold text-muted">
+                  {messages.governance.otherPdf}
+                </span>
+                {alternates.map((document) => (
+                  <a
+                    key={document.id}
+                    className="text-sm font-semibold text-green"
+                    href={withBasePath(document.file)}
+                  >
+                    {document.title[locale]}
+                  </a>
+                ))}
+              </div>
+            ) : null}
           </div>
         ) : null}
       </Container>
