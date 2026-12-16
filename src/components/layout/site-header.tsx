@@ -7,7 +7,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { Container } from "@/components/layout/container";
 import type { Locale } from "@/config/site";
-import { localePath, locales, siteConfig, swapLocale } from "@/config/site";
+import { localePath, siteConfig, swapLocale } from "@/config/site";
 import type { Messages } from "@/content/get-messages";
 import organization from "@/data/organization.json";
 
@@ -49,6 +49,7 @@ const links = [
 export function SiteHeader({ locale, messages }: { locale: Locale; messages: Messages }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const other: Locale = locale === "en" ? "bn" : "en";
   const brand = locale === "bn" ? organization.bengaliName : siteConfig.shortName;
 
   return (
@@ -93,28 +94,14 @@ export function SiteHeader({ locale, messages }: { locale: Locale; messages: Mes
             </div>
           ))}
         </nav>
-        <div
-          className="ml-auto flex shrink-0 rounded-full border border-line bg-white p-1 lg:ml-2"
-          role="group"
+        <Link
+          href={swapLocale(pathname, other)}
+          hrefLang={other}
+          className="ml-auto shrink-0 rounded-full border border-line bg-white px-3 py-2 text-sm font-semibold whitespace-nowrap lg:ml-2"
           aria-label={messages.common.language}
         >
-          {locales.map((code) => {
-            const active = code === locale;
-            return (
-              <Link
-                key={code}
-                href={swapLocale(pathname, code)}
-                hrefLang={code}
-                aria-current={active ? "page" : undefined}
-                className={`rounded-full px-2.5 py-1.5 text-sm font-semibold whitespace-nowrap ${
-                  active ? "bg-green text-white" : "text-navy hover:text-green"
-                }`}
-              >
-                {siteConfig.localeLabels[code]}
-              </Link>
-            );
-          })}
-        </div>
+          {siteConfig.localeLabels[other]}
+        </Link>
         <button
           type="button"
           className="grid size-11 place-items-center rounded-full border border-line bg-white lg:hidden"
