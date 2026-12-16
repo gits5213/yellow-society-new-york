@@ -163,5 +163,6 @@ export const messages = {
   footer: {
     legacy:
       "Built from the public legacy website. That production site was not changed by this project.",
+    sponsoredBy: "Sponsored by",
   },
 };

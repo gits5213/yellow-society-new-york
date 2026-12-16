@@ -64,8 +64,21 @@ export function SiteFooter({ locale, messages }: { locale: Locale; messages: Mes
         </nav>
       </Container>
       <div className="border-t border-white/10">
-        <Container className="py-4 text-xs leading-5 text-white/60">
-          © {new Date().getFullYear()} {siteConfig.name}. {messages.footer.legacy}
+        <Container className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 py-4 text-xs leading-5 text-white/60">
+          <p>
+            © {new Date().getFullYear()} {siteConfig.name}. {messages.footer.legacy}
+          </p>
+          <p>
+            {messages.footer.sponsoredBy}{" "}
+            <a
+              className="font-semibold text-gold hover:underline"
+              href="https://gitsics.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Global iTech Solutions
+            </a>
+          </p>
         </Container>
       </div>
     </footer>

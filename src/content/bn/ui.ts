@@ -162,5 +162,6 @@ export const messages = {
   notFound: { title: "পাতা পাওয়া যায়নি", body: "এই ঠিকানাটি এই ওয়েবসাইটে নেই।" },
   footer: {
     legacy: "পাবলিক লিগ্যাসি ওয়েবসাইট থেকে তৈরি। এই প্রকল্প সেই প্রোডাকশন সাইট বদলায়নি।",
+    sponsoredBy: "পৃষ্ঠপোষকতায়",
   },
 } satisfies typeof english;
