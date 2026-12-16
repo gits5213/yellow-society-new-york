@@ -1,0 +1,67 @@
+{
+  "events": [
+    {
+      "id": "reunion-2026",
+      "slug": "reunion-2026",
+      "title": {
+        "en": "Reunion 2026",
+        "bn": "পুনর্মিলনী ২০২৬"
+      },
+      "summary": {
+        "en": "The published poster invites members to Reunion 2026 on 27 December 2026 at Phuntsok Deshe Tibetan Community Hall. A start time was not printed.",
+        "bn": "প্রকাশিত পোস্টারে ২৭ ডিসেম্বর ২০২৬ তারিখে Phuntsok Deshe Tibetan Community Hall-এ পুনর্মিলনী ২০২৬-এর আমন্ত্রণ আছে। শুরুর সময় ছাপা হয়নি।"
+      },
+      "date": "2026-12-27",
+      "year": 2026,
+      "datePrecision": "day",
+      "held": false,
+      "location": {
+        "en": "Phuntsok Deshe Tibetan Community Hall",
+        "bn": "Phuntsok Deshe Tibetan Community Hall"
+      },
+      "image": "/images/events/reunion-poster.webp",
+      "video": null,
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/09/REUNION-POSTER.png"
+    },
+    {
+      "id": "agm-2026",
+      "slug": "annual-general-meeting-2026",
+      "title": {
+        "en": "Annual General Meeting",
+        "bn": "বার্ষিক সাধারণ সভা"
+      },
+      "summary": {
+        "en": "The notice page states that the Annual General Meeting was scheduled for 20 January 2026 and asks members to attend. A venue was not published.",
+        "bn": "নোটিশ পাতায় বার্ষিক সাধারণ সভা ২০ জানুয়ারি ২০২৬ তারিখে নির্ধারিত বলে জানানো হয়েছে এবং সদস্যদের উপস্থিত থাকতে বলা হয়েছে। স্থান প্রকাশিত হয়নি।"
+      },
+      "date": "2026-01-20",
+      "year": 2026,
+      "datePrecision": "day",
+      "held": true,
+      "location": null,
+      "image": "/images/events/agm-notice.webp",
+      "video": null,
+      "sourceUrl": "https://yellowsocietynewyork.org/notice/"
+    },
+    {
+      "id": "inauguration-2026",
+      "slug": "committee-inauguration-2026",
+      "title": {
+        "en": "2026 committee inauguration",
+        "bn": "২০২৬ কমিটির অভিষেক"
+      },
+      "summary": {
+        "en": "A public video is titled as the inauguration of Yellow Society New York, Inc.’s 2026 committee. A calendar date was not published separately from the year 2026.",
+        "bn": "একটি পাবলিক ভিডিওর শিরোনামে ইয়েলো সোসাইটি নিউ ইয়র্ক ইনক.-এর ২০২৬ কমিটির অভিষেক অনুষ্ঠিত হয়েছে বলা আছে। ২০২৬ সাল ছাড়া আলাদা তারিখ প্রকাশিত হয়নি।"
+      },
+      "date": null,
+      "year": 2026,
+      "datePrecision": "year",
+      "held": true,
+      "location": null,
+      "image": "/images/events/inauguration-ceremony.webp",
+      "video": "/videos/committee-inauguration-2026.mp4",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/Inauguration_Ceremony_page-0001-removebg-preview.png"
+    }
+  ]
+}

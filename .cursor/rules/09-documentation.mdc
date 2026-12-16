@@ -1,0 +1,12 @@
+---
+description: Documentation must match the implementation
+globs: "{README.md,MAINTAIN.md,CONTRIBUTING.md,SECURITY.md,CHANGELOG.md,docs/**/*.md}"
+alwaysApply: false
+---
+
+# Documentation
+
+- Document the commands and files that exist. Do not describe features that were not built.
+- Record missing legacy content as missing. Do not mark the migration complete while those gaps remain.
+- `MAINTAIN.md` is the operator guide. Update it when a content path or script changes.
+- Performance numbers in `docs/IMPLEMENTATION-REPORT.md` must come from a command that was actually run.

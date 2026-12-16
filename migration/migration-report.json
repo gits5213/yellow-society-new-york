@@ -1,0 +1,33 @@
+{
+  "generatedOn": "2026-12-16",
+  "migrationComplete": false,
+  "reason": "Some public legacy items were missing, under construction, or not real files. See missing and excluded.",
+  "counts": {
+    "membersPublished": 55,
+    "formerPresidentsOnPoster": 21,
+    "executiveCommittee2026": 15,
+    "earlierLabeledPhotographs": 15,
+    "memoryPhotographs": 64,
+    "documentsCopied": 6,
+    "videosCopied": 4,
+    "downloadedFiles": 180,
+    "downloadFailuresInFirstPass": 0
+  },
+  "missing": [
+    "Approved English constitution",
+    "Published telephone number and email address",
+    "Social media profile URLs",
+    "Individual late-member names",
+    "Membership category names, dues, and election rules as separate pages",
+    "Years of service for former presidents",
+    "Memory photographs numbered 1, 2, and 65 (65 downloaded as an HTML error page and was discarded)",
+    "Inauguration-Ceremony.pdf URL returned HTML, not a PDF",
+    "WordPress sitemap.xml"
+  ],
+  "excluded": [
+    "Kubio placeholder people on the former-president REST payload (Alexandra Monroe, Michael Tran, Sofia Delgado, Jamal Roberts)",
+    "Monthly Report page template text",
+    "ChatGPT-named decorative uploads that were not organizational records"
+  ],
+  "privacy": "Directory republishes names, registration numbers, and photographs already shown on the public All Members page. No personal phone, email, home address, nominee, or financial record was copied. Continued publication should be confirmed by the organization. Registration 678/687 is flagged in members.json."
+}

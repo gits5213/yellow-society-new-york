@@ -1,0 +1,1350 @@
+[
+  {
+    "source": "migration/originals/branding/logo-transparent-round.png",
+    "publicPath": "/images/branding/logo-transparent-round.webp",
+    "width": 720,
+    "height": 720,
+    "bytes": 96698
+  },
+  {
+    "source": "migration/originals/branding/page-banner.png",
+    "publicPath": "/images/branding/page-banner.webp",
+    "width": 1532,
+    "height": 778,
+    "bytes": 172608
+  },
+  {
+    "source": "migration/originals/committee/2026/ABWABUL-CHOWDHURY-ARBAB.png",
+    "publicPath": "/images/committee/2026/ABWABUL-CHOWDHURY-ARBAB.webp",
+    "width": 1170,
+    "height": 1344,
+    "bytes": 128890
+  },
+  {
+    "source": "migration/originals/committee/2026/MASUD-COWDHURY.png",
+    "publicPath": "/images/committee/2026/MASUD-COWDHURY.webp",
+    "width": 1171,
+    "height": 1343,
+    "bytes": 107884
+  },
+  {
+    "source": "migration/originals/committee/2026/MD-AL-MOMNUR-RASHID.png",
+    "publicPath": "/images/committee/2026/MD-AL-MOMNUR-RASHID.webp",
+    "width": 1171,
+    "height": 1343,
+    "bytes": 102850
+  },
+  {
+    "source": "migration/originals/committee/2026/MD-ARIF-HOSSAIN.png",
+    "publicPath": "/images/committee/2026/MD-ARIF-HOSSAIN.webp",
+    "width": 1168,
+    "height": 1347,
+    "bytes": 160766
+  },
+  {
+    "source": "migration/originals/committee/2026/MD-HASHAM-ALI.png",
+    "publicPath": "/images/committee/2026/MD-HASHAM-ALI.webp",
+    "width": 1171,
+    "height": 1343,
+    "bytes": 126852
+  },
+  {
+    "source": "migration/originals/committee/2026/MD-IQBAL-HOSSAIN-CHOWDHURY.png",
+    "publicPath": "/images/committee/2026/MD-IQBAL-HOSSAIN-CHOWDHURY.webp",
+    "width": 1171,
+    "height": 1343,
+    "bytes": 138116
+  },
+  {
+    "source": "migration/originals/committee/2026/MD-MAMUN-KHAN.png",
+    "publicPath": "/images/committee/2026/MD-MAMUN-KHAN.webp",
+    "width": 1171,
+    "height": 1343,
+    "bytes": 96552
+  },
+  {
+    "source": "migration/originals/committee/2026/MD-NIZAR-HOSSAIN.png",
+    "publicPath": "/images/committee/2026/MD-NIZAR-HOSSAIN.webp",
+    "width": 1171,
+    "height": 1343,
+    "bytes": 114082
+  },
+  {
+    "source": "migration/originals/committee/2026/MD-SIDDIQUR-RAHMAN.png",
+    "publicPath": "/images/committee/2026/MD-SIDDIQUR-RAHMAN.webp",
+    "width": 1171,
+    "height": 1343,
+    "bytes": 155704
+  },
+  {
+    "source": "migration/originals/committee/2026/MD-ZAHIR-UDDIN.png",
+    "publicPath": "/images/committee/2026/MD-ZAHIR-UDDIN.webp",
+    "width": 1171,
+    "height": 1343,
+    "bytes": 108212
+  },
+  {
+    "source": "migration/originals/committee/2026/MOHAMMAD-MOBARAK.png",
+    "publicPath": "/images/committee/2026/MOHAMMAD-MOBARAK.webp",
+    "width": 1171,
+    "height": 1343,
+    "bytes": 103798
+  },
+  {
+    "source": "migration/originals/committee/2026/MOHAMMED-HOSSAIN-FARID.png",
+    "publicPath": "/images/committee/2026/MOHAMMED-HOSSAIN-FARID.webp",
+    "width": 1170,
+    "height": 1344,
+    "bytes": 123244
+  },
+  {
+    "source": "migration/originals/committee/2026/SAIFULLAH-AL-SUMON-BHUIYAN.png",
+    "publicPath": "/images/committee/2026/SAIFULLAH-AL-SUMON-BHUIYAN.webp",
+    "width": 1171,
+    "height": 1343,
+    "bytes": 117630
+  },
+  {
+    "source": "migration/originals/committee/2026/SHAHEDUL-HQAUE-ROWSHAN.png",
+    "publicPath": "/images/committee/2026/SHAHEDUL-HQAUE-ROWSHAN.webp",
+    "width": 1171,
+    "height": 1343,
+    "bytes": 103322
+  },
+  {
+    "source": "migration/originals/committee/2026/SHAIKH-SAKENDER-ALI.png",
+    "publicPath": "/images/committee/2026/SHAIKH-SAKENDER-ALI.webp",
+    "width": 1171,
+    "height": 1343,
+    "bytes": 123382
+  },
+  {
+    "source": "migration/originals/committee/Akash.jpg",
+    "publicPath": "/images/committee/Akash.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 23128
+  },
+  {
+    "source": "migration/originals/committee/Cultural-Secretary-monirruzmaan.jpg",
+    "publicPath": "/images/committee/Cultural-Secretary-monirruzmaan.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 21522
+  },
+  {
+    "source": "migration/originals/committee/Executive-Member-Arbab.jpg",
+    "publicPath": "/images/committee/Executive-Member-Arbab.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 24984
+  },
+  {
+    "source": "migration/originals/committee/Executive-Member-shiblee.jpg",
+    "publicPath": "/images/committee/Executive-Member-shiblee.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 22452
+  },
+  {
+    "source": "migration/originals/committee/Executive-Member-siddik.jpg",
+    "publicPath": "/images/committee/Executive-Member-siddik.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 29552
+  },
+  {
+    "source": "migration/originals/committee/General-Sec-rowshan.jpg",
+    "publicPath": "/images/committee/General-Sec-rowshan.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 21792
+  },
+  {
+    "source": "migration/originals/committee/Joint-Secretary-Sudeb.jpg",
+    "publicPath": "/images/committee/Joint-Secretary-Sudeb.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 21214
+  },
+  {
+    "source": "migration/originals/committee/Joint-Treasurer-Sekender.jpg",
+    "publicPath": "/images/committee/Joint-Treasurer-Sekender.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 23632
+  },
+  {
+    "source": "migration/originals/committee/Office-Secretary.jpg",
+    "publicPath": "/images/committee/Office-Secretary.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 21642
+  },
+  {
+    "source": "migration/originals/committee/Organizing-Sec-hashim.jpg",
+    "publicPath": "/images/committee/Organizing-Sec-hashim.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 22558
+  },
+  {
+    "source": "migration/originals/committee/President-masud.jpg",
+    "publicPath": "/images/committee/President-masud.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 21510
+  },
+  {
+    "source": "migration/originals/committee/Publicity-Secretary.jpg",
+    "publicPath": "/images/committee/Publicity-Secretary.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 23140
+  },
+  {
+    "source": "migration/originals/committee/Sports-Secretary-shamim.jpg",
+    "publicPath": "/images/committee/Sports-Secretary-shamim.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 20976
+  },
+  {
+    "source": "migration/originals/committee/Treasurer-rashid-1.jpg",
+    "publicPath": "/images/committee/Treasurer-rashid-1.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 22982
+  },
+  {
+    "source": "migration/originals/committee/Vice-President-gafur.jpg",
+    "publicPath": "/images/committee/Vice-President-gafur.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 21242
+  },
+  {
+    "source": "migration/originals/committee/adobe-express-file-6.png",
+    "publicPath": "/images/committee/adobe-express-file-6.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 84794
+  },
+  {
+    "source": "migration/originals/committee/executive-committee-graphic.png",
+    "publicPath": "/images/committee/executive-committee-graphic.webp",
+    "width": 677,
+    "height": 369,
+    "bytes": 30798
+  },
+  {
+    "source": "migration/originals/committee/for-presentation.png",
+    "publicPath": "/images/committee/for-presentation.webp",
+    "width": 1360,
+    "height": 1157,
+    "bytes": 316912
+  },
+  {
+    "source": "migration/originals/documents/constitution/yellow-society-constitution.pdf",
+    "publicPath": "/documents/constitution/yellow-society-constitution.pdf",
+    "bytes": 2407008,
+    "copied": true
+  },
+  {
+    "source": "migration/originals/documents/forms/graveyard-application.pdf",
+    "publicPath": "/documents/forms/graveyard-application.pdf",
+    "bytes": 9365793,
+    "copied": true
+  },
+  {
+    "source": "migration/originals/documents/forms/membership-upgrade-24jul26.pdf",
+    "publicPath": "/documents/forms/membership-upgrade-24jul26.pdf",
+    "bytes": 1227575,
+    "copied": true
+  },
+  {
+    "source": "migration/originals/documents/forms/nvr-application-form.pdf",
+    "publicPath": "/documents/forms/nvr-application-form.pdf",
+    "bytes": 588808,
+    "copied": true
+  },
+  {
+    "source": "migration/originals/documents/magazines/ys-magazine-2025.pdf",
+    "publicPath": "/documents/magazines/ys-magazine-2025.pdf",
+    "bytes": 51267369,
+    "copied": true
+  },
+  {
+    "source": "migration/originals/documents/meetings/yellow-society-13th-meeting.pdf",
+    "publicPath": "/documents/meetings/yellow-society-13th-meeting.pdf",
+    "bytes": 4145713,
+    "copied": true
+  },
+  {
+    "source": "migration/originals/events/agm-notice.png",
+    "publicPath": "/images/events/agm-notice.webp",
+    "width": 303,
+    "height": 206,
+    "bytes": 6090
+  },
+  {
+    "source": "migration/originals/events/event-banner.png",
+    "publicPath": "/images/events/event-banner.webp",
+    "width": 2000,
+    "height": 667,
+    "bytes": 254086
+  },
+  {
+    "source": "migration/originals/events/inauguration-ceremony.png",
+    "publicPath": "/images/events/inauguration-ceremony.webp",
+    "width": 568,
+    "height": 439,
+    "bytes": 24104
+  },
+  {
+    "source": "migration/originals/events/reunion-poster.png",
+    "publicPath": "/images/events/reunion-poster.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 197662
+  },
+  {
+    "source": "migration/originals/former-presidents/AKHLAQUR-RAHMAN-APON.png",
+    "publicPath": "/images/former-presidents/AKHLAQUR-RAHMAN-APON.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 137350
+  },
+  {
+    "source": "migration/originals/former-presidents/ALI-AKKAS.png",
+    "publicPath": "/images/former-presidents/ALI-AKKAS.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 133902
+  },
+  {
+    "source": "migration/originals/former-presidents/ALTAF-HOSSAIN.png",
+    "publicPath": "/images/former-presidents/ALTAF-HOSSAIN.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 157468
+  },
+  {
+    "source": "migration/originals/former-presidents/BULU-MIAH.png",
+    "publicPath": "/images/former-presidents/BULU-MIAH.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 134808
+  },
+  {
+    "source": "migration/originals/former-presidents/GOLAM-MOHIUDDIN.png",
+    "publicPath": "/images/former-presidents/GOLAM-MOHIUDDIN.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 146228
+  },
+  {
+    "source": "migration/originals/former-presidents/K.h.iqbal_.png",
+    "publicPath": "/images/former-presidents/K.h.iqbal_.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 143024
+  },
+  {
+    "source": "migration/originals/former-presidents/LUTFOR-RAHMAN-TARAFDER.png",
+    "publicPath": "/images/former-presidents/LUTFOR-RAHMAN-TARAFDER.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 144346
+  },
+  {
+    "source": "migration/originals/former-presidents/MASUD-CHOWDHURY.png",
+    "publicPath": "/images/former-presidents/MASUD-CHOWDHURY.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 143394
+  },
+  {
+    "source": "migration/originals/former-presidents/MD-ABDUS-SALAM.png",
+    "publicPath": "/images/former-presidents/MD-ABDUS-SALAM.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 140702
+  },
+  {
+    "source": "migration/originals/former-presidents/MD-RASHID-MAMUN.png",
+    "publicPath": "/images/former-presidents/MD-RASHID-MAMUN.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 121548
+  },
+  {
+    "source": "migration/originals/former-presidents/MOHAMMAD-ABDUL-AWAL-BHUIYAN.png",
+    "publicPath": "/images/former-presidents/MOHAMMAD-ABDUL-AWAL-BHUIYAN.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 158982
+  },
+  {
+    "source": "migration/originals/former-presidents/MOHAMMAD-REZA-KHAN-DALU.png",
+    "publicPath": "/images/former-presidents/MOHAMMAD-REZA-KHAN-DALU.webp",
+    "width": 1130,
+    "height": 1392,
+    "bytes": 181102
+  },
+  {
+    "source": "migration/originals/former-presidents/MOHAMMED-ISLAM-ZAHIR.png",
+    "publicPath": "/images/former-presidents/MOHAMMED-ISLAM-ZAHIR.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 151758
+  },
+  {
+    "source": "migration/originals/former-presidents/MOHAMMED-MASUD-RANA.png",
+    "publicPath": "/images/former-presidents/MOHAMMED-MASUD-RANA.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 138142
+  },
+  {
+    "source": "migration/originals/former-presidents/ROBIN-KHAN-MAJLISH.png",
+    "publicPath": "/images/former-presidents/ROBIN-KHAN-MAJLISH.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 129928
+  },
+  {
+    "source": "migration/originals/former-presidents/SALMAN-ZAHID-JEWEL.png",
+    "publicPath": "/images/former-presidents/SALMAN-ZAHID-JEWEL.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 155838
+  },
+  {
+    "source": "migration/originals/former-presidents/SHAH-ALAM.png",
+    "publicPath": "/images/former-presidents/SHAH-ALAM.webp",
+    "width": 1120,
+    "height": 1404,
+    "bytes": 139854
+  },
+  {
+    "source": "migration/originals/former-presidents/SHAHIDULLAH-KHAN-MANIK.png",
+    "publicPath": "/images/former-presidents/SHAHIDULLAH-KHAN-MANIK.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 130992
+  },
+  {
+    "source": "migration/originals/former-presidents/SHEIKH-ELIAS-HABIB.png",
+    "publicPath": "/images/former-presidents/SHEIKH-ELIAS-HABIB.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 135366
+  },
+  {
+    "source": "migration/originals/former-presidents/TALUKDER-S-AHMED-SANU.png",
+    "publicPath": "/images/former-presidents/TALUKDER-S-AHMED-SANU.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 129540
+  },
+  {
+    "source": "migration/originals/former-presidents/ZAHIDUL-ISLAM-ZAHID.png",
+    "publicPath": "/images/former-presidents/ZAHIDUL-ISLAM-ZAHID.webp",
+    "width": 1131,
+    "height": 1391,
+    "bytes": 128638
+  },
+  {
+    "source": "migration/originals/former-presidents/all-former-presidents-collage.png",
+    "publicPath": "/images/former-presidents/all-former-presidents-collage.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 320946
+  },
+  {
+    "source": "migration/originals/gallery/home-feature-23423.jpg",
+    "publicPath": "/images/gallery/home-feature-23423.webp",
+    "width": 701,
+    "height": 607,
+    "bytes": 31552
+  },
+  {
+    "source": "migration/originals/gallery/memory/10.jpg",
+    "publicPath": "/images/gallery/memory/10.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 64062
+  },
+  {
+    "source": "migration/originals/gallery/memory/11.jpg",
+    "publicPath": "/images/gallery/memory/11.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 100050
+  },
+  {
+    "source": "migration/originals/gallery/memory/12.jpg",
+    "publicPath": "/images/gallery/memory/12.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 172544
+  },
+  {
+    "source": "migration/originals/gallery/memory/13.jpg",
+    "publicPath": "/images/gallery/memory/13.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 76482
+  },
+  {
+    "source": "migration/originals/gallery/memory/14.jpg",
+    "publicPath": "/images/gallery/memory/14.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 80646
+  },
+  {
+    "source": "migration/originals/gallery/memory/15.jpg",
+    "publicPath": "/images/gallery/memory/15.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 99274
+  },
+  {
+    "source": "migration/originals/gallery/memory/16.jpg",
+    "publicPath": "/images/gallery/memory/16.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 79362
+  },
+  {
+    "source": "migration/originals/gallery/memory/17.jpg",
+    "publicPath": "/images/gallery/memory/17.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 91706
+  },
+  {
+    "source": "migration/originals/gallery/memory/18.jpg",
+    "publicPath": "/images/gallery/memory/18.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 86182
+  },
+  {
+    "source": "migration/originals/gallery/memory/19.jpg",
+    "publicPath": "/images/gallery/memory/19.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 127778
+  },
+  {
+    "source": "migration/originals/gallery/memory/20.jpg",
+    "publicPath": "/images/gallery/memory/20.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 100460
+  },
+  {
+    "source": "migration/originals/gallery/memory/21.jpg",
+    "publicPath": "/images/gallery/memory/21.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 112042
+  },
+  {
+    "source": "migration/originals/gallery/memory/22.jpg",
+    "publicPath": "/images/gallery/memory/22.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 139060
+  },
+  {
+    "source": "migration/originals/gallery/memory/23.jpg",
+    "publicPath": "/images/gallery/memory/23.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 87998
+  },
+  {
+    "source": "migration/originals/gallery/memory/24.jpg",
+    "publicPath": "/images/gallery/memory/24.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 98884
+  },
+  {
+    "source": "migration/originals/gallery/memory/25.jpg",
+    "publicPath": "/images/gallery/memory/25.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 120418
+  },
+  {
+    "source": "migration/originals/gallery/memory/26.jpg",
+    "publicPath": "/images/gallery/memory/26.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 85498
+  },
+  {
+    "source": "migration/originals/gallery/memory/27.jpg",
+    "publicPath": "/images/gallery/memory/27.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 83722
+  },
+  {
+    "source": "migration/originals/gallery/memory/28.jpg",
+    "publicPath": "/images/gallery/memory/28.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 110498
+  },
+  {
+    "source": "migration/originals/gallery/memory/29.jpg",
+    "publicPath": "/images/gallery/memory/29.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 79206
+  },
+  {
+    "source": "migration/originals/gallery/memory/3.jpg",
+    "publicPath": "/images/gallery/memory/3.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 88078
+  },
+  {
+    "source": "migration/originals/gallery/memory/30.jpg",
+    "publicPath": "/images/gallery/memory/30.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 86332
+  },
+  {
+    "source": "migration/originals/gallery/memory/31.jpg",
+    "publicPath": "/images/gallery/memory/31.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 88500
+  },
+  {
+    "source": "migration/originals/gallery/memory/32.jpg",
+    "publicPath": "/images/gallery/memory/32.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 57666
+  },
+  {
+    "source": "migration/originals/gallery/memory/33.jpg",
+    "publicPath": "/images/gallery/memory/33.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 82528
+  },
+  {
+    "source": "migration/originals/gallery/memory/34.jpg",
+    "publicPath": "/images/gallery/memory/34.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 84872
+  },
+  {
+    "source": "migration/originals/gallery/memory/35.jpg",
+    "publicPath": "/images/gallery/memory/35.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 109198
+  },
+  {
+    "source": "migration/originals/gallery/memory/36.jpg",
+    "publicPath": "/images/gallery/memory/36.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 57336
+  },
+  {
+    "source": "migration/originals/gallery/memory/37.jpg",
+    "publicPath": "/images/gallery/memory/37.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 88444
+  },
+  {
+    "source": "migration/originals/gallery/memory/38.jpg",
+    "publicPath": "/images/gallery/memory/38.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 134430
+  },
+  {
+    "source": "migration/originals/gallery/memory/39.jpg",
+    "publicPath": "/images/gallery/memory/39.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 102164
+  },
+  {
+    "source": "migration/originals/gallery/memory/4.jpg",
+    "publicPath": "/images/gallery/memory/4.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 84232
+  },
+  {
+    "source": "migration/originals/gallery/memory/40.jpg",
+    "publicPath": "/images/gallery/memory/40.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 67658
+  },
+  {
+    "source": "migration/originals/gallery/memory/41.jpg",
+    "publicPath": "/images/gallery/memory/41.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 74266
+  },
+  {
+    "source": "migration/originals/gallery/memory/42.jpg",
+    "publicPath": "/images/gallery/memory/42.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 58630
+  },
+  {
+    "source": "migration/originals/gallery/memory/43.jpg",
+    "publicPath": "/images/gallery/memory/43.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 61194
+  },
+  {
+    "source": "migration/originals/gallery/memory/44.jpg",
+    "publicPath": "/images/gallery/memory/44.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 52072
+  },
+  {
+    "source": "migration/originals/gallery/memory/45.jpg",
+    "publicPath": "/images/gallery/memory/45.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 70438
+  },
+  {
+    "source": "migration/originals/gallery/memory/46.jpg",
+    "publicPath": "/images/gallery/memory/46.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 44630
+  },
+  {
+    "source": "migration/originals/gallery/memory/47.jpg",
+    "publicPath": "/images/gallery/memory/47.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 68500
+  },
+  {
+    "source": "migration/originals/gallery/memory/48.jpg",
+    "publicPath": "/images/gallery/memory/48.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 78632
+  },
+  {
+    "source": "migration/originals/gallery/memory/49.jpg",
+    "publicPath": "/images/gallery/memory/49.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 143480
+  },
+  {
+    "source": "migration/originals/gallery/memory/5.jpg",
+    "publicPath": "/images/gallery/memory/5.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 73376
+  },
+  {
+    "source": "migration/originals/gallery/memory/50.jpg",
+    "publicPath": "/images/gallery/memory/50.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 81292
+  },
+  {
+    "source": "migration/originals/gallery/memory/51.jpg",
+    "publicPath": "/images/gallery/memory/51.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 77174
+  },
+  {
+    "source": "migration/originals/gallery/memory/52.jpg",
+    "publicPath": "/images/gallery/memory/52.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 205170
+  },
+  {
+    "source": "migration/originals/gallery/memory/53.jpg",
+    "publicPath": "/images/gallery/memory/53.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 95098
+  },
+  {
+    "source": "migration/originals/gallery/memory/54.jpg",
+    "publicPath": "/images/gallery/memory/54.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 169056
+  },
+  {
+    "source": "migration/originals/gallery/memory/55.jpg",
+    "publicPath": "/images/gallery/memory/55.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 136000
+  },
+  {
+    "source": "migration/originals/gallery/memory/56.jpg",
+    "publicPath": "/images/gallery/memory/56.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 71364
+  },
+  {
+    "source": "migration/originals/gallery/memory/57.jpg",
+    "publicPath": "/images/gallery/memory/57.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 125542
+  },
+  {
+    "source": "migration/originals/gallery/memory/58.jpg",
+    "publicPath": "/images/gallery/memory/58.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 91450
+  },
+  {
+    "source": "migration/originals/gallery/memory/59-3.jpg",
+    "publicPath": "/images/gallery/memory/59-3.webp",
+    "width": 1400,
+    "height": 1050,
+    "bytes": 98904
+  },
+  {
+    "source": "migration/originals/gallery/memory/59.jpg",
+    "publicPath": "/images/gallery/memory/59.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 82424
+  },
+  {
+    "source": "migration/originals/gallery/memory/6.jpg",
+    "publicPath": "/images/gallery/memory/6.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 84078
+  },
+  {
+    "source": "migration/originals/gallery/memory/60.jpg",
+    "publicPath": "/images/gallery/memory/60.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 68916
+  },
+  {
+    "source": "migration/originals/gallery/memory/61.jpg",
+    "publicPath": "/images/gallery/memory/61.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 112020
+  },
+  {
+    "source": "migration/originals/gallery/memory/62.jpg",
+    "publicPath": "/images/gallery/memory/62.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 179090
+  },
+  {
+    "source": "migration/originals/gallery/memory/63.jpg",
+    "publicPath": "/images/gallery/memory/63.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 88288
+  },
+  {
+    "source": "migration/originals/gallery/memory/64.jpg",
+    "publicPath": "/images/gallery/memory/64.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 88316
+  },
+  {
+    "source": "migration/originals/gallery/memory/66.jpg",
+    "publicPath": "/images/gallery/memory/66.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 97216
+  },
+  {
+    "source": "migration/originals/gallery/memory/7.jpg",
+    "publicPath": "/images/gallery/memory/7.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 71394
+  },
+  {
+    "source": "migration/originals/gallery/memory/8.jpg",
+    "publicPath": "/images/gallery/memory/8.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 104846
+  },
+  {
+    "source": "migration/originals/gallery/memory/9.jpg",
+    "publicPath": "/images/gallery/memory/9.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 80726
+  },
+  {
+    "source": "migration/originals/members/ABID-CHOWDHURY-AKASH.jpg",
+    "publicPath": "/images/members/ABID-CHOWDHURY-AKASH.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 40472
+  },
+  {
+    "source": "migration/originals/members/ABWABUL-CHOWDHURY-ARBAB.jpg",
+    "publicPath": "/images/members/ABWABUL-CHOWDHURY-ARBAB.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 42382
+  },
+  {
+    "source": "migration/originals/members/AKHLAQUR-RAHMAN-APON-1.jpg",
+    "publicPath": "/images/members/AKHLAQUR-RAHMAN-APON-1.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 41016
+  },
+  {
+    "source": "migration/originals/members/ALI-AKKAS-1.jpg",
+    "publicPath": "/images/members/ALI-AKKAS-1.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 38452
+  },
+  {
+    "source": "migration/originals/members/ALTAF-HOSSAIN-1.jpg",
+    "publicPath": "/images/members/ALTAF-HOSSAIN-1.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 39944
+  },
+  {
+    "source": "migration/originals/members/ANWAR-HOSSAIN-LIPU.jpg",
+    "publicPath": "/images/members/ANWAR-HOSSAIN-LIPU.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 41202
+  },
+  {
+    "source": "migration/originals/members/DALAOUR-HOSSEN-886.jpg",
+    "publicPath": "/images/members/DALAOUR-HOSSEN-886.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 38428
+  },
+  {
+    "source": "migration/originals/members/GOLAM-MOHIUDDIN-1.jpg",
+    "publicPath": "/images/members/GOLAM-MOHIUDDIN-1.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 42098
+  },
+  {
+    "source": "migration/originals/members/HABIBUR-RAHMAN-TUHIN.jpg",
+    "publicPath": "/images/members/HABIBUR-RAHMAN-TUHIN.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 41484
+  },
+  {
+    "source": "migration/originals/members/KABIR-HUMAYUN.jpg",
+    "publicPath": "/images/members/KABIR-HUMAYUN.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 38720
+  },
+  {
+    "source": "migration/originals/members/LUTFOR-RAHMAN-697.jpg",
+    "publicPath": "/images/members/LUTFOR-RAHMAN-697.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 37380
+  },
+  {
+    "source": "migration/originals/members/MASUD-CHOWDHURY-1.jpg",
+    "publicPath": "/images/members/MASUD-CHOWDHURY-1.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 41146
+  },
+  {
+    "source": "migration/originals/members/MD-ABDUS-SALAM-1.jpg",
+    "publicPath": "/images/members/MD-ABDUS-SALAM-1.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 39170
+  },
+  {
+    "source": "migration/originals/members/MD-AL-MOMINUR-RASHID.jpg",
+    "publicPath": "/images/members/MD-AL-MOMINUR-RASHID.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 42186
+  },
+  {
+    "source": "migration/originals/members/MD-ARIF-HOSSAIN-769.jpg",
+    "publicPath": "/images/members/MD-ARIF-HOSSAIN-769.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 38230
+  },
+  {
+    "source": "migration/originals/members/MD-ASADUZZAMAN.jpg",
+    "publicPath": "/images/members/MD-ASADUZZAMAN.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 40228
+  },
+  {
+    "source": "migration/originals/members/MD-HASHAM-ALI.jpg",
+    "publicPath": "/images/members/MD-HASHAM-ALI.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 40816
+  },
+  {
+    "source": "migration/originals/members/MD-MIZANUR-RAHMAN-863.jpg",
+    "publicPath": "/images/members/MD-MIZANUR-RAHMAN-863.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 41334
+  },
+  {
+    "source": "migration/originals/members/MD-RAFIQUL-ISLAM-861.jpg",
+    "publicPath": "/images/members/MD-RAFIQUL-ISLAM-861.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 37732
+  },
+  {
+    "source": "migration/originals/members/MD-RAFIQUL-ISLAM-887.jpg",
+    "publicPath": "/images/members/MD-RAFIQUL-ISLAM-887.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 37274
+  },
+  {
+    "source": "migration/originals/members/MD-RASHID-MAMUN-2.jpg",
+    "publicPath": "/images/members/MD-RASHID-MAMUN-2.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 39548
+  },
+  {
+    "source": "migration/originals/members/MD-SHAMIM-CHOWDHURY.jpg",
+    "publicPath": "/images/members/MD-SHAMIM-CHOWDHURY.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 42578
+  },
+  {
+    "source": "migration/originals/members/MD-ZIAUR-RAHMAN.jpg",
+    "publicPath": "/images/members/MD-ZIAUR-RAHMAN.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 44874
+  },
+  {
+    "source": "migration/originals/members/MOHAMMAD-ABDUL-AWAL-BHUIYAN-1.jpg",
+    "publicPath": "/images/members/MOHAMMAD-ABDUL-AWAL-BHUIYAN-1.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 44378
+  },
+  {
+    "source": "migration/originals/members/MOHAMMAD-SIDDIQUR-RAHMAN.jpg",
+    "publicPath": "/images/members/MOHAMMAD-SIDDIQUR-RAHMAN.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 45506
+  },
+  {
+    "source": "migration/originals/members/MOHAMMED-HOSSAIN-AHMED-BHUIYAN.jpg",
+    "publicPath": "/images/members/MOHAMMED-HOSSAIN-AHMED-BHUIYAN.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 43570
+  },
+  {
+    "source": "migration/originals/members/MOHAMMED-HOSSAIN-FARID-043.jpg",
+    "publicPath": "/images/members/MOHAMMED-HOSSAIN-FARID-043.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 42486
+  },
+  {
+    "source": "migration/originals/members/MOHAMMED-ISLAM-ZAHIR-1.jpg",
+    "publicPath": "/images/members/MOHAMMED-ISLAM-ZAHIR-1.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 42084
+  },
+  {
+    "source": "migration/originals/members/MOHAMMED-MASUD-RANA-1.jpg",
+    "publicPath": "/images/members/MOHAMMED-MASUD-RANA-1.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 41092
+  },
+  {
+    "source": "migration/originals/members/MOHAMMED-MONIRUZZAMAN.jpg",
+    "publicPath": "/images/members/MOHAMMED-MONIRUZZAMAN.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 42308
+  },
+  {
+    "source": "migration/originals/members/MOINUDDIN-788.jpg",
+    "publicPath": "/images/members/MOINUDDIN-788.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 39522
+  },
+  {
+    "source": "migration/originals/members/MORSHID-KHAN-SHIBLEE2-copy.jpg",
+    "publicPath": "/images/members/MORSHID-KHAN-SHIBLEE2-copy.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 41974
+  },
+  {
+    "source": "migration/originals/members/MOSHARAF-HOSSAIN-828.jpg",
+    "publicPath": "/images/members/MOSHARAF-HOSSAIN-828.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 37526
+  },
+  {
+    "source": "migration/originals/members/Mohammad-Mashiur-Rahman.jpg",
+    "publicPath": "/images/members/Mohammad-Mashiur-Rahman.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 41180
+  },
+  {
+    "source": "migration/originals/members/REG-020-MD-MAMUN-KHAN.jpg",
+    "publicPath": "/images/members/REG-020-MD-MAMUN-KHAN.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 38342
+  },
+  {
+    "source": "migration/originals/members/REG-340-FIAZ-KHAN.jpg",
+    "publicPath": "/images/members/REG-340-FIAZ-KHAN.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 37864
+  },
+  {
+    "source": "migration/originals/members/REG-813-MD-NIZAR-HOSSAIN.jpg",
+    "publicPath": "/images/members/REG-813-MD-NIZAR-HOSSAIN.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 38854
+  },
+  {
+    "source": "migration/originals/members/REG-830-MOHAMMAD-MOBARAK.jpg",
+    "publicPath": "/images/members/REG-830-MOHAMMAD-MOBARAK.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 38858
+  },
+  {
+    "source": "migration/originals/members/REG-834-MD-IQBAL-HOSSAIN-CHOWDHURY-1.jpg",
+    "publicPath": "/images/members/REG-834-MD-IQBAL-HOSSAIN-CHOWDHURY-1.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 41382
+  },
+  {
+    "source": "migration/originals/members/ROBIN-KHAN-MAJLASH.jpg",
+    "publicPath": "/images/members/ROBIN-KHAN-MAJLASH.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 40398
+  },
+  {
+    "source": "migration/originals/members/SAIFULLAH-AL-SUMON-bHUIYAN-1.jpg",
+    "publicPath": "/images/members/SAIFULLAH-AL-SUMON-bHUIYAN-1.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 41974
+  },
+  {
+    "source": "migration/originals/members/SALMAN-ZAHID-JEWEL-1.jpg",
+    "publicPath": "/images/members/SALMAN-ZAHID-JEWEL-1.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 41420
+  },
+  {
+    "source": "migration/originals/members/SHAH-ALAM-1.jpg",
+    "publicPath": "/images/members/SHAH-ALAM-1.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 38632
+  },
+  {
+    "source": "migration/originals/members/SHAHEDUL-HAQUE-ROWSHAN.jpg",
+    "publicPath": "/images/members/SHAHEDUL-HAQUE-ROWSHAN.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 42012
+  },
+  {
+    "source": "migration/originals/members/SHAHIDULLAH-KHAN-MANIK-2.jpg",
+    "publicPath": "/images/members/SHAHIDULLAH-KHAN-MANIK-2.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 40834
+  },
+  {
+    "source": "migration/originals/members/SHAIKH-SAKENDER-ALI.jpg",
+    "publicPath": "/images/members/SHAIKH-SAKENDER-ALI.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 41962
+  },
+  {
+    "source": "migration/originals/members/SHAMIM-GAFUR.jpg",
+    "publicPath": "/images/members/SHAMIM-GAFUR.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 40412
+  },
+  {
+    "source": "migration/originals/members/SHEIKH-ELIAS-HABIB-1.jpg",
+    "publicPath": "/images/members/SHEIKH-ELIAS-HABIB-1.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 41094
+  },
+  {
+    "source": "migration/originals/members/SUDEB-CHANDRA-HALDER.jpg",
+    "publicPath": "/images/members/SUDEB-CHANDRA-HALDER.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 42088
+  },
+  {
+    "source": "migration/originals/members/Siraj-Uddin-Mazumder-.jpg",
+    "publicPath": "/images/members/Siraj-Uddin-Mazumder-.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 39624
+  },
+  {
+    "source": "migration/originals/members/TALUKDER-S-AHMED-SANU.jpg",
+    "publicPath": "/images/members/TALUKDER-S-AHMED-SANU.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 40020
+  },
+  {
+    "source": "migration/originals/members/ZAHIDUL-ISLAM-ZAHID-1.jpg",
+    "publicPath": "/images/members/ZAHIDUL-ISLAM-ZAHID-1.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 40100
+  },
+  {
+    "source": "migration/originals/members/md-al-aminur-rashid.jpg",
+    "publicPath": "/images/members/md-al-aminur-rashid.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 42146
+  },
+  {
+    "source": "migration/originals/members/mohammed-m-mazumder.jpg",
+    "publicPath": "/images/members/mohammed-m-mazumder.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 44454
+  },
+  {
+    "source": "migration/originals/members/reg-687-akm-abu-hanif.jpg",
+    "publicPath": "/images/members/reg-687-akm-abu-hanif.webp",
+    "width": 1200,
+    "height": 936,
+    "bytes": 39234
+  },
+  {
+    "source": "migration/originals/memorials/late-member-banner.png",
+    "publicPath": "/images/memorials/late-member-banner.webp",
+    "width": 1360,
+    "height": 1157,
+    "bytes": 356758
+  },
+  {
+    "source": "migration/originals/resources/consulate-general-of-bangladesh.png",
+    "publicPath": "/images/resources/consulate-general-of-bangladesh.webp",
+    "width": 408,
+    "height": 82,
+    "bytes": 4514
+  },
+  {
+    "source": "migration/originals/resources/nvr.png",
+    "publicPath": "/images/resources/nvr.webp",
+    "width": 435,
+    "height": 319,
+    "bytes": 22220
+  },
+  {
+    "source": "migration/originals/videos/committee-inauguration-2026.mp4",
+    "publicPath": "/videos/committee-inauguration-2026.mp4",
+    "bytes": 9198861,
+    "copied": true
+  },
+  {
+    "source": "migration/originals/videos/memory.mp4",
+    "publicPath": "/videos/memory.mp4",
+    "bytes": 39784999,
+    "copied": true
+  },
+  {
+    "source": "migration/originals/videos/ys-news-1.mp4",
+    "publicPath": "/videos/ys-news-1.mp4",
+    "bytes": 11925914,
+    "copied": true
+  },
+  {
+    "source": "migration/originals/videos/ys-news-3.mp4",
+    "publicPath": "/videos/ys-news-3.mp4",
+    "bytes": 12052874,
+    "copied": true
+  }
+]

@@ -1,0 +1,661 @@
+{
+  "albums": [
+    {
+      "id": "memory",
+      "title": {
+        "en": "Yellow Society Memory",
+        "bn": "ইয়েলো সোসাইটি স্মৃতি"
+      },
+      "description": {
+        "en": "Photographs published in the Yellow Society Memory section of the archive page. Individual captions and years were not published. Image numbers 1, 2, and 65 were not available as image files.",
+        "bn": "আর্কাইভ পাতার Yellow Society Memory অংশে প্রকাশিত আলোকচিত্র। আলাদা ক্যাপশন বা বছর প্রকাশিত হয়নি। ১, ২ ও ৬৫ নম্বর ছবি ফাইল হিসেবে পাওয়া যায়নি।"
+      },
+      "year": null,
+      "cover": "/images/gallery/memory/12.webp",
+      "images": [
+        {
+          "id": "memory-3",
+          "src": "/images/gallery/memory/3.webp",
+          "alt": {
+            "en": "Historical photograph 3 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 3"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-4",
+          "src": "/images/gallery/memory/4.webp",
+          "alt": {
+            "en": "Historical photograph 4 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 4"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-5",
+          "src": "/images/gallery/memory/5.webp",
+          "alt": {
+            "en": "Historical photograph 5 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 5"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-6",
+          "src": "/images/gallery/memory/6.webp",
+          "alt": {
+            "en": "Historical photograph 6 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 6"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-7",
+          "src": "/images/gallery/memory/7.webp",
+          "alt": {
+            "en": "Historical photograph 7 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 7"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-8",
+          "src": "/images/gallery/memory/8.webp",
+          "alt": {
+            "en": "Historical photograph 8 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 8"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-9",
+          "src": "/images/gallery/memory/9.webp",
+          "alt": {
+            "en": "Historical photograph 9 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 9"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-10",
+          "src": "/images/gallery/memory/10.webp",
+          "alt": {
+            "en": "Historical photograph 10 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 10"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-11",
+          "src": "/images/gallery/memory/11.webp",
+          "alt": {
+            "en": "Historical photograph 11 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 11"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-12",
+          "src": "/images/gallery/memory/12.webp",
+          "alt": {
+            "en": "Historical photograph 12 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 12"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-13",
+          "src": "/images/gallery/memory/13.webp",
+          "alt": {
+            "en": "Historical photograph 13 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 13"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-14",
+          "src": "/images/gallery/memory/14.webp",
+          "alt": {
+            "en": "Historical photograph 14 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 14"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-15",
+          "src": "/images/gallery/memory/15.webp",
+          "alt": {
+            "en": "Historical photograph 15 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 15"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-16",
+          "src": "/images/gallery/memory/16.webp",
+          "alt": {
+            "en": "Historical photograph 16 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 16"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-17",
+          "src": "/images/gallery/memory/17.webp",
+          "alt": {
+            "en": "Historical photograph 17 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 17"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-18",
+          "src": "/images/gallery/memory/18.webp",
+          "alt": {
+            "en": "Historical photograph 18 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 18"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-19",
+          "src": "/images/gallery/memory/19.webp",
+          "alt": {
+            "en": "Historical photograph 19 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 19"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-20",
+          "src": "/images/gallery/memory/20.webp",
+          "alt": {
+            "en": "Historical photograph 20 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 20"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-21",
+          "src": "/images/gallery/memory/21.webp",
+          "alt": {
+            "en": "Historical photograph 21 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 21"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-22",
+          "src": "/images/gallery/memory/22.webp",
+          "alt": {
+            "en": "Historical photograph 22 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 22"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-23",
+          "src": "/images/gallery/memory/23.webp",
+          "alt": {
+            "en": "Historical photograph 23 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 23"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-24",
+          "src": "/images/gallery/memory/24.webp",
+          "alt": {
+            "en": "Historical photograph 24 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 24"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-25",
+          "src": "/images/gallery/memory/25.webp",
+          "alt": {
+            "en": "Historical photograph 25 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 25"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-26",
+          "src": "/images/gallery/memory/26.webp",
+          "alt": {
+            "en": "Historical photograph 26 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 26"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-27",
+          "src": "/images/gallery/memory/27.webp",
+          "alt": {
+            "en": "Historical photograph 27 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 27"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-28",
+          "src": "/images/gallery/memory/28.webp",
+          "alt": {
+            "en": "Historical photograph 28 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 28"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-29",
+          "src": "/images/gallery/memory/29.webp",
+          "alt": {
+            "en": "Historical photograph 29 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 29"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-30",
+          "src": "/images/gallery/memory/30.webp",
+          "alt": {
+            "en": "Historical photograph 30 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 30"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-31",
+          "src": "/images/gallery/memory/31.webp",
+          "alt": {
+            "en": "Historical photograph 31 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 31"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-32",
+          "src": "/images/gallery/memory/32.webp",
+          "alt": {
+            "en": "Historical photograph 32 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 32"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-33",
+          "src": "/images/gallery/memory/33.webp",
+          "alt": {
+            "en": "Historical photograph 33 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 33"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-34",
+          "src": "/images/gallery/memory/34.webp",
+          "alt": {
+            "en": "Historical photograph 34 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 34"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-35",
+          "src": "/images/gallery/memory/35.webp",
+          "alt": {
+            "en": "Historical photograph 35 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 35"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-36",
+          "src": "/images/gallery/memory/36.webp",
+          "alt": {
+            "en": "Historical photograph 36 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 36"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-37",
+          "src": "/images/gallery/memory/37.webp",
+          "alt": {
+            "en": "Historical photograph 37 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 37"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-38",
+          "src": "/images/gallery/memory/38.webp",
+          "alt": {
+            "en": "Historical photograph 38 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 38"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-39",
+          "src": "/images/gallery/memory/39.webp",
+          "alt": {
+            "en": "Historical photograph 39 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 39"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-40",
+          "src": "/images/gallery/memory/40.webp",
+          "alt": {
+            "en": "Historical photograph 40 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 40"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-41",
+          "src": "/images/gallery/memory/41.webp",
+          "alt": {
+            "en": "Historical photograph 41 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 41"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-42",
+          "src": "/images/gallery/memory/42.webp",
+          "alt": {
+            "en": "Historical photograph 42 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 42"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-43",
+          "src": "/images/gallery/memory/43.webp",
+          "alt": {
+            "en": "Historical photograph 43 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 43"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-44",
+          "src": "/images/gallery/memory/44.webp",
+          "alt": {
+            "en": "Historical photograph 44 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 44"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-45",
+          "src": "/images/gallery/memory/45.webp",
+          "alt": {
+            "en": "Historical photograph 45 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 45"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-46",
+          "src": "/images/gallery/memory/46.webp",
+          "alt": {
+            "en": "Historical photograph 46 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 46"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-47",
+          "src": "/images/gallery/memory/47.webp",
+          "alt": {
+            "en": "Historical photograph 47 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 47"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-48",
+          "src": "/images/gallery/memory/48.webp",
+          "alt": {
+            "en": "Historical photograph 48 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 48"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-49",
+          "src": "/images/gallery/memory/49.webp",
+          "alt": {
+            "en": "Historical photograph 49 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 49"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-50",
+          "src": "/images/gallery/memory/50.webp",
+          "alt": {
+            "en": "Historical photograph 50 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 50"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-51",
+          "src": "/images/gallery/memory/51.webp",
+          "alt": {
+            "en": "Historical photograph 51 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 51"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-52",
+          "src": "/images/gallery/memory/52.webp",
+          "alt": {
+            "en": "Historical photograph 52 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 52"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-53",
+          "src": "/images/gallery/memory/53.webp",
+          "alt": {
+            "en": "Historical photograph 53 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 53"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-54",
+          "src": "/images/gallery/memory/54.webp",
+          "alt": {
+            "en": "Historical photograph 54 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 54"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-55",
+          "src": "/images/gallery/memory/55.webp",
+          "alt": {
+            "en": "Historical photograph 55 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 55"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-56",
+          "src": "/images/gallery/memory/56.webp",
+          "alt": {
+            "en": "Historical photograph 56 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 56"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-57",
+          "src": "/images/gallery/memory/57.webp",
+          "alt": {
+            "en": "Historical photograph 57 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 57"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-58",
+          "src": "/images/gallery/memory/58.webp",
+          "alt": {
+            "en": "Historical photograph 58 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 58"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-59",
+          "src": "/images/gallery/memory/59.webp",
+          "alt": {
+            "en": "Historical photograph 59 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 59"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-60",
+          "src": "/images/gallery/memory/60.webp",
+          "alt": {
+            "en": "Historical photograph 60 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 60"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-61",
+          "src": "/images/gallery/memory/61.webp",
+          "alt": {
+            "en": "Historical photograph 61 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 61"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-62",
+          "src": "/images/gallery/memory/62.webp",
+          "alt": {
+            "en": "Historical photograph 62 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 62"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-63",
+          "src": "/images/gallery/memory/63.webp",
+          "alt": {
+            "en": "Historical photograph 63 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 63"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-64",
+          "src": "/images/gallery/memory/64.webp",
+          "alt": {
+            "en": "Historical photograph 64 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 64"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-66",
+          "src": "/images/gallery/memory/66.webp",
+          "alt": {
+            "en": "Historical photograph 66 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র 66"
+          },
+          "caption": null
+        },
+        {
+          "id": "memory-59-3",
+          "src": "/images/gallery/memory/59-3.webp",
+          "alt": {
+            "en": "Historical photograph 59-3 from the Yellow Society Memory archive",
+            "bn": "ইয়েলো সোসাইটি স্মৃতি আর্কাইভের ঐতিহাসিক আলোকচিত্র ৫৯-৩"
+          },
+          "caption": null
+        }
+      ]
+    },
+    {
+      "id": "reunion-2026",
+      "title": {
+        "en": "Reunion 2026",
+        "bn": "পুনর্মিলনী ২০২৬"
+      },
+      "description": {
+        "en": "Poster published for Reunion 2026.",
+        "bn": "পুনর্মিলনী ২০২৬-এর প্রকাশিত পোস্টার।"
+      },
+      "year": 2026,
+      "cover": "/images/events/reunion-poster.webp",
+      "images": [
+        {
+          "id": "reunion-poster",
+          "src": "/images/events/reunion-poster.webp",
+          "alt": {
+            "en": "Reunion 2026 poster",
+            "bn": "পুনর্মিলনী ২০২৬ পোস্টার"
+          },
+          "caption": {
+            "en": "27 December 2026, Phuntsok Deshe Tibetan Community Hall",
+            "bn": "২৭ ডিসেম্বর ২০২৬, Phuntsok Deshe Tibetan Community Hall"
+          }
+        }
+      ]
+    },
+    {
+      "id": "leadership-posters",
+      "title": {
+        "en": "Leadership posters",
+        "bn": "নেতৃত্বের পোস্টার"
+      },
+      "description": {
+        "en": "Posters published for the 2026 executive committee and former presidents.",
+        "bn": "২০২৬ নির্বাহী কমিটি ও প্রাক্তন সভাপতিদের প্রকাশিত পোস্টার।"
+      },
+      "year": 2026,
+      "cover": "/images/committee/for-presentation.webp",
+      "images": [
+        {
+          "id": "ec-poster",
+          "src": "/images/committee/for-presentation.webp",
+          "alt": {
+            "en": "Executive Committee 2026 poster",
+            "bn": "নির্বাহী কমিটি ২০২৬ পোস্টার"
+          },
+          "caption": {
+            "en": "Executive Committee 2026",
+            "bn": "নির্বাহী কমিটি ২০২৬"
+          }
+        },
+        {
+          "id": "fp-poster",
+          "src": "/images/former-presidents/all-former-presidents-collage.webp",
+          "alt": {
+            "en": "Former presidents poster",
+            "bn": "প্রাক্তন সভাপতিদের পোস্টার"
+          },
+          "caption": {
+            "en": "Our Former Presidents",
+            "bn": "আমাদের প্রাক্তন সভাপতিগণ"
+          }
+        }
+      ]
+    }
+  ]
+}

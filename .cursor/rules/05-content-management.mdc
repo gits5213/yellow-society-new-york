@@ -1,0 +1,15 @@
+---
+description: How organizational content is stored and what must not be published
+globs: src/{data,content,schemas}/**/*
+alwaysApply: false
+---
+
+# Content
+
+- Edit `src/data/*.json` and `src/content/{en,bn}` for day-to-day updates.
+- `scripts/build-content-data.py` regenerates those files from the migration snapshot and will overwrite hand edits.
+- Every public member, officer, and former president needs a source on the legacy site. Registration numbers stay unique.
+- Do not publish phone numbers, home addresses, nominees, medical notes, or dues.
+- Proposed mission, vision, and values stay labeled as not adopted.
+- Bengali narrative that is not a quotation from a Bengali source is marked for human review.
+- News articles are Markdown with `title`, `date`, `category`, and `summary` frontmatter.

@@ -1,0 +1,382 @@
+{
+  "committees": [
+    {
+      "id": "executive-2026",
+      "year": 2026,
+      "title": {
+        "en": "Executive Committee 2026",
+        "bn": "নির্বাহী কমিটি ২০২৬"
+      },
+      "summary": {
+        "en": "Offices and names are taken from the poster titled Executive Committee 2026 published on the legacy website.",
+        "bn": "পদ ও নাম লিগ্যাসি ওয়েবসাইটে প্রকাশিত “Executive Committee 2026” পোস্টার থেকে নেওয়া হয়েছে। বাংলা অনুবাদ যাচাই প্রয়োজন।"
+      },
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/for-presentation.png",
+      "poster": "/images/committee/for-presentation.webp",
+      "members": [
+        {
+          "id": "ec26-president",
+          "role": {
+            "en": "President",
+            "bn": "সভাপতি"
+          },
+          "name": "Masud Chowdhury",
+          "photo": "/images/committee/2026/MASUD-COWDHURY.webp",
+          "memberId": "reg-382",
+          "notes": []
+        },
+        {
+          "id": "ec26-vp",
+          "role": {
+            "en": "Vice President",
+            "bn": "সহ-সভাপতি"
+          },
+          "name": "Md. Mamun Khan",
+          "photo": "/images/committee/2026/MD-MAMUN-KHAN.webp",
+          "memberId": "reg-020",
+          "notes": []
+        },
+        {
+          "id": "ec26-gs",
+          "role": {
+            "en": "General Secretary",
+            "bn": "সাধারণ সম্পাদক"
+          },
+          "name": "Shahedul Haque (Rowshan)",
+          "photo": "/images/committee/2026/SHAHEDUL-HQAUE-ROWSHAN.webp",
+          "memberId": "reg-665",
+          "notes": [
+            "The poster prints Shahedul Haque (Rowshan). The member directory prints Shahedul Haque Rowshan."
+          ]
+        },
+        {
+          "id": "ec26-js",
+          "role": {
+            "en": "Joint Secretary",
+            "bn": "যুগ্ম সম্পাদক"
+          },
+          "name": "Md. Hasham Ali",
+          "photo": "/images/committee/2026/MD-HASHAM-ALI.webp",
+          "memberId": "reg-803",
+          "notes": []
+        },
+        {
+          "id": "ec26-org",
+          "role": {
+            "en": "Organizing Secretary",
+            "bn": "সাংগঠনিক সম্পাদক"
+          },
+          "name": "Saifullah A. Bhuiyan",
+          "photo": "/images/committee/2026/SAIFULLAH-AL-SUMON-BHUIYAN.webp",
+          "memberId": "reg-821",
+          "notes": [
+            "The poster shortens the name to Saifullah A. Bhuiyan. The member directory prints Saifullah Al Sumon Bhuiyan."
+          ]
+        },
+        {
+          "id": "ec26-treasurer",
+          "role": {
+            "en": "Treasurer",
+            "bn": "কোষাধ্যক্ষ"
+          },
+          "name": "Md. Al Mominur Rashid",
+          "photo": "/images/committee/2026/MD-AL-MOMNUR-RASHID.webp",
+          "memberId": "reg-811",
+          "notes": ["Spelling follows the published file name and member directory: Mominur."]
+        },
+        {
+          "id": "ec26-jt",
+          "role": {
+            "en": "Joint Treasurer",
+            "bn": "যুগ্ম কোষাধ্যক্ষ"
+          },
+          "name": "Shaikh Sakender Ali",
+          "photo": "/images/committee/2026/SHAIKH-SAKENDER-ALI.webp",
+          "memberId": "reg-740",
+          "notes": []
+        },
+        {
+          "id": "ec26-pub",
+          "role": {
+            "en": "Publicity Secretary",
+            "bn": "প্রচার সম্পাদক"
+          },
+          "name": "Md. Nizar Hossain",
+          "photo": "/images/committee/2026/MD-NIZAR-HOSSAIN.webp",
+          "memberId": "reg-813",
+          "notes": []
+        },
+        {
+          "id": "ec26-culture",
+          "role": {
+            "en": "Cultural Secretary",
+            "bn": "সাংস্কৃতিক সম্পাদক"
+          },
+          "name": "Md. Arif Hossain",
+          "photo": "/images/committee/2026/MD-ARIF-HOSSAIN.webp",
+          "memberId": "reg-769",
+          "notes": []
+        },
+        {
+          "id": "ec26-sports",
+          "role": {
+            "en": "Sports Secretary",
+            "bn": "ক্রীড়া সম্পাদক"
+          },
+          "name": "Md. Iqbal Hossain Chowdhury",
+          "photo": "/images/committee/2026/MD-IQBAL-HOSSAIN-CHOWDHURY.webp",
+          "memberId": "reg-834",
+          "notes": [
+            "The portrait file includes Chowdhury. The poster line is shortened to Md. Iqbal Hossain."
+          ]
+        },
+        {
+          "id": "ec26-office",
+          "role": {
+            "en": "Office Secretary",
+            "bn": "অফিস সম্পাদক"
+          },
+          "name": "Mohammad Mobarak",
+          "photo": "/images/committee/2026/MOHAMMAD-MOBARAK.webp",
+          "memberId": "reg-830",
+          "notes": []
+        },
+        {
+          "id": "ec26-ex-arbab",
+          "role": {
+            "en": "Executive Member",
+            "bn": "কার্যনির্বাহী সদস্য"
+          },
+          "name": "Abwabul Chowdhury (Arbab)",
+          "photo": "/images/committee/2026/ABWABUL-CHOWDHURY-ARBAB.webp",
+          "memberId": "reg-466",
+          "notes": []
+        },
+        {
+          "id": "ec26-ex-siddiqur",
+          "role": {
+            "en": "Executive Member",
+            "bn": "কার্যনির্বাহী সদস্য"
+          },
+          "name": "Md. Siddiqur Rahman",
+          "photo": "/images/committee/2026/MD-SIDDIQUR-RAHMAN.webp",
+          "memberId": "reg-675",
+          "notes": []
+        },
+        {
+          "id": "ec26-ex-farid",
+          "role": {
+            "en": "Executive Member",
+            "bn": "কার্যনির্বাহী সদস্য"
+          },
+          "name": "Mohammad Hossain (Farid)",
+          "photo": "/images/committee/2026/MOHAMMED-HOSSAIN-FARID.webp",
+          "memberId": "reg-043",
+          "notes": [
+            "The poster prints Mohammad Hossain (Farid). The member directory prints Mohammed Hossain Farid."
+          ]
+        },
+        {
+          "id": "ec26-ex-zahir",
+          "role": {
+            "en": "Executive Member",
+            "bn": "কার্যনির্বাহী সদস্য"
+          },
+          "name": "Md. Zahir Uddin",
+          "photo": "/images/committee/2026/MD-ZAHIR-UDDIN.webp",
+          "memberId": null,
+          "notes": [
+            "A registration number was not printed beside this name on the public All Members page."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "earlier-photo-labels",
+      "year": null,
+      "title": {
+        "en": "Earlier committee photographs",
+        "bn": "আগের কমিটির আলোকচিত্র"
+      },
+      "summary": {
+        "en": "These role labels come from photographs on the legacy Members page. The files are dated November 2025. The page did not print a term year. Several offices differ from the 2026 poster, so this set is kept separate.",
+        "bn": "এই পদবি লিগ্যাসি Members পাতার আলোকচিত্রের লেবেল থেকে নেওয়া। ফাইলের তারিখ নভেম্বর ২০২৫। পাতায় মেয়াদের বছর ছাপা হয়নি। কয়েকটি পদ ২০২৬ পোস্টার থেকে আলাদা, তাই এই তালিকা আলাদা রাখা হয়েছে।"
+      },
+      "sourceUrl": "https://yellowsocietynewyork.org/members/",
+      "poster": null,
+      "members": [
+        {
+          "id": "earlier-president",
+          "role": {
+            "en": "President",
+            "bn": "সভাপতি"
+          },
+          "name": "Masud Chowdhury",
+          "photo": "/images/committee/President-masud.webp",
+          "memberId": "reg-382",
+          "notes": ["Photo label: president masud."]
+        },
+        {
+          "id": "earlier-vp",
+          "role": {
+            "en": "Vice President",
+            "bn": "সহ-সভাপতি"
+          },
+          "name": "Shamim Gafur",
+          "photo": "/images/committee/Vice-President-gafur.webp",
+          "memberId": "reg-739",
+          "notes": ["Photo label: vice president gafur."]
+        },
+        {
+          "id": "earlier-gs",
+          "role": {
+            "en": "General Secretary",
+            "bn": "সাধারণ সম্পাদক"
+          },
+          "name": "Shahedul Haque Rowshan",
+          "photo": "/images/committee/General-Sec-rowshan.webp",
+          "memberId": "reg-665",
+          "notes": ["Photo label: general sec rowshan."]
+        },
+        {
+          "id": "earlier-js",
+          "role": {
+            "en": "Joint Secretary",
+            "bn": "যুগ্ম সম্পাদক"
+          },
+          "name": "Sudeb Chandra Halder",
+          "photo": "/images/committee/Joint-Secretary-Sudeb.webp",
+          "memberId": "reg-576",
+          "notes": ["Photo label: joint secretary sudeb."]
+        },
+        {
+          "id": "earlier-org",
+          "role": {
+            "en": "Organizing Secretary",
+            "bn": "সাংগঠনিক সম্পাদক"
+          },
+          "name": "Md. Hasham Ali",
+          "photo": "/images/committee/Organizing-Sec-hashim.webp",
+          "memberId": "reg-803",
+          "notes": ["Photo label spells the name hashim."]
+        },
+        {
+          "id": "earlier-treasurer",
+          "role": {
+            "en": "Treasurer",
+            "bn": "কোষাধ্যক্ষ"
+          },
+          "name": "Rashid",
+          "photo": "/images/committee/Treasurer-rashid-1.webp",
+          "memberId": null,
+          "notes": [
+            "The photograph is labeled treasurer rashid. More than one published member uses the name Rashid, so a registration number is not assigned."
+          ]
+        },
+        {
+          "id": "earlier-jt",
+          "role": {
+            "en": "Joint Treasurer",
+            "bn": "যুগ্ম কোষাধ্যক্ষ"
+          },
+          "name": "Shaikh Sakender Ali",
+          "photo": "/images/committee/Joint-Treasurer-Sekender.webp",
+          "memberId": "reg-740",
+          "notes": ["Photo label: joint treasurer sekender."]
+        },
+        {
+          "id": "earlier-pub",
+          "role": {
+            "en": "Publicity Secretary",
+            "bn": "প্রচার সম্পাদক"
+          },
+          "name": "Name not printed",
+          "photo": "/images/committee/Publicity-Secretary.webp",
+          "memberId": null,
+          "notes": ["The legacy photograph has no personal name."]
+        },
+        {
+          "id": "earlier-culture",
+          "role": {
+            "en": "Cultural Secretary",
+            "bn": "সাংস্কৃতিক সম্পাদক"
+          },
+          "name": "Mohammed Moniruzzaman",
+          "photo": "/images/committee/Cultural-Secretary-monirruzmaan.webp",
+          "memberId": "reg-798",
+          "notes": ["Photo label: cultural secretary monirruzmaan."]
+        },
+        {
+          "id": "earlier-sports",
+          "role": {
+            "en": "Sports Secretary",
+            "bn": "ক্রীড়া সম্পাদক"
+          },
+          "name": "Shamim",
+          "photo": "/images/committee/Sports-Secretary-shamim.webp",
+          "memberId": null,
+          "notes": [
+            "The label says shamim only. Both Shamim Gafur and Md. Shamim Chowdhury are published members, so a registration number is not assigned."
+          ]
+        },
+        {
+          "id": "earlier-office",
+          "role": {
+            "en": "Office Secretary",
+            "bn": "অফিস সম্পাদক"
+          },
+          "name": "Name not printed",
+          "photo": "/images/committee/Office-Secretary.webp",
+          "memberId": null,
+          "notes": ["The legacy photograph has no personal name."]
+        },
+        {
+          "id": "earlier-akash",
+          "role": {
+            "en": "Committee photograph",
+            "bn": "কমিটির আলোকচিত্র"
+          },
+          "name": "Abid Chowdhury Akash",
+          "photo": "/images/committee/Akash.webp",
+          "memberId": "reg-445",
+          "notes": ["The file is labeled Akash. A position title was not printed."]
+        },
+        {
+          "id": "earlier-siddik",
+          "role": {
+            "en": "Executive Member",
+            "bn": "কার্যনির্বাহী সদস্য"
+          },
+          "name": "Siddik",
+          "photo": "/images/committee/Executive-Member-siddik.webp",
+          "memberId": null,
+          "notes": [
+            "The file is labeled siddik. It is not automatically treated as Md. Siddiqur Rahman."
+          ]
+        },
+        {
+          "id": "earlier-arbab",
+          "role": {
+            "en": "Executive Member",
+            "bn": "কার্যনির্বাহী সদস্য"
+          },
+          "name": "Abwabul Chowdhury (Arbab)",
+          "photo": "/images/committee/Executive-Member-Arbab.webp",
+          "memberId": "reg-466",
+          "notes": ["Photo label: executive member arbab."]
+        },
+        {
+          "id": "earlier-shiblee",
+          "role": {
+            "en": "Executive Member",
+            "bn": "কার্যনির্বাহী সদস্য"
+          },
+          "name": "Morshid Khan Shiblee",
+          "photo": "/images/committee/Executive-Member-shiblee.webp",
+          "memberId": "reg-453",
+          "notes": ["Photo label: executive member shiblee."]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "redirects": [
+    {
+      "from": "/about-us",
+      "to": "/en/about/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/about-us/",
+      "to": "/en/about/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/member",
+      "to": "/en/membership/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/member/",
+      "to": "/en/membership/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/members",
+      "to": "/en/leadership/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/members/",
+      "to": "/en/leadership/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/all-members",
+      "to": "/en/membership/directory/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/all-members/",
+      "to": "/en/membership/directory/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/late-members",
+      "to": "/en/membership/in-memoriam/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/late-members/",
+      "to": "/en/membership/in-memoriam/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/former-president-2",
+      "to": "/en/leadership/former-presidents/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/former-president-2/",
+      "to": "/en/leadership/former-presidents/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/gallery",
+      "to": "/en/documents/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/gallery/",
+      "to": "/en/documents/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/News",
+      "to": "/en/news/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/News/",
+      "to": "/en/news/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/news",
+      "to": "/en/news/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/news/",
+      "to": "/en/news/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/contact",
+      "to": "/en/contact/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/contact/",
+      "to": "/en/contact/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/notice",
+      "to": "/en/news/annual-general-meeting-2026/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/notice/",
+      "to": "/en/news/annual-general-meeting-2026/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/monthly-report",
+      "to": "/en/news/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/monthly-report/",
+      "to": "/en/news/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    },
+    {
+      "from": "/",
+      "to": "/en/",
+      "status": 301,
+      "platform": "Cloudflare Pages _redirects"
+    }
+  ]
+}

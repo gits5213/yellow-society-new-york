@@ -1,0 +1,13 @@
+---
+description: TypeScript strictness and validation
+globs: **/*.{ts,tsx}
+alwaysApply: false
+---
+
+# TypeScript
+
+- `strict` stays enabled. Do not use `any` or a non-null assertion to silence a real gap.
+- Shared content types come from `src/types/content.ts` and the Zod schemas.
+- Prefer `unknown` plus a schema parse at boundaries (JSON, form data, env).
+- Keep functions small and named for what they return.
+- Run `npm run typecheck` after type changes.

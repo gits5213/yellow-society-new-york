@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+:root {
+  --green: #08783f;
+  --green-dark: #065c30;
+  --red: #c82040;
+  --gold: #e9c46a;
+  --navy: #102a43;
+  --navy-soft: #243b53;
+  --paper: #f8fafc;
+  --card: #ffffff;
+  --line: #d9e2ec;
+  --muted: #52606d;
+  --shadow-card: 0 12px 32px rgba(16, 42, 67, 0.08);
+  --radius-md: 0.875rem;
+  --radius-sm: 0.5rem;
+  --space-section: 4.5rem;
+  --transition: 180ms ease;
+  --header-height: 4.75rem;
+}
+
+@theme inline {
+  --color-green: var(--green);
+  --color-green-dark: var(--green-dark);
+  --color-red: var(--red);
+  --color-gold: var(--gold);
+  --color-navy: var(--navy);
+  --color-navy-soft: var(--navy-soft);
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-line: var(--line);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-source-sans), var(--font-noto-bengali), sans-serif;
+  --font-serif: var(--font-source-serif), var(--font-noto-bengali), serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--navy);
+  font-family: var(--font-sans), var(--font-bengali), sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+:lang(bn) body,
+html[lang="bn"] body {
+  font-family: var(--font-bengali), var(--font-sans), sans-serif;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-serif), var(--font-bengali), serif;
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+::selection {
+  background: #c8ead8;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 80;
+  background: var(--color-navy);
+  color: white;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.4rem;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

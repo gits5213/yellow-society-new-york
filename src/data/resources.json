@@ -1,0 +1,46 @@
+{
+  "resources": [
+    {
+      "id": "consulate",
+      "title": {
+        "en": "Consulate General of Bangladesh, New York",
+        "bn": "বাংলাদেশ কনস্যুলেট জেনারেল, নিউ ইয়র্ক"
+      },
+      "description": {
+        "en": "The legacy homepage linked the consulate’s NVR materials and displayed the consulate name. Use the consulate’s own website for current services.",
+        "bn": "লিগ্যাসি হোমপেজ কনস্যুলেটের এনভিআর উপকরণ সংযুক্ত করেছিল এবং কনস্যুলেটের নাম দেখিয়েছিল। বর্তমান সেবার জন্য কনস্যুলেটের নিজস্ব ওয়েবসাইট ব্যবহার করুন।"
+      },
+      "href": "https://bdcgny.org/",
+      "external": true,
+      "verifyBeforeUse": true
+    },
+    {
+      "id": "nvr-local",
+      "title": {
+        "en": "NVR form copy held on this site",
+        "bn": "এই সাইটে রাখা এনভিআর ফরমের কপি"
+      },
+      "description": {
+        "en": "Copy downloaded from the legacy site. The previous homepage also published a fee of US $88, described there as applicable from 1 June 2025, payable to the Consulate General of Bangladesh, New York, by money order, credit card, cashier’s check, or official check not older than 30 days. Cash, personal checks, and online payment were said not to be accepted, and fees were said to be non-refundable. Treat that fee text as historical. Confirm the current amount and rules with the consulate.",
+        "bn": "লিগ্যাসি সাইট থেকে নেওয়া কপি। আগের হোমপেজে ৮৮ মার্কিন ডলার ফির কথা ছিল, যা সেখানে ১ জুন ২০২৫ থেকে প্রযোজ্য বলা হয়েছিল। এটি পুরনো তথ্য হিসেবে ধরুন। বর্তমান অর্থ ও নিয়ম কনস্যুলেটের কাছে নিশ্চিত করুন।"
+      },
+      "href": "/documents/forms/nvr-application-form.pdf",
+      "external": false,
+      "verifyBeforeUse": true
+    },
+    {
+      "id": "nvr-consulate-copy",
+      "title": {
+        "en": "NVR form previously linked at the consulate",
+        "bn": "কনস্যুলেটে আগে সংযুক্ত এনভিআর ফরম"
+      },
+      "description": {
+        "en": "The legacy homepage linked this consulate file in addition to its own copy. The remote file may change or be removed.",
+        "bn": "লিগ্যাসি হোমপেজ নিজের কপির পাশাপাশি কনস্যুলেটের এই ফাইল সংযুক্ত করেছিল। দূরের ফাইল বদলাতে বা সরে যেতে পারে।"
+      },
+      "href": "https://bdcgny.org/uploads/files/NVR_Application_Form.pdf",
+      "external": true,
+      "verifyBeforeUse": true
+    }
+  ]
+}

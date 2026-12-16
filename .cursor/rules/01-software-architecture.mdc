@@ -1,0 +1,14 @@
+---
+description: Static architecture and where code belongs
+globs: src/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# Architecture
+
+- Presentation components stay in `src/components` and `src/features`.
+- Reading files and parsing JSON stays in `src/lib/content.ts`. Client components must not import that module.
+- Validate JSON with the Zod schemas in `src/schemas/content.ts` before rendering.
+- Routes are under `src/app/[locale]`. Shared chrome is the locale layout.
+- `output: "export"` and `trailingSlash: true` stay on. Do not add middleware; static export cannot run it.
+- New organizational facts go in JSON or Markdown, then a page reads them. A new committee year should not require a new React component.

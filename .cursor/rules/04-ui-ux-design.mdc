@@ -1,0 +1,15 @@
+---
+description: Visual system, responsive layout, and brand colors
+globs: src/**/*.{tsx,css}
+alwaysApply: false
+---
+
+# UI
+
+- Colors, type, and spacing come from the tokens in `src/styles/globals.css`.
+- Brand colors: green `#08783F`, red `#C82040`, gold `#E9C46A`, navy `#102A43`, paper `#F8FAFC`.
+- Keep the original logo. Do not replace it with a generated mark.
+- Mobile first. Navigation must work at 320px and must not force horizontal scrolling.
+- Use real organizational photographs. Do not add stock photos or the unused Kubio placeholder people.
+- Honor `prefers-reduced-motion`. Buttons and links need visible focus.
+- Bengali text uses Noto Sans Bengali. Do not set a tiny line-height on Bengali paragraphs.

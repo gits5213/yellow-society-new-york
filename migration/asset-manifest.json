@@ -1,0 +1,1445 @@
+{
+  "optimizedCount": 194,
+  "downloaded": [
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/logo-transparent-round.png",
+      "originalPath": "migration/originals/branding/logo-transparent-round.png",
+      "bytes": 1507833,
+      "sha256": "0088954ab9aca50379e1aa59b2455cb7232dfd47c6505d00db9256c548fd9f77",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/PAGE-BANNER.png",
+      "originalPath": "migration/originals/branding/page-banner.png",
+      "bytes": 2168254,
+      "sha256": "cb80ed0e2b7966d7cb89c2946644566c12248f4a1e6306461017c0f19059d9cc",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/12/CONSULATE-GENERAL-OF-BANGLADESH.png",
+      "originalPath": "migration/originals/resources/consulate-general-of-bangladesh.png",
+      "bytes": 33063,
+      "sha256": "2333b7f4b26e7a384477ced838112f91ef6eeac6a484bba877f6e1982a0a7b5d",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/12/NVR-removebg-preview.png",
+      "originalPath": "migration/originals/resources/nvr.png",
+      "bytes": 259279,
+      "sha256": "d25b83e07690238742ef1554591bdccbe53b0e02799028f91ca702e311883924",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/12/23423.jpg",
+      "originalPath": "migration/originals/gallery/home-feature-23423.jpg",
+      "bytes": 116579,
+      "sha256": "d856604b39fcbf133756de76ff3320cf04eeff53ef867d52c7258fc88a831d6d",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Notice-removebg-preview.png",
+      "originalPath": "migration/originals/events/agm-notice.png",
+      "bytes": 48370,
+      "sha256": "663a4fd17c1e080f12aa65e913e70d7dfbb04b29c2b9e03448f1d5d63f25ac3e",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/09/REUNION-POSTER.png",
+      "originalPath": "migration/originals/events/reunion-poster.png",
+      "bytes": 2545219,
+      "sha256": "38d063a17c174ae2ab0882838000ec2fde0869158eee17dac4f3e46a3e6632a2",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/09/BANNER.png",
+      "originalPath": "migration/originals/events/event-banner.png",
+      "bytes": 2751258,
+      "sha256": "723d62ac2784da628fa47d17c8ef8edfbe7a04cff11c481ad2ad8a9ffe568287",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/LATE-MEMBER-BANNER.png",
+      "originalPath": "migration/originals/memorials/late-member-banner.png",
+      "bytes": 2826838,
+      "sha256": "8c975cc0bca90bdf06eef51a9e85cba6a92bd4b8fa920b227eb3e9f4f58055e0",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/for-presentation.png",
+      "originalPath": "migration/originals/committee/for-presentation.png",
+      "bytes": 2765832,
+      "sha256": "4930da44994de6c46b5637012358526ffbca0e02822d100d23f1f1ecc4770f64",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/ALL-FORER-PRESIDENT.png",
+      "originalPath": "migration/originals/former-presidents/all-former-presidents-collage.png",
+      "bytes": 2497555,
+      "sha256": "e0e328dcbd3a79f67a3f0b63443acd1a9825fb5377066c7d126fbf399e9b2762",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/03/executive_commettee-removebg-preview.png",
+      "originalPath": "migration/originals/committee/executive-committee-graphic.png",
+      "bytes": 175146,
+      "sha256": "2b3b6f0046abd6a32deb27abebe41a43e37eb0ee64e614dbd4614bbf8449e157",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/Inauguration_Ceremony_page-0001-removebg-preview.png",
+      "originalPath": "migration/originals/events/inauguration-ceremony.png",
+      "bytes": 210157,
+      "sha256": "4db0a626e197f0ead8e3eb1663de4938b7cd5a735c00c5eac0a250cb01c1d455",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/Adobe-Express-file-6.png",
+      "originalPath": "migration/originals/committee/adobe-express-file-6.png",
+      "bytes": 1895961,
+      "sha256": "a33a58e72a38128ed1b88058aaf219d2a017eb8139e55e74c05f054687adc6e9",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/President-masud.jpg",
+      "originalPath": "migration/originals/committee/President-masud.jpg",
+      "bytes": 56971,
+      "sha256": "0acb603c1bd451465101fc6f5d8d022ec0a292e8d623f4099ba7d06ea11e6ba9",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/03/Vice-President-gafur.jpg",
+      "originalPath": "migration/originals/committee/Vice-President-gafur.jpg",
+      "bytes": 54196,
+      "sha256": "83d76a49dfa0399924a1d76b47e416c9afe3aed4fc7eaad9482f23c8565f417f",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/General-Sec-rowshan.jpg",
+      "originalPath": "migration/originals/committee/General-Sec-rowshan.jpg",
+      "bytes": 55728,
+      "sha256": "3e2f5a6b192d667af2ffcc55a83c8c73f1da2723201a3b661271417486e9fb69",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Joint-Secretary-Sudeb.jpg",
+      "originalPath": "migration/originals/committee/Joint-Secretary-Sudeb.jpg",
+      "bytes": 54430,
+      "sha256": "dd1bfd7279e65ee3c241104bbd2bb7ae6493f952eb0059e5c1f459d5e21239e4",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Organizing-Sec-hashim.jpg",
+      "originalPath": "migration/originals/committee/Organizing-Sec-hashim.jpg",
+      "bytes": 56544,
+      "sha256": "c9a3ee3f1312705f7f3420634478fb1608ba63dd834fcd2f42e6f03194286e75",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Treasurer-rashid-1.jpg",
+      "originalPath": "migration/originals/committee/Treasurer-rashid-1.jpg",
+      "bytes": 56792,
+      "sha256": "a8b2723152eed884609138609906d80491632840b74095d548faf7df5c75761b",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Joint-Treasurer-Sekender.jpg",
+      "originalPath": "migration/originals/committee/Joint-Treasurer-Sekender.jpg",
+      "bytes": 57680,
+      "sha256": "8e8e48f200006f8c38d36e514d936c2c1cb95117d27b40065574399fbdd84218",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Publicity-Secretary.jpg",
+      "originalPath": "migration/originals/committee/Publicity-Secretary.jpg",
+      "bytes": 57107,
+      "sha256": "aa73ab46682322334ad3c9eb70237c07ce339503df1e6081d44d5a19fe539ce2",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Cultural-Secretary-monirruzmaan.jpg",
+      "originalPath": "migration/originals/committee/Cultural-Secretary-monirruzmaan.jpg",
+      "bytes": 55972,
+      "sha256": "4bae04577922f2217e976ffe16fe9ed4de8f52263efd22f261dcfba4b6115f97",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Sports-Secretary-shamim.jpg",
+      "originalPath": "migration/originals/committee/Sports-Secretary-shamim.jpg",
+      "bytes": 56056,
+      "sha256": "4246fb1125f09b4682047670c6ac39073d6289fbf102b5b34af126128731decd",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Office-Secretary.jpg",
+      "originalPath": "migration/originals/committee/Office-Secretary.jpg",
+      "bytes": 56860,
+      "sha256": "b73aa0de70098c10eb3c684d601fc09371f60211d94cbbe72b960e821366c3df",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Akash.jpg",
+      "originalPath": "migration/originals/committee/Akash.jpg",
+      "bytes": 57856,
+      "sha256": "1028b56099ff3e4de0a566b7755070a25d98bd95f1d510e9073b224a0a971d2e",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Executive-Member-siddik.jpg",
+      "originalPath": "migration/originals/committee/Executive-Member-siddik.jpg",
+      "bytes": 64989,
+      "sha256": "d8347425f437bab58998aa26e219b08e0ec63eb14c7c2f0756295556234bd17c",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Executive-Member-Arbab.jpg",
+      "originalPath": "migration/originals/committee/Executive-Member-Arbab.jpg",
+      "bytes": 59797,
+      "sha256": "2b0464a678d160e62dd8c9111266149bb658aad0754bdd43b9ec982ac6cbbe13",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Executive-Member-shiblee.jpg",
+      "originalPath": "migration/originals/committee/Executive-Member-shiblee.jpg",
+      "bytes": 57076,
+      "sha256": "7effab812c5151b90c12bfe7bd00f1a2cf4fe260bbaf8f86fb0da21fc8789e67",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/SHAH-ALAM.png",
+      "originalPath": "migration/originals/former-presidents/SHAH-ALAM.png",
+      "bytes": 2181160,
+      "sha256": "0bb4b9df48837bdd8fdcab5e731ed11edaa3d3a80d34aed9e425b31a80375563",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/K.h.iqbal_.png",
+      "originalPath": "migration/originals/former-presidents/K.h.iqbal_.png",
+      "bytes": 2202703,
+      "sha256": "36f1b779e0d2b3d55a2d141980ed3369d03c1c8fcf6056172c6a49b25249f776",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/LUTFOR-RAHMAN-TARAFDER.png",
+      "originalPath": "migration/originals/former-presidents/LUTFOR-RAHMAN-TARAFDER.png",
+      "bytes": 2213788,
+      "sha256": "9b5056e1f18e5fbdd0761f75281245d0f49801f326eca7890c46d05fb850399c",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/TALUKDER-S-AHMED-SANU.png",
+      "originalPath": "migration/originals/former-presidents/TALUKDER-S-AHMED-SANU.png",
+      "bytes": 2138007,
+      "sha256": "fd854bfe20cfc5e40fd6af1330b1be873589fc20da4d84d760b8f5e95fe2459b",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/MOHAMMAD-ABDUL-AWAL-BHUIYAN.png",
+      "originalPath": "migration/originals/former-presidents/MOHAMMAD-ABDUL-AWAL-BHUIYAN.png",
+      "bytes": 2300511,
+      "sha256": "f27a0ab96781322b0d84a12840881d4a8bda1ae54561196b3d8358003e19aae2",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/SHAHIDULLAH-KHAN-MANIK.png",
+      "originalPath": "migration/originals/former-presidents/SHAHIDULLAH-KHAN-MANIK.png",
+      "bytes": 2144328,
+      "sha256": "60d057295d02cfa391fe145c4a2eb91c9aa2c0124ecf9b89860c93ee018b0790",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/BULU-MIAH.png",
+      "originalPath": "migration/originals/former-presidents/BULU-MIAH.png",
+      "bytes": 2125084,
+      "sha256": "d70780297f71191d652a9eda9d9003896d57836c726af750d42612265b3a6e6b",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/ROBIN-KHAN-MAJLISH.png",
+      "originalPath": "migration/originals/former-presidents/ROBIN-KHAN-MAJLISH.png",
+      "bytes": 2061051,
+      "sha256": "7e7b809e5e3169abced8ee78e3fee388d44011794c47c6ed5edaac807698959b",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/MD-RASHID-MAMUN.png",
+      "originalPath": "migration/originals/former-presidents/MD-RASHID-MAMUN.png",
+      "bytes": 2037760,
+      "sha256": "210e143da52a516c4a0865efd8239c45c3be7888cb7c7f2a7eb4b30f14b34893",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/GOLAM-MOHIUDDIN.png",
+      "originalPath": "migration/originals/former-presidents/GOLAM-MOHIUDDIN.png",
+      "bytes": 2207947,
+      "sha256": "76421e82ae87bd0582c026371d9bf2921a93b23ebf7d007a000fe6d280ffdf30",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/AKHLAQUR-RAHMAN-APON.png",
+      "originalPath": "migration/originals/former-presidents/AKHLAQUR-RAHMAN-APON.png",
+      "bytes": 2201763,
+      "sha256": "10180726d08e56d6e952f905a85e4a7173ef7620bf5d023d8fc49eef77530b1b",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/ZAHIDUL-ISLAM-ZAHID.png",
+      "originalPath": "migration/originals/former-presidents/ZAHIDUL-ISLAM-ZAHID.png",
+      "bytes": 2053311,
+      "sha256": "83713e2d2484e4ecf5cfbb31b8c70e182ba975f9932fbbb7db2309e2d1a5c546",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/MOHAMMAD-REZA-KHAN-DALU.png",
+      "originalPath": "migration/originals/former-presidents/MOHAMMAD-REZA-KHAN-DALU.png",
+      "bytes": 2436369,
+      "sha256": "37d0dd0ea70b01668ebbe05c046f1d7e06c714593d62a568c953ce76c119f5d3",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/MD-ABDUS-SALAM.png",
+      "originalPath": "migration/originals/former-presidents/MD-ABDUS-SALAM.png",
+      "bytes": 2176014,
+      "sha256": "3a89d751b68b91378aee47693f720cf21223bc28c2a18a391b6aaecc8f65823f",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/MOHAMMED-ISLAM-ZAHIR.png",
+      "originalPath": "migration/originals/former-presidents/MOHAMMED-ISLAM-ZAHIR.png",
+      "bytes": 2269114,
+      "sha256": "4d0c97b7539883bd8af186fa2eb6fe4db22145dbdc7a530dc40353feb271d54e",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/ALI-AKKAS.png",
+      "originalPath": "migration/originals/former-presidents/ALI-AKKAS.png",
+      "bytes": 2209064,
+      "sha256": "71581087a233c7838e2ba025a71d71a25218e99c271931595b96c7d640ca6155",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/ALTAF-HOSSAIN.png",
+      "originalPath": "migration/originals/former-presidents/ALTAF-HOSSAIN.png",
+      "bytes": 2326226,
+      "sha256": "ce8acd649b6d469c88aa8376e1907cfe0a31526832ef5ef2ab1656d8d08c6664",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/SALMAN-ZAHID-JEWEL.png",
+      "originalPath": "migration/originals/former-presidents/SALMAN-ZAHID-JEWEL.png",
+      "bytes": 2266968,
+      "sha256": "e49204c322e9e838d7b0827b1ded0a3a016ab023929c2b497067b439e71daaa5",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/SHEIKH-ELIAS-HABIB.png",
+      "originalPath": "migration/originals/former-presidents/SHEIKH-ELIAS-HABIB.png",
+      "bytes": 2114311,
+      "sha256": "751c697a5a5bb4ce5a279dfef59fa1cad179b9cb27cd45737baf679148b6b6b0",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/MASUD-CHOWDHURY.png",
+      "originalPath": "migration/originals/former-presidents/MASUD-CHOWDHURY.png",
+      "bytes": 2184281,
+      "sha256": "eb8436cee6509a893222aeb748afa6a3cc9d6ed769a8a268af9f733510911203",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/11/MOHAMMED-MASUD-RANA.png",
+      "originalPath": "migration/originals/former-presidents/MOHAMMED-MASUD-RANA.png",
+      "bytes": 2152508,
+      "sha256": "8185354d65e8d3020414c9dada25bc1f77efffcea43d87eb0c7d6a8038d69338",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SHAH-ALAM-1.jpg",
+      "originalPath": "migration/originals/members/SHAH-ALAM-1.jpg",
+      "bytes": 147944,
+      "sha256": "4d746571c1375d60f2bd8bd1f5a49b82d3deb94bc5e075639fa5a248a02638d2",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/05/TALUKDER-S-AHMED-SANU.jpg",
+      "originalPath": "migration/originals/members/TALUKDER-S-AHMED-SANU.jpg",
+      "bytes": 128862,
+      "sha256": "4eea6d5355fd61cbf7ca47b1acf5ccaba4c3853d07311f6698755fc70d4ea553",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/05/ANWAR-HOSSAIN-LIPU.jpg",
+      "originalPath": "migration/originals/members/ANWAR-HOSSAIN-LIPU.jpg",
+      "bytes": 129907,
+      "sha256": "013d48f48c7d8ccc522b88b14de14c09549c70d5722ae7ca40bd1b37ae6167ab",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/ZAHIDUL-ISLAM-ZAHID-1.jpg",
+      "originalPath": "migration/originals/members/ZAHIDUL-ISLAM-ZAHID-1.jpg",
+      "bytes": 152463,
+      "sha256": "abb1cdf43b7cf94aa2b4a607f8a817d20aa8cd3078e40bb9c8769a92fffbd349",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/05/REG-020-MD-MAMUN-KHAN.jpg",
+      "originalPath": "migration/originals/members/REG-020-MD-MAMUN-KHAN.jpg",
+      "bytes": 122228,
+      "sha256": "7abe8c679e7ddd1e8bc6724c1b2b006f6e9995ccd79688f78964162ed44c041f",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MOHAMMED-ISLAM-ZAHIR-1.jpg",
+      "originalPath": "migration/originals/members/MOHAMMED-ISLAM-ZAHIR-1.jpg",
+      "bytes": 156380,
+      "sha256": "bea3c4f5c6beb82e352016ef7849c9cea7ee3570084bfd82cfcf43a6a1fa6c72",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MOHAMMED-HOSSAIN-FARID-043.jpg",
+      "originalPath": "migration/originals/members/MOHAMMED-HOSSAIN-FARID-043.jpg",
+      "bytes": 96541,
+      "sha256": "81169d52fc933bba01d3d3c9567a8c0860904b79bd759c13842e7669046c388b",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MOHAMMAD-ABDUL-AWAL-BHUIYAN-1.jpg",
+      "originalPath": "migration/originals/members/MOHAMMAD-ABDUL-AWAL-BHUIYAN-1.jpg",
+      "bytes": 159484,
+      "sha256": "e07ffc2e469f7b37a14e3617b1d9c8089d179e4f8e9047afc3c46a6374218a8f",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SHAHIDULLAH-KHAN-MANIK-2.jpg",
+      "originalPath": "migration/originals/members/SHAHIDULLAH-KHAN-MANIK-2.jpg",
+      "bytes": 153086,
+      "sha256": "74f93f85164bde8cac69d8275dd109d62ef0768b2f9ff8a60abd1da79fd43a71",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SALMAN-ZAHID-JEWEL-1.jpg",
+      "originalPath": "migration/originals/members/SALMAN-ZAHID-JEWEL-1.jpg",
+      "bytes": 154020,
+      "sha256": "1dcfadc2c588bf1e1d6c84b3420056d7179d9df4691724c66a5c9ae36a01f758",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MD-RASHID-MAMUN-2.jpg",
+      "originalPath": "migration/originals/members/MD-RASHID-MAMUN-2.jpg",
+      "bytes": 150299,
+      "sha256": "3ea47f1a662ad717186500d01c32241da4b8bdf2ec3d4886398e3c7917829d47",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/ALI-AKKAS-1.jpg",
+      "originalPath": "migration/originals/members/ALI-AKKAS-1.jpg",
+      "bytes": 148159,
+      "sha256": "f41a7bc5e9d8501dc1d61b958446a10793fc442624190e9000c317c069b75c39",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SHEIKH-ELIAS-HABIB-1.jpg",
+      "originalPath": "migration/originals/members/SHEIKH-ELIAS-HABIB-1.jpg",
+      "bytes": 153911,
+      "sha256": "f9df8f288fd133c117451226b9a0546482b425bcff5f4aacadbf6581538167c4",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/06/REG-340-FIAZ-KHAN.jpg",
+      "originalPath": "migration/originals/members/REG-340-FIAZ-KHAN.jpg",
+      "bytes": 149035,
+      "sha256": "1e2407cbc3dc5f5420f88e264af29cff6dc576b74b6e1d9500883f18415403e0",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/ROBIN-KHAN-MAJLASH.jpg",
+      "originalPath": "migration/originals/members/ROBIN-KHAN-MAJLASH.jpg",
+      "bytes": 152020,
+      "sha256": "6a361c1a00fd8b7639e20d78beb491be5c2fd7f498423015584c4dbc9e857448",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MASUD-CHOWDHURY-1.jpg",
+      "originalPath": "migration/originals/members/MASUD-CHOWDHURY-1.jpg",
+      "bytes": 153525,
+      "sha256": "38f5d1ebbdce999ff76b2a7160956d9d351104a83c615dd3597982fb32df33c8",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MOHAMMED-HOSSAIN-AHMED-BHUIYAN.jpg",
+      "originalPath": "migration/originals/members/MOHAMMED-HOSSAIN-AHMED-BHUIYAN.jpg",
+      "bytes": 444219,
+      "sha256": "cc84427ac36ffb12c5e7c8323d06daf4b04e91b32d677135b444da7748d83db1",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/ABID-CHOWDHURY-AKASH.jpg",
+      "originalPath": "migration/originals/members/ABID-CHOWDHURY-AKASH.jpg",
+      "bytes": 83402,
+      "sha256": "25a60d315ec20de247df7ee59bdef122b9ec3094755ba67e629dc93cf05e2165",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MORSHID-KHAN-SHIBLEE2-copy.jpg",
+      "originalPath": "migration/originals/members/MORSHID-KHAN-SHIBLEE2-copy.jpg",
+      "bytes": 156816,
+      "sha256": "746a365414213cfea50188e2c2f2150e60856f7e814f60ffa8d64a4b715fcaf0",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/ABWABUL-CHOWDHURY-ARBAB.jpg",
+      "originalPath": "migration/originals/members/ABWABUL-CHOWDHURY-ARBAB.jpg",
+      "bytes": 129478,
+      "sha256": "4b346b2d38fbcb4212140251720b0d787f09b88f68e15a9bd3ac908af89927a0",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MD-ABDUS-SALAM-1.jpg",
+      "originalPath": "migration/originals/members/MD-ABDUS-SALAM-1.jpg",
+      "bytes": 149987,
+      "sha256": "cb1d24c3de8d5b771778612ed87bdcccc416dd48402f9c991501679c37565f83",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/LUTFOR-RAHMAN-697.jpg",
+      "originalPath": "migration/originals/members/LUTFOR-RAHMAN-697.jpg",
+      "bytes": 418051,
+      "sha256": "2633c56799b90935879f9c08e554d5d760d4f07f66bf16bfffe913cf9c5ff0ad",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/AKHLAQUR-RAHMAN-APON-1.jpg",
+      "originalPath": "migration/originals/members/AKHLAQUR-RAHMAN-APON-1.jpg",
+      "bytes": 154993,
+      "sha256": "f9b9f1f58db6ce54ebcdaf021d4e5e0a42564774b77ebd5cb5cf597d0700fbc8",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/GOLAM-MOHIUDDIN-1.jpg",
+      "originalPath": "migration/originals/members/GOLAM-MOHIUDDIN-1.jpg",
+      "bytes": 153588,
+      "sha256": "0dcb443c61d047436a85e42708746c977c05f35562efb6ed89c0ae40acda3b13",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/ALTAF-HOSSAIN-1.jpg",
+      "originalPath": "migration/originals/members/ALTAF-HOSSAIN-1.jpg",
+      "bytes": 151304,
+      "sha256": "8aecbc2877be686eb5ab7a3b559b49a83ac0c649c1c341781439af261a210c6a",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SUDEB-CHANDRA-HALDER.jpg",
+      "originalPath": "migration/originals/members/SUDEB-CHANDRA-HALDER.jpg",
+      "bytes": 86318,
+      "sha256": "86e82d8bb7db212b9116393555701b5eae40ce9ea5c004aa5f9643f5642b59eb",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SHAHEDUL-HAQUE-ROWSHAN.jpg",
+      "originalPath": "migration/originals/members/SHAHEDUL-HAQUE-ROWSHAN.jpg",
+      "bytes": 86447,
+      "sha256": "7cc2f9f02d25c0053571372b2e534cf12a357074b4f98beb747b6aa9b368c383",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MOHAMMAD-SIDDIQUR-RAHMAN.jpg",
+      "originalPath": "migration/originals/members/MOHAMMAD-SIDDIQUR-RAHMAN.jpg",
+      "bytes": 90185,
+      "sha256": "d84defc6ca1e8485237a641bb26c9d3871c17a1dc71c8161e9b8420d3de961e7",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/05/reg-687-akm-abu-hanif.jpg",
+      "originalPath": "migration/originals/members/reg-687-akm-abu-hanif.jpg",
+      "bytes": 125793,
+      "sha256": "ef6ec627137779e917874b4072ccf2286dc1931d17cb98ef04a790e2ffb2fda0",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SHAMIM-GAFUR.jpg",
+      "originalPath": "migration/originals/members/SHAMIM-GAFUR.jpg",
+      "bytes": 83067,
+      "sha256": "8b7dd0503500c1988e6f0ef759931439d6e2b179c087cd8c3ec829c5e921d07e",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/KABIR-HUMAYUN.jpg",
+      "originalPath": "migration/originals/members/KABIR-HUMAYUN.jpg",
+      "bytes": 421446,
+      "sha256": "4766aaceb8ea66b4fdd99a120c0a35c71f2a74cae161036b75ce3ede279a44d8",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SHAIKH-SAKENDER-ALI.jpg",
+      "originalPath": "migration/originals/members/SHAIKH-SAKENDER-ALI.jpg",
+      "bytes": 126518,
+      "sha256": "ac052403785b7e678616975501018fc812b61c6e60d8fdcca37a8b478cf0b03c",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MOHAMMED-MASUD-RANA-1.jpg",
+      "originalPath": "migration/originals/members/MOHAMMED-MASUD-RANA-1.jpg",
+      "bytes": 84519,
+      "sha256": "01679760398ac15af933e9c0fb5e3b7fecbed972e8c60a17551167c16a1aa140",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MD-ARIF-HOSSAIN-769.jpg",
+      "originalPath": "migration/originals/members/MD-ARIF-HOSSAIN-769.jpg",
+      "bytes": 429377,
+      "sha256": "472e6e4fddc3fa0d6d80d057991eb3a49b52c02ad0c99c353272b0bf9681c8f5",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MOINUDDIN-788.jpg",
+      "originalPath": "migration/originals/members/MOINUDDIN-788.jpg",
+      "bytes": 446019,
+      "sha256": "b5bf620749f1f748d8e6ff73aa6675a4089345566e84c67985b132d036089ca5",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/Siraj-Uddin-Mazumder-.jpg",
+      "originalPath": "migration/originals/members/Siraj-Uddin-Mazumder-.jpg",
+      "bytes": 156628,
+      "sha256": "327be852676b117bdf965e12d7096ea6165aadc1f9915d6a391e9861ec114d89",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MOHAMMED-MONIRUZZAMAN.jpg",
+      "originalPath": "migration/originals/members/MOHAMMED-MONIRUZZAMAN.jpg",
+      "bytes": 86840,
+      "sha256": "c1ad22fae493f57369a58d31f34d035ae3c980098af480ed69d0a282f7cd7617",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MD-SHAMIM-CHOWDHURY.jpg",
+      "originalPath": "migration/originals/members/MD-SHAMIM-CHOWDHURY.jpg",
+      "bytes": 86760,
+      "sha256": "801a64d12fd7b46d995e44220b56441fb11b2e03dd5bd34460bff2e5b0a05145",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MD-HASHAM-ALI.jpg",
+      "originalPath": "migration/originals/members/MD-HASHAM-ALI.jpg",
+      "bytes": 124387,
+      "sha256": "be78fd6493df2abd8910119d70c86c1daf665d7c7be30ae040566d53612c2d6e",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/mohammed-m-mazumder.jpg",
+      "originalPath": "migration/originals/members/mohammed-m-mazumder.jpg",
+      "bytes": 158178,
+      "sha256": "30029757954a95478a0863b23784c33be5e41fc02659d2e2255966d6fccfe36b",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MD-AL-MOMINUR-RASHID.jpg",
+      "originalPath": "migration/originals/members/MD-AL-MOMINUR-RASHID.jpg",
+      "bytes": 85386,
+      "sha256": "c95722db9e324a2e3b90131a03984b2e1cb14e41b3108d526ee6570e1383a248",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/05/REG-813-MD-NIZAR-HOSSAIN.jpg",
+      "originalPath": "migration/originals/members/REG-813-MD-NIZAR-HOSSAIN.jpg",
+      "bytes": 123870,
+      "sha256": "499b4381a60b69bfde97956af05b75f5b0165edf5d94fa151f3f80335b26e395",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/HABIBUR-RAHMAN-TUHIN.jpg",
+      "originalPath": "migration/originals/members/HABIBUR-RAHMAN-TUHIN.jpg",
+      "bytes": 84570,
+      "sha256": "8ecfd970786e0fc09db2b0fb45353e876774c7f39bc03bc3e4659506f1639348",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SAIFULLAH-AL-SUMON-bHUIYAN-1.jpg",
+      "originalPath": "migration/originals/members/SAIFULLAH-AL-SUMON-bHUIYAN-1.jpg",
+      "bytes": 85840,
+      "sha256": "785fd442bea32542e981975efd89843b350d40ae4f18cced78be46b92749f3f1",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MD-ASADUZZAMAN.jpg",
+      "originalPath": "migration/originals/members/MD-ASADUZZAMAN.jpg",
+      "bytes": 151639,
+      "sha256": "cb894c0b6539f1f46d4e7e323479f846ca036260b63bdfc37e566a36739686dd",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/05/REG-830-MOHAMMAD-MOBARAK.jpg",
+      "originalPath": "migration/originals/members/REG-830-MOHAMMAD-MOBARAK.jpg",
+      "bytes": 123865,
+      "sha256": "3fa011dcfc9bd465f820f4455713d8686bfa6d135ea41aa32fb5da5b743e0e53",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/Mohammad-Mashiur-Rahman.jpg",
+      "originalPath": "migration/originals/members/Mohammad-Mashiur-Rahman.jpg",
+      "bytes": 159971,
+      "sha256": "b7fd509a822036d1a5d8b745071d9bc277e4c312802b84d529b190e9df271554",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MD-ZIAUR-RAHMAN.jpg",
+      "originalPath": "migration/originals/members/MD-ZIAUR-RAHMAN.jpg",
+      "bytes": 131320,
+      "sha256": "f60a603b6380227d9834737a61db2ed384a160eec41d00481f81c87af2c01d79",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MOSHARAF-HOSSAIN-828.jpg",
+      "originalPath": "migration/originals/members/MOSHARAF-HOSSAIN-828.jpg",
+      "bytes": 89986,
+      "sha256": "013d8d5df13d40484cb6e109ab6f080c67578db141dce56e01e20e0c7c12ef8e",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/05/REG-834-MD-IQBAL-HOSSAIN-CHOWDHURY-1.jpg",
+      "originalPath": "migration/originals/members/REG-834-MD-IQBAL-HOSSAIN-CHOWDHURY-1.jpg",
+      "bytes": 130809,
+      "sha256": "c9b96f2f838b846fa7e775bdf9fb1c4cdfb846e6c96647f674d2e3e7092746fc",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/md-al-aminur-rashid.jpg",
+      "originalPath": "migration/originals/members/md-al-aminur-rashid.jpg",
+      "bytes": 154407,
+      "sha256": "49533f0afa828fe9ba7b95f7ab5992023fdfeb05b50776efde6a097fc2075b6b",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MD-RAFIQUL-ISLAM-861.jpg",
+      "originalPath": "migration/originals/members/MD-RAFIQUL-ISLAM-861.jpg",
+      "bytes": 413694,
+      "sha256": "b4d5b03ba32e0aadc1ef906e7d1a96b8d23661275629d62b52b4f5a68203db40",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MD-MIZANUR-RAHMAN-863.jpg",
+      "originalPath": "migration/originals/members/MD-MIZANUR-RAHMAN-863.jpg",
+      "bytes": 94818,
+      "sha256": "3d00811d07e482c95f54f24ca81574844122daf41f96c47909ece0089d65f97d",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/DALAOUR-HOSSEN-886.jpg",
+      "originalPath": "migration/originals/members/DALAOUR-HOSSEN-886.jpg",
+      "bytes": 421448,
+      "sha256": "4bec4dec081fd70851775d11d9d6ece0323c89b88519e20b730088ec8dba6010",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MD-RAFIQUL-ISLAM-887.jpg",
+      "originalPath": "migration/originals/members/MD-RAFIQUL-ISLAM-887.jpg",
+      "bytes": 412738,
+      "sha256": "203c29f68325124059cb4d6f1d713ef1f40c1edd9570aa8fd8da721b410829b1",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/3.jpg",
+      "originalPath": "migration/originals/gallery/memory/3.jpg",
+      "bytes": 206821,
+      "sha256": "f41af9f56a9218505ca60c2ce02248a511af737e251afa24a2602fcfe3cb75af",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/4.jpg",
+      "originalPath": "migration/originals/gallery/memory/4.jpg",
+      "bytes": 191153,
+      "sha256": "9b0647b41667411abaa61c906a536419ee735462fa9a5dacbe9b61abd0ff32ed",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/5.jpg",
+      "originalPath": "migration/originals/gallery/memory/5.jpg",
+      "bytes": 181701,
+      "sha256": "4b3792d81ac21a43001e998e83af309b2b693bd53828b0d6e896ddbd67b7e341",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/6.jpg",
+      "originalPath": "migration/originals/gallery/memory/6.jpg",
+      "bytes": 205787,
+      "sha256": "0ebaf6ee71b07f505cd822af2eb552403f0d92046a2c4783377f2a45b436ac28",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/7.jpg",
+      "originalPath": "migration/originals/gallery/memory/7.jpg",
+      "bytes": 177653,
+      "sha256": "23415030cc00c8ffc679e9fbe94cc8138e6b292280c6bef92c47a7b7989a4749",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/8.jpg",
+      "originalPath": "migration/originals/gallery/memory/8.jpg",
+      "bytes": 238702,
+      "sha256": "787ddbb30ee24be351964c872760df5fe86aed1ddb213363d364d6ef95f23b88",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/9.jpg",
+      "originalPath": "migration/originals/gallery/memory/9.jpg",
+      "bytes": 204757,
+      "sha256": "77d1a52f6eafa7c1c7729f4f83e9225016f4a15c26bfb3c1e906207def4735c2",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/10.jpg",
+      "originalPath": "migration/originals/gallery/memory/10.jpg",
+      "bytes": 170749,
+      "sha256": "ece8b794691abcd15814ba9c02ad43ce49aa4092e2ec0031e69f9773adc6c098",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/11.jpg",
+      "originalPath": "migration/originals/gallery/memory/11.jpg",
+      "bytes": 224879,
+      "sha256": "b1e491a34328390818685da9cd4e5880a622a60bd57a663c34c067444668b872",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/12.jpg",
+      "originalPath": "migration/originals/gallery/memory/12.jpg",
+      "bytes": 320425,
+      "sha256": "cfb201834a311f0c6581a1bf02ba8ebf5f0977e8e9ab6dffde84b5ba4a3dd271",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/13.jpg",
+      "originalPath": "migration/originals/gallery/memory/13.jpg",
+      "bytes": 196370,
+      "sha256": "af41a61223cd96de1c77527ea401c3984915a768ea3bd88c8276e1df45ae8afa",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/14.jpg",
+      "originalPath": "migration/originals/gallery/memory/14.jpg",
+      "bytes": 201138,
+      "sha256": "dc16f9393d1f2d92d36d5febd276d997fc60b93988254001fa86f38272ac7671",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/15.jpg",
+      "originalPath": "migration/originals/gallery/memory/15.jpg",
+      "bytes": 222496,
+      "sha256": "f7fd413e4883cd701f391dfe4fc1449c309d53d2e3d48c966c43c2f8c54c910b",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/16.jpg",
+      "originalPath": "migration/originals/gallery/memory/16.jpg",
+      "bytes": 192810,
+      "sha256": "c033f534b805265dc3a8fdb5d5eafbf001cd8bb23f3553acae0494a38c139c0a",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/17.jpg",
+      "originalPath": "migration/originals/gallery/memory/17.jpg",
+      "bytes": 221466,
+      "sha256": "57b502b28571ce80f360e77b3c909f23b93be6322905147082de98c763ac6873",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/18.jpg",
+      "originalPath": "migration/originals/gallery/memory/18.jpg",
+      "bytes": 207760,
+      "sha256": "93495a8355be2d2e5f304e02d57b28be44b094c0e9f307be8bbb6f17107d145a",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/19.jpg",
+      "originalPath": "migration/originals/gallery/memory/19.jpg",
+      "bytes": 265345,
+      "sha256": "abac64bc9cf216b905f95948a9865c618c66bd40b7a6aaf2eb1ae7395a1d66c4",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/20.jpg",
+      "originalPath": "migration/originals/gallery/memory/20.jpg",
+      "bytes": 229325,
+      "sha256": "2e7172dd55a75ef2f01d96f3acec0ee441cca3b47037b46f3c5fdeaa8535f446",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/21.jpg",
+      "originalPath": "migration/originals/gallery/memory/21.jpg",
+      "bytes": 238176,
+      "sha256": "0fdb725db9110ee0d9a82849167a1a55e590a380655ed71bc5e1e140b432bef9",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/22.jpg",
+      "originalPath": "migration/originals/gallery/memory/22.jpg",
+      "bytes": 284496,
+      "sha256": "2dcb4d883e92815cd7ac1da9980df25b1eb652979df66ddb579d1254e08ba6f9",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/23.jpg",
+      "originalPath": "migration/originals/gallery/memory/23.jpg",
+      "bytes": 209470,
+      "sha256": "e840d50e367c7bbd3ffab7c265ff9fe703814f44c3d289e7b4432b009ee90ba8",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/24.jpg",
+      "originalPath": "migration/originals/gallery/memory/24.jpg",
+      "bytes": 220408,
+      "sha256": "80e702e29329f52f7089b9dcca5c6320850e2cd1367b71066e75338a753ed7d5",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/25.jpg",
+      "originalPath": "migration/originals/gallery/memory/25.jpg",
+      "bytes": 247884,
+      "sha256": "09ff9ceec5a4ad1f96974b51a194f6ae307777d8fd6f20036bebeac99af69534",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/26.jpg",
+      "originalPath": "migration/originals/gallery/memory/26.jpg",
+      "bytes": 205245,
+      "sha256": "cb09199257ce69d36e8e78a8976f2f311857ac01cfcdda51f904a72a370a6b6c",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/27.jpg",
+      "originalPath": "migration/originals/gallery/memory/27.jpg",
+      "bytes": 210995,
+      "sha256": "85252370e4a1fbaa303d9e3f0fad77a018509c30fa96162cab5ce0d20e18a193",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/28.jpg",
+      "originalPath": "migration/originals/gallery/memory/28.jpg",
+      "bytes": 241075,
+      "sha256": "cc06fed4dc83672e2e8f9e98ad8d5d8bf946fba872e8ab15b8ab5c57fc368a79",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/29.jpg",
+      "originalPath": "migration/originals/gallery/memory/29.jpg",
+      "bytes": 198057,
+      "sha256": "76f77076fdf3d29e9c8d13b3a51d912265b4a6ba2f38e169aa1a9af48d57f6ea",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/30.jpg",
+      "originalPath": "migration/originals/gallery/memory/30.jpg",
+      "bytes": 205890,
+      "sha256": "2c75755e14d2c483fec851aeb0bc527b280ea854303abfe06cf9ca2fbb18e17b",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/31.jpg",
+      "originalPath": "migration/originals/gallery/memory/31.jpg",
+      "bytes": 211079,
+      "sha256": "ae6fae35f7bd35041596fdbb16bae534617a0593129265913c50076ea704bebb",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/32.jpg",
+      "originalPath": "migration/originals/gallery/memory/32.jpg",
+      "bytes": 158369,
+      "sha256": "64855eb866c6680a4a3a0b3dadc7e37719d00505b8fdf46baeda70f682adc6ea",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/33.jpg",
+      "originalPath": "migration/originals/gallery/memory/33.jpg",
+      "bytes": 200287,
+      "sha256": "5f17e1445248172f4dd6c11f30ea98e22afe70657f74cec20de8d7ff552353b8",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/34.jpg",
+      "originalPath": "migration/originals/gallery/memory/34.jpg",
+      "bytes": 204951,
+      "sha256": "214e64a23c645bee40918d16073e9a3d72d37d1a358272deb9812face9db9d40",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/35.jpg",
+      "originalPath": "migration/originals/gallery/memory/35.jpg",
+      "bytes": 237906,
+      "sha256": "264f60613c12b3840de1dd62e4f2406f22ccc48f78ca49cefb265baf93d6de07",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/36.jpg",
+      "originalPath": "migration/originals/gallery/memory/36.jpg",
+      "bytes": 165539,
+      "sha256": "4f47c3dcb33a65bce61aaa2964f5170ca5411b6407696a29a5c1013e699765ed",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/37.jpg",
+      "originalPath": "migration/originals/gallery/memory/37.jpg",
+      "bytes": 211326,
+      "sha256": "8fff1d6c7ba0f356b6adbd106ced6769bc3d0652f7cc98b7373706295be48458",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/38.jpg",
+      "originalPath": "migration/originals/gallery/memory/38.jpg",
+      "bytes": 267892,
+      "sha256": "468d71dcb8908de5f4d0a70332484166ce38f1e90f2fa9f1dec1020b7d9ce404",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/39.jpg",
+      "originalPath": "migration/originals/gallery/memory/39.jpg",
+      "bytes": 229577,
+      "sha256": "6dfabdc1354880390ff26756049aedb0c9b2302ddaf4cdd27b8905027144df2e",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/40.jpg",
+      "originalPath": "migration/originals/gallery/memory/40.jpg",
+      "bytes": 175452,
+      "sha256": "35e9fb3c3d94ac77b22d8029a2e0dca6b1c971a5adff82691404437347b7c788",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/41.jpg",
+      "originalPath": "migration/originals/gallery/memory/41.jpg",
+      "bytes": 185797,
+      "sha256": "0979f295739feda0f6395cacec990fc5dff93074f5929728d802d6ab0465437f",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/42.jpg",
+      "originalPath": "migration/originals/gallery/memory/42.jpg",
+      "bytes": 164631,
+      "sha256": "01bdc7150a9036e327bdbf1b59e627117095bb86a344ca332a418712ffad27bb",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/43.jpg",
+      "originalPath": "migration/originals/gallery/memory/43.jpg",
+      "bytes": 175814,
+      "sha256": "234c505fa3543f394807f50e76d62db35c16a7bdaad43bcf3ee7391233f117cb",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/44.jpg",
+      "originalPath": "migration/originals/gallery/memory/44.jpg",
+      "bytes": 147801,
+      "sha256": "2f834a4d1493cbfc592820662c83c096fc72552f47845419224a128b57793a37",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/45.jpg",
+      "originalPath": "migration/originals/gallery/memory/45.jpg",
+      "bytes": 175882,
+      "sha256": "46e13046d318b0490a1d24bd35b2a5c470d39dfb77c2816b292e453918d79255",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/46.jpg",
+      "originalPath": "migration/originals/gallery/memory/46.jpg",
+      "bytes": 138917,
+      "sha256": "af91d3eb456eff4420009005a6ef8af166384b620312f05b20541ac631d01ce5",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/47.jpg",
+      "originalPath": "migration/originals/gallery/memory/47.jpg",
+      "bytes": 178479,
+      "sha256": "cfc33017349ec510b8918ee8e1737fc070091fc64f1a9eb780febc2e11e75ad6",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/48.jpg",
+      "originalPath": "migration/originals/gallery/memory/48.jpg",
+      "bytes": 194757,
+      "sha256": "33b58fee7fb199d9bce6f3f86d237bba3d20e7a289248661ce6724f314b75dc3",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/49.jpg",
+      "originalPath": "migration/originals/gallery/memory/49.jpg",
+      "bytes": 277507,
+      "sha256": "2422abd7159fd6ddea6bb352210d8f0aac7ad3dd6d214df907de4ced79146254",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/50.jpg",
+      "originalPath": "migration/originals/gallery/memory/50.jpg",
+      "bytes": 199473,
+      "sha256": "472ee7d7d9f4cce2a0683c7cfc062931727b7123dfcca67cf0e9f88374df4b65",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/51.jpg",
+      "originalPath": "migration/originals/gallery/memory/51.jpg",
+      "bytes": 198580,
+      "sha256": "5393ec7977e6a362e9d46ad46ddeeea332a49c9a1d7bec75947d97e7e0873798",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/52.jpg",
+      "originalPath": "migration/originals/gallery/memory/52.jpg",
+      "bytes": 356909,
+      "sha256": "34acb10ae6c2abb91a73b4b2b4aea1c143a625da8f5f8d0f87fc7eb7ab2a30b5",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/53.jpg",
+      "originalPath": "migration/originals/gallery/memory/53.jpg",
+      "bytes": 213307,
+      "sha256": "11c4026599ea1e6857ce3bade0c4cb0e9996205ae120f4d970c703e046a74cf2",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/54.jpg",
+      "originalPath": "migration/originals/gallery/memory/54.jpg",
+      "bytes": 311666,
+      "sha256": "94ba2c91613c421cc44d6e4c958f78c9218ba9db7b975aea4e0096ac4fce02c4",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/55.jpg",
+      "originalPath": "migration/originals/gallery/memory/55.jpg",
+      "bytes": 276556,
+      "sha256": "1bec6e52f321ebcf6892f24c372f5d910ac41f349e572eadf70c8e97b5582d96",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/56.jpg",
+      "originalPath": "migration/originals/gallery/memory/56.jpg",
+      "bytes": 183259,
+      "sha256": "70b0956b8a36c2a0a0fdecf252eac68c9212ed1e5f29522621de3ab71c477ce3",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/57.jpg",
+      "originalPath": "migration/originals/gallery/memory/57.jpg",
+      "bytes": 257952,
+      "sha256": "c4c48a9167d6f05b1b8131267dc6f53804ad92e4ae2303f273ff0a6adf33bb20",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/58.jpg",
+      "originalPath": "migration/originals/gallery/memory/58.jpg",
+      "bytes": 208036,
+      "sha256": "fb9a9df8c4bc2b5626068757763d8e930fae379a90121331e9d0a11d9cb4a667",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/59.jpg",
+      "originalPath": "migration/originals/gallery/memory/59.jpg",
+      "bytes": 200724,
+      "sha256": "ddf292d8b8c9c9d001707e39c118e15fa9fb4b2fd2445471b52eaeba8b6b01fa",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/60.jpg",
+      "originalPath": "migration/originals/gallery/memory/60.jpg",
+      "bytes": 178831,
+      "sha256": "70e4648088ad9c369728d6aac3715836d47764e378abe69430cb7796bc7c4a6b",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/61.jpg",
+      "originalPath": "migration/originals/gallery/memory/61.jpg",
+      "bytes": 227310,
+      "sha256": "1f7145481be5e0b954ef3db6db4d2445d901cf5f530bad7d4e27b0df23d794be",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/62.jpg",
+      "originalPath": "migration/originals/gallery/memory/62.jpg",
+      "bytes": 312169,
+      "sha256": "9025501b92de7707ff50b9bc7098ba40e750b6b7e0aaae7480208d8d636830a0",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/63.jpg",
+      "originalPath": "migration/originals/gallery/memory/63.jpg",
+      "bytes": 218691,
+      "sha256": "d9a9a04c41bf8faa1cdaa28454d585fe31dcffa56d79a1cf2fbaf56831fd1afd",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/64.jpg",
+      "originalPath": "migration/originals/gallery/memory/64.jpg",
+      "bytes": 210856,
+      "sha256": "8e6667ad06675f9f54bca8de1881ee4a23ba77f5a05d9ca5e84bcbe5c7c2e3e5",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/65.jpg",
+      "originalPath": "migration/originals/gallery/memory/65.jpg",
+      "bytes": 118320,
+      "sha256": "4961a31f8f696c14682c44fb4a0ac83e6d70346cc18e3ce31ff17abe3de2e807",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/66.jpg",
+      "originalPath": "migration/originals/gallery/memory/66.jpg",
+      "bytes": 229114,
+      "sha256": "86824b914c059b0976dcc95b8d15cc316d29a9a079e088f20383f7793513cf0e",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/59-3.jpg",
+      "originalPath": "migration/originals/gallery/memory/59-3.jpg",
+      "bytes": 208794,
+      "sha256": "5c63ff52f2fcffe23b1dd9e032c9b74896cd3814a783fa9e3be17d18d6f66626",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/Inauguration-Ceremony.pdf",
+      "originalPath": "migration/originals/documents/events/inauguration-ceremony.pdf",
+      "bytes": 118320,
+      "sha256": "7576ce8c128f13b0ddf32819cf04d6759f2962337b1aae08ca82d60aac854c1f",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Memory-1-1.mp4",
+      "originalPath": "migration/originals/videos/memory.mp4",
+      "bytes": 39784999,
+      "sha256": "76261c39c1fda5d086b7ce87f5fa9e1201bc055794e1e274145aaedde52b5059",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/YS-NEWS1-online-video-cutter.com-1.mp4",
+      "originalPath": "migration/originals/videos/ys-news-1.mp4",
+      "bytes": 11925914,
+      "sha256": "8aa10aed4a2f140595d48ca30ed5ff1d1bb0303ea1470d9a2d20ddbe47d8d122",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/YS-NEWS3-online-video-cutter.com_.mp4",
+      "originalPath": "migration/originals/videos/ys-news-3.mp4",
+      "bytes": 12052874,
+      "sha256": "392f6d1925ad61d3d14aa669cca8343678d871f4e739c816e32b056d26d762a2",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Yellow-Soceity-constitution.pdf",
+      "originalPath": "migration/originals/documents/constitution/yellow-society-constitution.pdf",
+      "bytes": 2407008,
+      "sha256": "c2ea1c42fdd1be362e46d4b05f1dca9bf44d3ceb4c99ff1eeacca94713ce6db8",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/07/MEMBERSHIP-UPGRADE-24JUL26.pdf",
+      "originalPath": "migration/originals/documents/forms/membership-upgrade-24jul26.pdf",
+      "bytes": 1227575,
+      "sha256": "e37daab9480ec04f93f1e0a91ecd98b69907a43eb0d1abc3d93a849b9da7aba6",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Grave-Yard-final-version.pdf",
+      "originalPath": "migration/originals/documents/forms/graveyard-application.pdf",
+      "bytes": 9365793,
+      "sha256": "93125a24322ce7e370592cb46812e9b2182485a1fb7878432fa857217558b64f",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/01/NVR_Application_Form.pdf",
+      "originalPath": "migration/originals/documents/forms/nvr-application-form.pdf",
+      "bytes": 588808,
+      "sha256": "05c39fb2a9dea8dc640109a899ce8d68f6b38ecc54241d40e7dc9b419f82c8ba",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/YS-magazine-2025.pdf",
+      "originalPath": "migration/originals/documents/magazines/ys-magazine-2025.pdf",
+      "bytes": 51267369,
+      "sha256": "4e7b32d25de6935bbde533fa8ec96db845c6ae480e9ca6446fb23274f0676555",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    },
+    {
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/YELLOW-SOCEITY-13TH-METTING.pdf",
+      "originalPath": "migration/originals/documents/meetings/yellow-society-13th-meeting.pdf",
+      "bytes": 4145713,
+      "sha256": "3cdf380ed288f28c672b6631dbc300eaa550ced3a021a82b6301a92f940ad547",
+      "downloadStatus": "ok",
+      "verification": "checksum-recorded"
+    }
+  ]
+}

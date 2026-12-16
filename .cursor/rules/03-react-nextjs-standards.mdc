@@ -1,0 +1,14 @@
+---
+description: React and Next.js App Router conventions
+globs: src/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# React and Next.js
+
+- Server Components are the default. Add `"use client"` only for search, menus, lightbox, or the contact form.
+- Pages receive `params` as a Promise and await it, matching Next.js 15.
+- Use `localePath` for internal links so both locales keep a trailing slash.
+- Metadata comes from `pageMetadata` in `src/lib/seo.ts`.
+- Images in `public/` use a normal `img` tag. `images.unoptimized` is required for static export.
+- Do not fetch the legacy WordPress site at runtime.

@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+coverage
+migration/originals
+public/images
+public/documents
+public/videos
+package-lock.json

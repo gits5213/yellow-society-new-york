@@ -1,0 +1,189 @@
+{
+  "poster": "/images/former-presidents/all-former-presidents-collage.webp",
+  "termYearsPublished": false,
+  "people": [
+    {
+      "id": "shah-alam",
+      "name": "Shah Alam",
+      "photo": "/images/former-presidents/SHAH-ALAM.webp",
+      "order": 1,
+      "memberId": "reg-001",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    },
+    {
+      "id": "kh-iqbal",
+      "name": "K.H. Iqbal",
+      "photo": "/images/former-presidents/K.h.iqbal_.webp",
+      "order": 2,
+      "memberId": null,
+      "notes": [
+        "Order follows the published poster, not a confirmed chronological sequence.",
+        "Published file title: K.h.iqbal. No registration number was printed on the All Members page."
+      ]
+    },
+    {
+      "id": "lutfor-rahman-tarafder",
+      "name": "Lutfor Rahman Tarafder",
+      "photo": "/images/former-presidents/LUTFOR-RAHMAN-TARAFDER.webp",
+      "order": 3,
+      "memberId": null,
+      "notes": [
+        "Order follows the published poster, not a confirmed chronological sequence.",
+        "The poster prints Lutfor Rahman Tarafder. The member directory has Lutfor Rahman as registration 697. They are not merged automatically."
+      ]
+    },
+    {
+      "id": "talukder-sanu",
+      "name": "Talukder S. Ahmed Sanu",
+      "photo": "/images/former-presidents/TALUKDER-S-AHMED-SANU.webp",
+      "order": 4,
+      "memberId": "reg-007",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    },
+    {
+      "id": "awal-bhuiyan",
+      "name": "Mohammad Abdul Awal Bhuiyan",
+      "photo": "/images/former-presidents/MOHAMMAD-ABDUL-AWAL-BHUIYAN.webp",
+      "order": 5,
+      "memberId": "reg-047",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    },
+    {
+      "id": "shahidullah",
+      "name": "Shahidullah Khan Manik",
+      "photo": "/images/former-presidents/SHAHIDULLAH-KHAN-MANIK.webp",
+      "order": 6,
+      "memberId": "reg-077",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    },
+    {
+      "id": "bulu-miah",
+      "name": "Bulu Miah",
+      "photo": "/images/former-presidents/BULU-MIAH.webp",
+      "order": 7,
+      "memberId": null,
+      "notes": [
+        "Order follows the published poster, not a confirmed chronological sequence.",
+        "No registration number was printed on the All Members page."
+      ]
+    },
+    {
+      "id": "robin",
+      "name": "Robin Khan Majlish",
+      "photo": "/images/former-presidents/ROBIN-KHAN-MAJLISH.webp",
+      "order": 8,
+      "memberId": "reg-358",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    },
+    {
+      "id": "rashid-mamun",
+      "name": "Md. Rashid Mamun",
+      "photo": "/images/former-presidents/MD-RASHID-MAMUN.webp",
+      "order": 9,
+      "memberId": "reg-133",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    },
+    {
+      "id": "golam",
+      "name": "Golam Mohiuddin",
+      "photo": "/images/former-presidents/GOLAM-MOHIUDDIN.webp",
+      "order": 10,
+      "memberId": "reg-541",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    },
+    {
+      "id": "apon",
+      "name": "Akhlaqur Rahman Apon",
+      "photo": "/images/former-presidents/AKHLAQUR-RAHMAN-APON.webp",
+      "order": 11,
+      "memberId": "reg-523",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    },
+    {
+      "id": "zahid",
+      "name": "Zahidul Islam Zahid",
+      "photo": "/images/former-presidents/ZAHIDUL-ISLAM-ZAHID.webp",
+      "order": 12,
+      "memberId": "reg-017",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    },
+    {
+      "id": "dalu",
+      "name": "Mohammad Reza Khan Dalu",
+      "photo": "/images/former-presidents/MOHAMMAD-REZA-KHAN-DALU.webp",
+      "order": 13,
+      "memberId": null,
+      "notes": [
+        "Order follows the published poster, not a confirmed chronological sequence.",
+        "No registration number was printed on the All Members page."
+      ]
+    },
+    {
+      "id": "abdus-salam",
+      "name": "Md. Abdus Salam",
+      "photo": "/images/former-presidents/MD-ABDUS-SALAM.webp",
+      "order": 14,
+      "memberId": "reg-484",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    },
+    {
+      "id": "islam-zahir",
+      "name": "Mohammed Islam Zahir",
+      "photo": "/images/former-presidents/MOHAMMED-ISLAM-ZAHIR.webp",
+      "order": 15,
+      "memberId": "reg-022",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    },
+    {
+      "id": "ali-akkas",
+      "name": "Ali Akkas",
+      "photo": "/images/former-presidents/ALI-AKKAS.webp",
+      "order": 16,
+      "memberId": "reg-140",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    },
+    {
+      "id": "altaf",
+      "name": "Altaf Hossain",
+      "photo": "/images/former-presidents/ALTAF-HOSSAIN.webp",
+      "order": 17,
+      "memberId": "reg-553",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    },
+    {
+      "id": "jewel",
+      "name": "Salman Zahid Jewel",
+      "photo": "/images/former-presidents/SALMAN-ZAHID-JEWEL.webp",
+      "order": 18,
+      "memberId": "reg-108",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    },
+    {
+      "id": "elias",
+      "name": "Sheikh Elias Habib",
+      "photo": "/images/former-presidents/SHEIKH-ELIAS-HABIB.webp",
+      "order": 19,
+      "memberId": "reg-248",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    },
+    {
+      "id": "masud",
+      "name": "Masud Chowdhury",
+      "photo": "/images/former-presidents/MASUD-CHOWDHURY.webp",
+      "order": 20,
+      "memberId": "reg-382",
+      "notes": [
+        "Order follows the published poster, not a confirmed chronological sequence.",
+        "Also printed as President on the Executive Committee 2026 poster. Terms of service were not printed."
+      ]
+    },
+    {
+      "id": "masud-rana",
+      "name": "Mohammed Masud Rana",
+      "photo": "/images/former-presidents/MOHAMMED-MASUD-RANA.webp",
+      "order": 21,
+      "memberId": "reg-756",
+      "notes": ["Order follows the published poster, not a confirmed chronological sequence."]
+    }
+  ]
+}

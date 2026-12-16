@@ -1,0 +1,13 @@
+---
+description: Static build, CI, and Cloudflare Pages deployment limits
+globs: .github/**/*.{yml,yaml}
+alwaysApply: false
+---
+
+# Deployment
+
+- CI installs with `npm ci`, then lint, typecheck, format check, unit tests, content validation, and `npm run build`.
+- Production hosting is a static export (`out/`) for Cloudflare Pages. `npm start` serves that folder locally.
+- Redirects belong in `public/_redirects`. Do not add a Node server to perform them.
+- Do not push, deploy, or change DNS unless the user explicitly asks.
+- Do not add end-to-end or accessibility-audit workflows.

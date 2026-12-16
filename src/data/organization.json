@@ -1,0 +1,26 @@
+{
+  "legalName": "Yellow Society New York, Inc.",
+  "bengaliName": "ইয়েলো সোসাইটি নিউ ইয়র্ক ইনক.",
+  "established": 1994,
+  "slogan": {
+    "en": "We may differ as individuals, but for the sake of our organization, we stand united.",
+    "bn": "ব্যক্তি হিসেবে আমরা ভিন্ন হতে পারি, কিন্তু সংগঠনের স্বার্থে আমরা ঐক্যবদ্ধ।"
+  },
+  "motto": {
+    "en": "Unity, Friendship, Brotherhood",
+    "bn": "ঐক্য, বন্ধুত্ব, ভ্রাতৃত্ব"
+  },
+  "logo": "/images/branding/logo-transparent-round.webp",
+  "welcome": {
+    "en": "Yellow Society New York Inc. is the largest nonprofit organization in USA. It exemplifies unity, compassion, and collaboration within the Bangladeshi expatriate community. Founded in 1994 by a small group of like-minded friends and brothers, the organization has grown to become the largest and most prominent association of Bangladeshi taxi and limousine drivers in the United States.",
+    "bn": "ইয়েলো সোসাইটি নিউ ইয়র্ক ইনক. যুক্তরাষ্ট্রের বৃহত্তম অলাভজনক সংগঠন। এটি প্রবাসী বাংলাদেশি কমিউনিটিতে ঐক্য, সহমর্মিতা ও সহযোগিতার দৃষ্টান্ত। ১৯৯৪ সালে কয়েকজন সমমনা বন্ধু ও ভাইয়ের উদ্যোগে প্রতিষ্ঠিত এই সংগঠন যুক্তরাষ্ট্রে বাংলাদেশি ট্যাক্সি ও লিমুজিন চালকদের বৃহত্তম ও প্রধান সংগঠনে পরিণত হয়েছে।"
+  },
+  "address": {
+    "line1": "8765 Francis Lewis Blvd",
+    "city": "Queens Village",
+    "state": "NY",
+    "postalCode": "11427"
+  },
+  "phone": null,
+  "email": null
+}

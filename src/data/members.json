@@ -1,0 +1,452 @@
+{
+  "members": [
+    {
+      "id": "reg-001",
+      "registrationNumber": "001",
+      "name": "Shah Alam",
+      "photo": "/images/members/SHAH-ALAM-1.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SHAH-ALAM-1.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-007",
+      "registrationNumber": "007",
+      "name": "Talukder S. Ahmed Sanu",
+      "photo": "/images/members/TALUKDER-S-AHMED-SANU.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/05/TALUKDER-S-AHMED-SANU.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-008",
+      "registrationNumber": "008",
+      "name": "Anwar Hossain Lipu",
+      "photo": "/images/members/ANWAR-HOSSAIN-LIPU.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/05/ANWAR-HOSSAIN-LIPU.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-017",
+      "registrationNumber": "017",
+      "name": "Zahidul Islam Zahid",
+      "photo": "/images/members/ZAHIDUL-ISLAM-ZAHID-1.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/ZAHIDUL-ISLAM-ZAHID-1.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-020",
+      "registrationNumber": "020",
+      "name": "Md. Mamun Khan",
+      "photo": "/images/members/REG-020-MD-MAMUN-KHAN.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/05/REG-020-MD-MAMUN-KHAN.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-022",
+      "registrationNumber": "022",
+      "name": "Mohammed Islam Zahir",
+      "photo": "/images/members/MOHAMMED-ISLAM-ZAHIR-1.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MOHAMMED-ISLAM-ZAHIR-1.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-043",
+      "registrationNumber": "043",
+      "name": "Mohammed Hossain Farid",
+      "photo": "/images/members/MOHAMMED-HOSSAIN-FARID-043.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MOHAMMED-HOSSAIN-FARID-043.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-047",
+      "registrationNumber": "047",
+      "name": "Mohammad Abdul Awal Bhuiyan",
+      "photo": "/images/members/MOHAMMAD-ABDUL-AWAL-BHUIYAN-1.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MOHAMMAD-ABDUL-AWAL-BHUIYAN-1.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-077",
+      "registrationNumber": "077",
+      "name": "Shahidullah Khan Manik",
+      "photo": "/images/members/SHAHIDULLAH-KHAN-MANIK-2.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SHAHIDULLAH-KHAN-MANIK-2.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-108",
+      "registrationNumber": "108",
+      "name": "Salman Zahid Jewel",
+      "photo": "/images/members/SALMAN-ZAHID-JEWEL-1.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SALMAN-ZAHID-JEWEL-1.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-133",
+      "registrationNumber": "133",
+      "name": "Md. Rashid Mamun",
+      "photo": "/images/members/MD-RASHID-MAMUN-2.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MD-RASHID-MAMUN-2.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-140",
+      "registrationNumber": "140",
+      "name": "Ali Akkas",
+      "photo": "/images/members/ALI-AKKAS-1.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/ALI-AKKAS-1.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-248",
+      "registrationNumber": "248",
+      "name": "Sheikh Elias Habib",
+      "photo": "/images/members/SHEIKH-ELIAS-HABIB-1.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SHEIKH-ELIAS-HABIB-1.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-340",
+      "registrationNumber": "340",
+      "name": "Fiaz Khan",
+      "photo": "/images/members/REG-340-FIAZ-KHAN.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/06/REG-340-FIAZ-KHAN.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-358",
+      "registrationNumber": "358",
+      "name": "Robin Khan Majlish",
+      "photo": "/images/members/ROBIN-KHAN-MAJLASH.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/ROBIN-KHAN-MAJLASH.jpg",
+      "notes": [
+        "The All Members page alternative text spells the surname Majlash. The former presidents poster spells it Majlish."
+      ]
+    },
+    {
+      "id": "reg-382",
+      "registrationNumber": "382",
+      "name": "Masud Chowdhury",
+      "photo": "/images/members/MASUD-CHOWDHURY-1.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MASUD-CHOWDHURY-1.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-388",
+      "registrationNumber": "388",
+      "name": "Mohammed Hossain Ahmed Bhuiyan",
+      "photo": "/images/members/MOHAMMED-HOSSAIN-AHMED-BHUIYAN.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MOHAMMED-HOSSAIN-AHMED-BHUIYAN.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-445",
+      "registrationNumber": "445",
+      "name": "Abid Chowdhury Akash",
+      "photo": "/images/members/ABID-CHOWDHURY-AKASH.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/ABID-CHOWDHURY-AKASH.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-453",
+      "registrationNumber": "453",
+      "name": "Morshid Khan Shiblee",
+      "photo": "/images/members/MORSHID-KHAN-SHIBLEE2-copy.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MORSHID-KHAN-SHIBLEE2-copy.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-466",
+      "registrationNumber": "466",
+      "name": "Abwabul Chowdhury (Arbab)",
+      "photo": "/images/members/ABWABUL-CHOWDHURY-ARBAB.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/ABWABUL-CHOWDHURY-ARBAB.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-484",
+      "registrationNumber": "484",
+      "name": "Md. Abdus Salam",
+      "photo": "/images/members/MD-ABDUS-SALAM-1.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MD-ABDUS-SALAM-1.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-523",
+      "registrationNumber": "523",
+      "name": "Akhlaqur Rahman Apon",
+      "photo": "/images/members/AKHLAQUR-RAHMAN-APON-1.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/AKHLAQUR-RAHMAN-APON-1.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-541",
+      "registrationNumber": "541",
+      "name": "Golam Mohiuddin",
+      "photo": "/images/members/GOLAM-MOHIUDDIN-1.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/GOLAM-MOHIUDDIN-1.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-553",
+      "registrationNumber": "553",
+      "name": "Altaf Hossain",
+      "photo": "/images/members/ALTAF-HOSSAIN-1.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/ALTAF-HOSSAIN-1.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-576",
+      "registrationNumber": "576",
+      "name": "Sudeb Chandra Halder",
+      "photo": "/images/members/SUDEB-CHANDRA-HALDER.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SUDEB-CHANDRA-HALDER.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-665",
+      "registrationNumber": "665",
+      "name": "Shahedul Haque Rowshan",
+      "photo": "/images/members/SHAHEDUL-HAQUE-ROWSHAN.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SHAHEDUL-HAQUE-ROWSHAN.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-675",
+      "registrationNumber": "675",
+      "name": "Mohammad Siddiqur Rahman",
+      "photo": "/images/members/MOHAMMAD-SIDDIQUR-RAHMAN.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MOHAMMAD-SIDDIQUR-RAHMAN.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-678",
+      "registrationNumber": "678",
+      "name": "A.K.M. Abu Hanif",
+      "photo": "/images/members/reg-687-akm-abu-hanif.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/05/reg-687-akm-abu-hanif.jpg",
+      "notes": [
+        "The visible label on the All Members page is REG 678. The image file name and alternative text say reg 687 and A.K.M. Abu Hanif. Both facts are kept for organizational review."
+      ]
+    },
+    {
+      "id": "reg-690",
+      "registrationNumber": "690",
+      "name": "Kabir Humayun",
+      "photo": "/images/members/KABIR-HUMAYUN.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/KABIR-HUMAYUN.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-697",
+      "registrationNumber": "697",
+      "name": "Lutfor Rahman",
+      "photo": "/images/members/LUTFOR-RAHMAN-697.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/LUTFOR-RAHMAN-697.jpg",
+      "notes": [
+        "The All Members page prints Lutfor Rahman. The former presidents poster prints Lutfor Rahman Tarafder. The records are not merged."
+      ]
+    },
+    {
+      "id": "reg-739",
+      "registrationNumber": "739",
+      "name": "Shamim Gafur",
+      "photo": "/images/members/SHAMIM-GAFUR.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SHAMIM-GAFUR.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-740",
+      "registrationNumber": "740",
+      "name": "Shaikh Sakender Ali",
+      "photo": "/images/members/SHAIKH-SAKENDER-ALI.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SHAIKH-SAKENDER-ALI.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-756",
+      "registrationNumber": "756",
+      "name": "Mohammed Masud Rana",
+      "photo": "/images/members/MOHAMMED-MASUD-RANA-1.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MOHAMMED-MASUD-RANA-1.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-769",
+      "registrationNumber": "769",
+      "name": "Md. Arif Hossain",
+      "photo": "/images/members/MD-ARIF-HOSSAIN-769.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MD-ARIF-HOSSAIN-769.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-788",
+      "registrationNumber": "788",
+      "name": "Moinuddin",
+      "photo": "/images/members/MOINUDDIN-788.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MOINUDDIN-788.jpg",
+      "notes": ["Only the single name Moinuddin was published with this photograph."]
+    },
+    {
+      "id": "reg-794",
+      "registrationNumber": "794",
+      "name": "Siraj Uddin Mazumder",
+      "photo": "/images/members/Siraj-Uddin-Mazumder-.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/Siraj-Uddin-Mazumder-.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-798",
+      "registrationNumber": "798",
+      "name": "Mohammed Moniruzzaman",
+      "photo": "/images/members/MOHAMMED-MONIRUZZAMAN.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MOHAMMED-MONIRUZZAMAN.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-800",
+      "registrationNumber": "800",
+      "name": "Md. Shamim Chowdhury",
+      "photo": "/images/members/MD-SHAMIM-CHOWDHURY.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MD-SHAMIM-CHOWDHURY.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-803",
+      "registrationNumber": "803",
+      "name": "Md. Hasham Ali",
+      "photo": "/images/members/MD-HASHAM-ALI.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MD-HASHAM-ALI.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-805",
+      "registrationNumber": "805",
+      "name": "Mohammed M. Mazumder",
+      "photo": "/images/members/mohammed-m-mazumder.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/mohammed-m-mazumder.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-811",
+      "registrationNumber": "811",
+      "name": "Md. Al Mominur Rashid",
+      "photo": "/images/members/MD-AL-MOMINUR-RASHID.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MD-AL-MOMINUR-RASHID.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-813",
+      "registrationNumber": "813",
+      "name": "Md. Nizar Hossain",
+      "photo": "/images/members/REG-813-MD-NIZAR-HOSSAIN.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/05/REG-813-MD-NIZAR-HOSSAIN.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-819",
+      "registrationNumber": "819",
+      "name": "Habibur Rahman Tuhin",
+      "photo": "/images/members/HABIBUR-RAHMAN-TUHIN.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/HABIBUR-RAHMAN-TUHIN.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-821",
+      "registrationNumber": "821",
+      "name": "Saifullah Al Sumon Bhuiyan",
+      "photo": "/images/members/SAIFULLAH-AL-SUMON-bHUIYAN-1.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/SAIFULLAH-AL-SUMON-bHUIYAN-1.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-822",
+      "registrationNumber": "822",
+      "name": "Md. Asaduzzaman",
+      "photo": "/images/members/MD-ASADUZZAMAN.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MD-ASADUZZAMAN.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-828",
+      "registrationNumber": "828",
+      "name": "Mosharaf Hossain",
+      "photo": "/images/members/MOSHARAF-HOSSAIN-828.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MOSHARAF-HOSSAIN-828.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-830",
+      "registrationNumber": "830",
+      "name": "Mohammad Mobarak",
+      "photo": "/images/members/REG-830-MOHAMMAD-MOBARAK.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/05/REG-830-MOHAMMAD-MOBARAK.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-834",
+      "registrationNumber": "834",
+      "name": "Md. Iqbal Hossain Chowdhury",
+      "photo": "/images/members/REG-834-MD-IQBAL-HOSSAIN-CHOWDHURY-1.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/05/REG-834-MD-IQBAL-HOSSAIN-CHOWDHURY-1.jpg",
+      "notes": [
+        "The All Members page showed this registration number twice with two copies of the same photograph. One record is published here."
+      ]
+    },
+    {
+      "id": "reg-835",
+      "registrationNumber": "835",
+      "name": "Mohammad Mashiur Rahman",
+      "photo": "/images/members/Mohammad-Mashiur-Rahman.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/Mohammad-Mashiur-Rahman.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-836",
+      "registrationNumber": "836",
+      "name": "Md. Ziaur Rahman",
+      "photo": "/images/members/MD-ZIAUR-RAHMAN.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/MD-ZIAUR-RAHMAN.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-846",
+      "registrationNumber": "846",
+      "name": "Md. Al Aminur Rashid",
+      "photo": "/images/members/md-al-aminur-rashid.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/md-al-aminur-rashid.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-861",
+      "registrationNumber": "861",
+      "name": "Md. Rafiqul Islam",
+      "photo": "/images/members/MD-RAFIQUL-ISLAM-861.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MD-RAFIQUL-ISLAM-861.jpg",
+      "notes": ["A second published member has the same name with registration number 887."]
+    },
+    {
+      "id": "reg-863",
+      "registrationNumber": "863",
+      "name": "Md. Mizanur Rahman",
+      "photo": "/images/members/MD-MIZANUR-RAHMAN-863.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MD-MIZANUR-RAHMAN-863.jpg",
+      "notes": []
+    },
+    {
+      "id": "reg-886",
+      "registrationNumber": "886",
+      "name": "Dalaour Hossen",
+      "photo": "/images/members/DALAOUR-HOSSEN-886.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/DALAOUR-HOSSEN-886.jpg",
+      "notes": ["The spelling Dalaour Hossen is the spelling published with the photograph."]
+    },
+    {
+      "id": "reg-887",
+      "registrationNumber": "887",
+      "name": "Md. Rafiqul Islam",
+      "photo": "/images/members/MD-RAFIQUL-ISLAM-887.webp",
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/MD-RAFIQUL-ISLAM-887.jpg",
+      "notes": ["A second published member has the same name with registration number 861."]
+    }
+  ]
+}

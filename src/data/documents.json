@@ -1,0 +1,106 @@
+{
+  "documents": [
+    {
+      "id": "constitution-bn",
+      "title": {
+        "en": "Constitution (Bengali)",
+        "bn": "গঠনতন্ত্র (বাংলা)"
+      },
+      "description": {
+        "en": "Original constitution PDF published by the organization. This file is the controlling text. It has not been retyped or translated on this website.",
+        "bn": "সংগঠনের প্রকাশিত মূল গঠনতন্ত্রের পিডিএফ। এটিই নিয়ন্ত্রক দলিল। এই ওয়েবসাইটে এটি পুনর্লিখন বা অনুবাদ করা হয়নি।"
+      },
+      "category": "constitution",
+      "file": "/documents/constitution/yellow-society-constitution.pdf",
+      "language": "bn",
+      "publishedOn": null,
+      "official": true,
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Yellow-Soceity-constitution.pdf"
+    },
+    {
+      "id": "membership-form",
+      "title": {
+        "en": "Membership form",
+        "bn": "সদস্যপদ ফরম"
+      },
+      "description": {
+        "en": "Membership file published on the archive page as Membership Upgrade (24 Jul 26). The PDF is unchanged.",
+        "bn": "আর্কাইভ পাতায় প্রকাশিত সদস্যপদ ফাইল, শিরোনাম Membership Upgrade (24 Jul 26)। পিডিএফ অপরিবর্তিত।"
+      },
+      "category": "forms",
+      "file": "/documents/forms/membership-upgrade-24jul26.pdf",
+      "language": "unknown",
+      "publishedOn": "2026-07-24",
+      "official": true,
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/07/MEMBERSHIP-UPGRADE-24JUL26.pdf"
+    },
+    {
+      "id": "graveyard-form",
+      "title": {
+        "en": "Graveyard application",
+        "bn": "কবরস্থান আবেদন"
+      },
+      "description": {
+        "en": "Graveyard form PDF published on the archive page. The file is unchanged.",
+        "bn": "আর্কাইভ পাতায় প্রকাশিত কবরস্থান ফরম। ফাইল অপরিবর্তিত।"
+      },
+      "category": "forms",
+      "file": "/documents/forms/graveyard-application.pdf",
+      "language": "unknown",
+      "publishedOn": null,
+      "official": true,
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/Grave-Yard-final-version.pdf"
+    },
+    {
+      "id": "nvr-form",
+      "title": {
+        "en": "NVR application form",
+        "bn": "এনভিআর আবেদন ফরম"
+      },
+      "description": {
+        "en": "NVR application form distributed from the legacy homepage. Confirm the current form and fee with the Consulate General of Bangladesh, New York, before use.",
+        "bn": "লিগ্যাসি হোমপেজ থেকে বিতরণ করা এনভিআর ফরম। ব্যবহারের আগে নিউ ইয়র্কের বাংলাদেশ কনস্যুলেট জেনারেলের কাছে বর্তমান ফরম ও ফি নিশ্চিত করুন।"
+      },
+      "category": "forms",
+      "file": "/documents/forms/nvr-application-form.pdf",
+      "language": "unknown",
+      "publishedOn": null,
+      "official": false,
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/01/NVR_Application_Form.pdf"
+    },
+    {
+      "id": "magazine-2025",
+      "title": {
+        "en": "Magazine 2025",
+        "bn": "ম্যাগাজিন ২০২৫"
+      },
+      "description": {
+        "en": "Organizational magazine PDF linked from the archive page as Magazine 2025.",
+        "bn": "আর্কাইভ পাতায় Magazine 2025 হিসেবে সংযুক্ত সাংগঠনিক ম্যাগাজিন।"
+      },
+      "category": "magazines",
+      "file": "/documents/magazines/ys-magazine-2025.pdf",
+      "language": "unknown",
+      "publishedOn": null,
+      "official": true,
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2025/11/YS-magazine-2025.pdf"
+    },
+    {
+      "id": "meeting-13",
+      "title": {
+        "en": "13th meeting document",
+        "bn": "১৩তম সভার দলিল"
+      },
+      "description": {
+        "en": "Public media-library file titled YELLOW SOCEITY 13TH METTING. The PDF is unchanged and has not been summarized.",
+        "bn": "পাবলিক মিডিয়া লাইব্রেরির ফাইল, শিরোনাম YELLOW SOCEITY 13TH METTING। পিডিএফ অপরিবর্তিত এবং সারাংশ তৈরি করা হয়নি।"
+      },
+      "category": "meetings",
+      "file": "/documents/meetings/yellow-society-13th-meeting.pdf",
+      "language": "unknown",
+      "publishedOn": null,
+      "official": true,
+      "sourceUrl": "https://yellowsocietynewyork.org/wp-content/uploads/2026/04/YELLOW-SOCEITY-13TH-METTING.pdf"
+    }
+  ]
+}

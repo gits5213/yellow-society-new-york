@@ -1,0 +1,13 @@
+---
+description: English and Bengali routing and translations
+globs: src/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# Internationalization
+
+- Locales are `en` and `bn` only. Both use the same components.
+- UI strings live in `src/content/en/ui.ts`. Bengali strings in `src/content/bn/ui.ts` must satisfy the English type.
+- The language switcher uses `swapLocale` and keeps the current path.
+- Set `lang` from the locale. Dates use `src/lib/dates.ts`.
+- Do not present a Bengali summary as an official translation of the constitution.

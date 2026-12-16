@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "href": "/",
+      "key": "home"
+    },
+    {
+      "href": "/about/",
+      "key": "about"
+    },
+    {
+      "href": "/leadership/",
+      "key": "leadership"
+    },
+    {
+      "href": "/membership/",
+      "key": "membership"
+    },
+    {
+      "href": "/governance/",
+      "key": "governance"
+    },
+    {
+      "href": "/news/",
+      "key": "news"
+    },
+    {
+      "href": "/events/",
+      "key": "events"
+    },
+    {
+      "href": "/gallery/",
+      "key": "gallery"
+    },
+    {
+      "href": "/documents/",
+      "key": "documents"
+    },
+    {
+      "href": "/resources/",
+      "key": "resources"
+    },
+    {
+      "href": "/contact/",
+      "key": "contact"
+    }
+  ]
+}

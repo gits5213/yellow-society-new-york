@@ -1,0 +1,87 @@
+{
+  "source": "https://yellowsocietynewyork.org/",
+  "reviewedOn": "2026-12-16",
+  "method": "Public HTML pages, WordPress REST media and pages, and files linked from those pages. robots.txt allows crawling.",
+  "pages": [
+    {
+      "url": "https://yellowsocietynewyork.org/",
+      "title": "Front Page",
+      "status": "migrated",
+      "destination": "/en/"
+    },
+    {
+      "url": "https://yellowsocietynewyork.org/about-us/",
+      "title": "About us",
+      "status": "migrated",
+      "destination": "/en/about/"
+    },
+    {
+      "url": "https://yellowsocietynewyork.org/members/",
+      "title": "Members",
+      "status": "migrated",
+      "destination": "/en/leadership/"
+    },
+    {
+      "url": "https://yellowsocietynewyork.org/all-members/",
+      "title": "ALL MEMBERS",
+      "status": "migrated",
+      "destination": "/en/membership/directory/"
+    },
+    {
+      "url": "https://yellowsocietynewyork.org/late-members/",
+      "title": "LATE MEMBERS",
+      "status": "partial",
+      "destination": "/en/membership/in-memoriam/",
+      "note": "Page was marked under construction. No individual names were published."
+    },
+    {
+      "url": "https://yellowsocietynewyork.org/former-president-2/",
+      "title": "Former President",
+      "status": "migrated",
+      "destination": "/en/leadership/former-presidents/",
+      "note": "Rendered page is a poster. REST HTML contained unused Kubio placeholder names and was not used."
+    },
+    {
+      "url": "https://yellowsocietynewyork.org/gallery/",
+      "title": "ARCHIVE",
+      "status": "migrated",
+      "destination": "/en/documents/"
+    },
+    {
+      "url": "https://yellowsocietynewyork.org/News/",
+      "title": "NEWS",
+      "status": "migrated",
+      "destination": "/en/news/"
+    },
+    {
+      "url": "https://yellowsocietynewyork.org/notice/",
+      "title": "Notice",
+      "status": "migrated",
+      "destination": "/en/news/annual-general-meeting-2026/"
+    },
+    {
+      "url": "https://yellowsocietynewyork.org/contact/",
+      "title": "Contact US",
+      "status": "migrated",
+      "destination": "/en/contact/"
+    },
+    {
+      "url": "https://yellowsocietynewyork.org/member/",
+      "title": "member",
+      "status": "missing",
+      "note": "URL returned an empty 404 body."
+    },
+    {
+      "url": "https://yellowsocietynewyork.org/monthly-report/",
+      "title": "Monthly Report",
+      "status": "excluded",
+      "note": "Kubio template copy, not organizational content."
+    },
+    {
+      "url": "https://yellowsocietynewyork.org/sitemap.xml",
+      "title": "sitemap",
+      "status": "missing",
+      "note": "robots.txt points here, but the URL returned 404."
+    }
+  ]
+}

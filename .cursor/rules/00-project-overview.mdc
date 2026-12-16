@@ -1,0 +1,16 @@
+---
+description: Yellow Society New York website purpose, stack, and hard limits
+alwaysApply: true
+---
+
+# Project overview
+
+This is the static bilingual website for Yellow Society New York, Inc. (established 1994). English lives at `/en/` and Bengali at `/bn/`.
+
+- Stack: Next.js App Router static export, React, TypeScript, Tailwind CSS, Zod, Vitest.
+- Content lives in `src/data` and `src/content`. Do not hardcode organizational facts in components.
+- Do not invent names, dates, phone numbers, emails, dues, or history. If a fact was not published, leave it null and say it was not published.
+- Do not add a database, authentication, payments, or a backend.
+- Do not install Playwright, Cypress, Selenium, Puppeteer, or axe-core.
+- Do not change the live WordPress site, DNS, or git remotes unless the user explicitly asks.
+- The Bengali constitution PDF is the controlling document. English summaries are not official translations.
