@@ -10,5 +10,6 @@ alwaysApply: false
 - Production hosting is a static export (`out/`). GitHub Pages deploys it from `.github/workflows/pages.yml`. `npm start` serves that folder locally.
 - `NEXT_PUBLIC_BASE_PATH` is set only for the GitHub project-site subpath. Leave it empty for a root domain.
 - Cloudflare redirects belong in `public/_redirects`. Do not add a Node server to perform them. GitHub Pages does not read that file.
-- Do not push, deploy, or change DNS unless the user explicitly asks.
+- Do not push to `master`. When submitting work, push a `feature/`, `bugfix/`, or `hotfix/` branch and open a pull request. Do not force-push, delete `master`, or bypass the ruleset.
+- GitHub Pages deploys only after a merge to `master`. Do not change DNS unless the user explicitly asks.
 - Do not add end-to-end or accessibility-audit workflows.

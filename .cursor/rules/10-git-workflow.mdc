@@ -1,0 +1,15 @@
+---
+description: Protected master branch and pull request workflow
+alwaysApply: true
+---
+
+# Git workflow
+
+- Never push, commit directly, force-push, or delete `master`. Do not bypass the GitHub ruleset.
+- Put each independent change on `feature/<name>`, `bugfix/<name>`, or `hotfix/<name>`, branched from `master`.
+- Use Conventional Commits (`feat:`, `fix:`, `docs:`, `ci:`, `chore:`).
+- Before a pull request, run `npm run lint`, `npm run typecheck`, `npm run validate:content`, and `npm run build`. CI also runs `npm run format:check` and `npm test`.
+- Push only the development branch. Open a pull request into `master`.
+- Required check names are `ESLint`, `TypeScript validation`, `Content validation`, and `Production build`. Do not merge while any required check is failing.
+- Do not add Playwright, Cypress, Selenium, Puppeteer, or axe-core.
+- Do not change git config, remotes, DNS, or the live WordPress site unless the user explicitly asks.

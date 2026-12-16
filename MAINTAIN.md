@@ -159,6 +159,8 @@ Replace `migration/originals/branding/logo-transparent-round.png` with the appro
 
 ## 21. Validate
 
+Work on `feature/<name>`, `bugfix/<name>`, or `hotfix/<name>`. Do not commit or push on `master`. Commit subjects use Conventional Commits, for example `fix: correct the reunion date`.
+
 ```bash
 npm run lint
 npm run typecheck
@@ -180,7 +182,7 @@ The static site is the `out/` directory. `npm run build` must finish with exit c
 
 ## 23. Deploy updates
 
-A push to `master` runs `.github/workflows/pages.yml`, which builds the static export and deploys GitHub Pages. The public URL is https://gits5213.github.io/yellow-society-new-york/
+Push the development branch and open a pull request into `master`. See [CONTRIBUTING.md](CONTRIBUTING.md). The pull request must pass ESLint, TypeScript validation, Content validation, and Production build. Merging that pull request pushes `master`, which runs `.github/workflows/pages.yml` and deploys GitHub Pages. The public URL is https://gits5213.github.io/yellow-society-new-york/
 
 The workflow sets `NEXT_PUBLIC_BASE_PATH` to the repository name so links and files resolve under that subpath. In the GitHub Pages setting, the source must stay "GitHub Actions".
 
@@ -196,4 +198,4 @@ See [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md). The usual causes are a m
 
 ## 26. Roll back
 
-GitHub Pages keeps earlier deployments. Open the repository's Pages deployments and roll back to a previous one, or redeploy an earlier commit by checking it out and pushing it to `master`. Do not rewrite published history with a force push. The live WordPress site is independent and is still available if the new site must be taken offline.
+GitHub Pages keeps earlier deployments. Open the repository's Pages deployments and roll back to a previous one. To restore older code, open a `hotfix/` branch from that commit and merge it through a pull request. Do not force-push or delete `master`. The live WordPress site is independent and is still available if the new site must be taken offline.

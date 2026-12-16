@@ -4,7 +4,7 @@ The active publish path is GitHub Pages. Cloudflare Pages remains an option for 
 
 ## GitHub Pages
 
-`.github/workflows/pages.yml` builds and deploys on every push to `master`. The site is a project site, so the workflow sets:
+`.github/workflows/pages.yml` builds and deploys when a pull request merges to `master`. Do not push to `master` directly. The site is a project site, so the workflow sets:
 
 | Variable                | Value                                                |
 | ----------------------- | ---------------------------------------------------- |
@@ -52,4 +52,6 @@ Do not point DNS at this project until the organization has reviewed the content
 
 ## Branch protection
 
-On GitHub, require a pull request review before merging to `master`, and require the CI workflow to pass. Dependabot is configured for npm and GitHub Actions.
+Ruleset `Master Branch Protection` (`29751651`) targets the default branch. Its rules forbid deleting that branch and non-fast-forward pushes, require a pull request, and require the checks `ESLint`, `TypeScript validation`, `Content validation`, and `Production build`. It does not require an approving review. Those check names are the job names in `.github/workflows/ci.yml`.
+
+On 16 December 2026 the ruleset enforcement was `disabled`. The repository standard is still to use a pull request. Set enforcement to Active in GitHub if a direct push is still accepted. Do not bypass the ruleset. Dependabot is configured for npm and GitHub Actions.
