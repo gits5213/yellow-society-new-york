@@ -7,7 +7,8 @@ alwaysApply: false
 # Deployment
 
 - CI installs with `npm ci`, then lint, typecheck, format check, unit tests, content validation, and `npm run build`.
-- Production hosting is a static export (`out/`) for Cloudflare Pages. `npm start` serves that folder locally.
-- Redirects belong in `public/_redirects`. Do not add a Node server to perform them.
+- Production hosting is a static export (`out/`). GitHub Pages deploys it from `.github/workflows/pages.yml`. `npm start` serves that folder locally.
+- `NEXT_PUBLIC_BASE_PATH` is set only for the GitHub project-site subpath. Leave it empty for a root domain.
+- Cloudflare redirects belong in `public/_redirects`. Do not add a Node server to perform them. GitHub Pages does not read that file.
 - Do not push, deploy, or change DNS unless the user explicitly asks.
 - Do not add end-to-end or accessibility-audit workflows.

@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { ApprovalNote } from "@/components/common/approval-note";
 import { Container } from "@/components/layout/container";
 import { PageHeader } from "@/components/layout/page-header";
-import { isLocale, localePath } from "@/config/site";
+import { isLocale, localePath, withBasePath } from "@/config/site";
 import { getMessages } from "@/content/get-messages";
 import { getPageMarkdown } from "@/lib/content";
 import { Markdown } from "@/lib/markdown";
@@ -56,7 +56,7 @@ export default async function MembershipPage({ params }: { params: Promise<{ loc
           </Link>
           <a
             className="block rounded-2xl border border-line bg-white px-5 py-4 font-semibold"
-            href="/documents/forms/membership-upgrade-24jul26.pdf"
+            href={withBasePath("/documents/forms/membership-upgrade-24jul26.pdf")}
           >
             {messages.membership.form}
           </a>

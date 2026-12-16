@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { Container } from "@/components/layout/container";
 import { PageHeader } from "@/components/layout/page-header";
 import { GalleryBrowser } from "@/features/gallery/gallery-browser";
-import { isLocale } from "@/config/site";
+import { isLocale, withBasePath } from "@/config/site";
 import { getMessages } from "@/content/get-messages";
 import { albums } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
@@ -38,19 +38,19 @@ export default async function GalleryPage({ params }: { params: Promise<{ locale
             controls
             preload="none"
             className="w-full rounded-3xl bg-navy"
-            src="/videos/memory.mp4"
+            src={withBasePath("/videos/memory.mp4")}
           />
           <video
             controls
             preload="none"
             className="w-full rounded-3xl bg-navy"
-            src="/videos/ys-news-1.mp4"
+            src={withBasePath("/videos/ys-news-1.mp4")}
           />
           <video
             controls
             preload="none"
             className="w-full rounded-3xl bg-navy"
-            src="/videos/ys-news-3.mp4"
+            src={withBasePath("/videos/ys-news-3.mp4")}
           />
         </div>
       </Container>

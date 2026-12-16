@@ -180,13 +180,11 @@ The static site is the `out/` directory. `npm run build` must finish with exit c
 
 ## 23. Deploy updates
 
-This repo is prepared for Cloudflare Pages:
+A push to `master` runs `.github/workflows/pages.yml`, which builds the static export and deploys GitHub Pages. The public URL is https://gits5213.github.io/yellow-society-new-york/
 
-- Build command: `npm run assets && npm run build`
-- Output directory: `out`
-- Node.js 22
+The workflow sets `NEXT_PUBLIC_BASE_PATH` to the repository name so links and files resolve under that subpath. In the GitHub Pages setting, the source must stay "GitHub Actions".
 
-`public/_redirects` and `public/_headers` are copied into `out/` by Next.js. Do not deploy until the organization asks for it. Do not change DNS in this repository.
+Cloudflare Pages can still host the same `out/` folder. Use build command `npm run assets && npm run build` and output directory `out`. Leave `NEXT_PUBLIC_BASE_PATH` empty for a domain that serves the site from `/`. `public/_redirects` and `public/_headers` apply on Cloudflare only. Do not change DNS in this repository.
 
 ## 24. Custom domain
 
@@ -198,4 +196,4 @@ See [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md). The usual causes are a m
 
 ## 26. Roll back
 
-Cloudflare Pages keeps earlier deployments. In the Pages project, choose the previous successful deployment and roll back to it. In git, deploy the earlier commit by checking it out on the deployment branch and rebuilding. Do not rewrite published history with a force push. The live WordPress site is independent and is still available if the new site must be taken offline.
+GitHub Pages keeps earlier deployments. Open the repository's Pages deployments and roll back to a previous one, or redeploy an earlier commit by checking it out and pushing it to `master`. Do not rewrite published history with a force push. The live WordPress site is independent and is still available if the new site must be taken offline.

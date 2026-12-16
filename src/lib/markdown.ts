@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { createElement, Fragment } from "react";
+import { withBasePath } from "@/config/site";
 
 export type Frontmatter = Record<string, string>;
 
@@ -30,7 +31,7 @@ function inline(text: string, keyPrefix: string): ReactNode[] {
           "a",
           {
             key: `${keyPrefix}-a-${index}`,
-            href: match[2],
+            href: external ? match[2] : withBasePath(match[2]),
             className: "font-semibold text-green underline decoration-gold underline-offset-4",
             ...(external ? { target: "_blank", rel: "noopener noreferrer" } : {}),
           },

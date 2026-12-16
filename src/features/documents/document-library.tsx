@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { FilterPanel } from "@/components/ui/filter-panel";
 import { SearchBar } from "@/components/ui/search-bar";
 import { EmptyState } from "@/components/ui/empty-state";
-import type { Locale } from "@/config/site";
+import { withBasePath, type Locale } from "@/config/site";
 import type { Messages } from "@/content/get-messages";
 import { matchesQuery } from "@/lib/utils";
 import type { OrgDocument } from "@/types/content";
@@ -83,7 +83,7 @@ export function DocumentLibrary({
             </div>
             <a
               className="rounded-full bg-green px-4 py-2 text-sm font-semibold text-white"
-              href={selected.file}
+              href={withBasePath(selected.file)}
               download
             >
               {messages.common.download}
@@ -91,7 +91,7 @@ export function DocumentLibrary({
           </div>
           <iframe
             title={selected.title[locale]}
-            src={selected.file}
+            src={withBasePath(selected.file)}
             className="h-[70vh] w-full bg-paper"
           />
         </div>

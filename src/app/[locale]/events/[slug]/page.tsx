@@ -2,7 +2,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Container } from "@/components/layout/container";
 import { PageHeader } from "@/components/layout/page-header";
-import { isLocale, locales } from "@/config/site";
+import { isLocale, locales, withBasePath } from "@/config/site";
 import { getMessages } from "@/content/get-messages";
 import { events } from "@/lib/content";
 import { formatDate } from "@/lib/dates";
@@ -68,7 +68,12 @@ export default async function EventPage({
           <p className="text-sm text-muted">{messages.common.translationReview}</p>
         ) : null}
         {event.video ? (
-          <video controls preload="none" className="w-full rounded-3xl bg-navy" src={event.video}>
+          <video
+            controls
+            preload="none"
+            className="w-full rounded-3xl bg-navy"
+            src={withBasePath(event.video)}
+          >
             {messages.events.video}
           </video>
         ) : null}

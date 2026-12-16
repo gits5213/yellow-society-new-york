@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { locales, localePath, siteConfig } from "@/config/site";
+import { absoluteUrl, locales, localePath } from "@/config/site";
 import { events, getNews } from "@/lib/content";
 
 const paths = [
@@ -28,12 +28,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const eventPaths = events.map((event) => `/events/${event.slug}/`);
   return [...paths, ...news, ...eventPaths].flatMap((path) =>
     locales.map((locale) => ({
-      url: new URL(localePath(locale, path), siteConfig.url).toString(),
+      url: absoluteUrl(localePath(locale, path)),
       lastModified: new Date("2026-12-16"),
       alternates: {
         languages: {
-          en: new URL(localePath("en", path), siteConfig.url).toString(),
-          bn: new URL(localePath("bn", path), siteConfig.url).toString(),
+          en: absoluteUrl(localePath("en", path)),
+          bn: absoluteUrl(localePath("bn", path)),
         },
       },
     })),

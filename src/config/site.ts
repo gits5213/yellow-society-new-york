@@ -2,6 +2,8 @@ export const locales = ["en", "bn"] as const;
 
 export type Locale = (typeof locales)[number];
 
+export const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? "").replace(/\/$/, "");
+
 export const siteConfig = {
   name: "Yellow Society New York, Inc.",
   shortName: "Yellow Society New York",
@@ -20,6 +22,16 @@ export const siteConfig = {
 
 export function isLocale(value: string): value is Locale {
   return locales.includes(value as Locale);
+}
+
+export function withBasePath(path: string) {
+  if (!path.startsWith("/") || path.startsWith("//")) return path;
+  if (!basePath || path === basePath || path.startsWith(`${basePath}/`)) return path;
+  return `${basePath}${path}`;
+}
+
+export function absoluteUrl(path: string) {
+  return new URL(withBasePath(path), siteConfig.url).toString();
 }
 
 export function localePath(locale: Locale, path = "/") {

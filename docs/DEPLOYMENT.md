@@ -1,6 +1,21 @@
 # Deployment
 
-Target: Cloudflare Pages, or any host that can serve the `out/` directory.
+The active publish path is GitHub Pages. Cloudflare Pages remains an option for a later custom-domain host. Both serve the static `out/` directory.
+
+## GitHub Pages
+
+`.github/workflows/pages.yml` builds and deploys on every push to `master`. The site is a project site, so the workflow sets:
+
+| Variable                | Value                                                |
+| ----------------------- | ---------------------------------------------------- |
+| `NEXT_PUBLIC_BASE_PATH` | `/yellow-society-new-york`                           |
+| `NEXT_PUBLIC_SITE_URL`  | `https://gits5213.github.io/yellow-society-new-york` |
+
+Pages must be set to deploy from GitHub Actions (Settings → Pages → Source: GitHub Actions). The published URL is https://gits5213.github.io/yellow-society-new-york/
+
+`public/_redirects` and `public/_headers` are for Cloudflare. GitHub Pages does not apply them. Legacy WordPress paths are not redirected on this host. `public/.nojekyll` stops Jekyll from dropping the `_next` folder.
+
+## Cloudflare Pages
 
 ## Cloudflare Pages
 
@@ -33,7 +48,7 @@ Open http://localhost:3000/en/.
 
 ## What not to do
 
-Do not point DNS at this project until the organization has reviewed the content. Do not delete the WordPress site as part of the first deploy. Do not commit API keys. This repository does not deploy itself.
+Do not point DNS at this project until the organization has reviewed the content. Do not delete the WordPress site as part of the first deploy. Do not commit API keys. GitHub Pages publishes the project URL above. It does not change the yellowsocietynewyork.org DNS.
 
 ## Branch protection
 

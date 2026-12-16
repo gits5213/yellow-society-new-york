@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ApprovalNote } from "@/components/common/approval-note";
 import { Container } from "@/components/layout/container";
-import { isLocale, localePath, siteConfig } from "@/config/site";
+import { absoluteUrl, isLocale, localePath, siteConfig } from "@/config/site";
 import { getMessages } from "@/content/get-messages";
 import { albums, currentCommittee, documents, events, organization } from "@/lib/content";
 import { formatDate, isOnOrAfterToday } from "@/lib/dates";
@@ -39,7 +39,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     foundingDate: String(organization.established),
     slogan: organization.slogan.en,
     url: siteConfig.url,
-    logo: new URL(organization.logo, siteConfig.url).toString(),
+    logo: absoluteUrl(organization.logo),
     address: {
       "@type": "PostalAddress",
       streetAddress: organization.address.line1,

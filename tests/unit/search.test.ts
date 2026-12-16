@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { localePath } from "@/config/site";
+import { absoluteUrl, localePath, withBasePath } from "@/config/site";
 import { isOnOrAfterToday } from "@/lib/dates";
 import { parseFrontmatter } from "@/lib/markdown";
 import { matchesQuery } from "@/lib/utils";
@@ -14,6 +14,10 @@ describe("search and routes", () => {
   it("builds locale paths with a trailing slash", () => {
     expect(localePath("bn")).toBe("/bn/");
     expect(localePath("en", "/news/reunion-2026")).toBe("/en/news/reunion-2026/");
+    expect(withBasePath("/documents/constitution/yellow-society-constitution.pdf")).toBe(
+      "/documents/constitution/yellow-society-constitution.pdf",
+    );
+    expect(absoluteUrl("/en/")).toBe("https://yellowsocietynewyork.org/en/");
   });
 
   it("treats 27 December 2026 as upcoming on 16 December 2026", () => {

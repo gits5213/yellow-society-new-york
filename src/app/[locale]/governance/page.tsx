@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { ApprovalNote } from "@/components/common/approval-note";
 import { Container } from "@/components/layout/container";
 import { PageHeader } from "@/components/layout/page-header";
-import { isLocale } from "@/config/site";
+import { isLocale, withBasePath } from "@/config/site";
 import { getMessages } from "@/content/get-messages";
 import { currentCommittee, documents, getPageMarkdown } from "@/lib/content";
 import { Markdown } from "@/lib/markdown";
@@ -60,7 +60,7 @@ export default async function GovernancePage({ params }: { params: Promise<{ loc
               <h2 className="font-semibold">{constitution.title[locale]}</h2>
               <a
                 className="rounded-full bg-green px-4 py-2 text-sm font-semibold text-white"
-                href={constitution.file}
+                href={withBasePath(constitution.file)}
                 download
               >
                 {messages.common.download}
@@ -68,7 +68,7 @@ export default async function GovernancePage({ params }: { params: Promise<{ loc
             </div>
             <iframe
               title={constitution.title[locale]}
-              src={constitution.file}
+              src={withBasePath(constitution.file)}
               className="h-[70vh] w-full"
             />
           </div>

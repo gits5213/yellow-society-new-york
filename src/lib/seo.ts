@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { Locale } from "@/config/site";
-import { localePath, siteConfig } from "@/config/site";
+import { absoluteUrl, localePath, siteConfig } from "@/config/site";
 
 export function pageMetadata({
   locale,
@@ -13,15 +13,15 @@ export function pageMetadata({
   description: string;
   path: string;
 }): Metadata {
-  const canonical = new URL(localePath(locale, path), siteConfig.url).toString();
+  const canonical = absoluteUrl(localePath(locale, path));
   return {
     title,
     description,
     alternates: {
       canonical,
       languages: {
-        en: new URL(localePath("en", path), siteConfig.url).toString(),
-        bn: new URL(localePath("bn", path), siteConfig.url).toString(),
+        en: absoluteUrl(localePath("en", path)),
+        bn: absoluteUrl(localePath("bn", path)),
       },
     },
     openGraph: {
