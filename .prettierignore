@@ -7,3 +7,4 @@ public/images
 public/documents
 public/videos
 package-lock.json
+migration/optimized-assets.json

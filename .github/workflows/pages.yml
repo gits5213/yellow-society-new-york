@@ -27,9 +27,20 @@ jobs:
       - run: npm run assets
       - name: Build static export
         env:
-          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
-          NEXT_PUBLIC_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
-        run: npm run build
+          NEXT_PUBLIC_BASE_PATH: /yellow-society-new-york
+          NEXT_PUBLIC_SITE_URL: https://gits5213.github.io/yellow-society-new-york
+        run: |
+          echo "BASE=$NEXT_PUBLIC_BASE_PATH"
+          echo "SITE=$NEXT_PUBLIC_SITE_URL"
+          set +e
+          npm run build > build.log 2>&1
+          code=$?
+          tail -n 80 build.log
+          if [ "$code" -ne 0 ]; then
+            message=$(tail -n 25 build.log | tr '\n' ' ' | cut -c 1-700)
+            echo "::error::$message"
+            exit "$code"
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out

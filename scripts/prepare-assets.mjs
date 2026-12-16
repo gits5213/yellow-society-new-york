@@ -92,6 +92,6 @@ await sharp(logo)
 fs.mkdirSync(path.join(root, "migration"), { recursive: true });
 fs.writeFileSync(
   path.join(root, "migration/optimized-assets.json"),
-  JSON.stringify(results, null, 2),
+  `${JSON.stringify(results, null, 2)}\n`,
 );
 console.log(`Prepared ${results.length} public assets`);
