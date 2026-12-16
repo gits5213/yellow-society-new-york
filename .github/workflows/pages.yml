@@ -33,9 +33,17 @@ jobs:
           echo "BASE=$NEXT_PUBLIC_BASE_PATH"
           echo "SITE=$NEXT_PUBLIC_SITE_URL"
           set +e
-          npm run build > build.log 2>&1
-          code=$?
-          tail -n 80 build.log
+          code=1
+          for attempt in 1 2 3; do
+            npm run build > build.log 2>&1
+            code=$?
+            if [ "$code" -eq 0 ]; then
+              break
+            fi
+            echo "Build attempt ${attempt} failed"
+            tail -n 40 build.log
+          done
+          tail -n 40 build.log
           if [ "$code" -ne 0 ]; then
             message=$(tail -n 25 build.log | tr '\n' ' ' | cut -c 1-700)
             echo "::error::$message"
